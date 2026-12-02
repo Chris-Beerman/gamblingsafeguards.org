@@ -1,0 +1,51 @@
+<!--meta
+{
+  "path": "/data/",
+  "title": "Data and downloads | Gambling Safeguards Observatory",
+  "og_title": "Data and downloads",
+  "description": "Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log and the Minnesota findings, with a data dictionary. Licensed CC BY 4.0."
+}
+meta-->
+<div class="wrap">
+<header class="page-head">
+  <h1>Data and downloads</h1>
+  <p class="lede">The pages on this site are built from these files. What you download is what was published, with the sources and the date each record was last checked.</p>
+</header>
+
+<div class="body">
+  <div class="table-wrap"><table class="plain downloads">
+    <thead><tr><th scope="col">Dataset</th><th scope="col">What it holds</th><th scope="col">Files</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/states/illinois/">Illinois scorecard, 2026</a></th><td>{{il_products}} kinds of gambling, five criterion scores each, the terms behind every score and its sources. Verified {{il_verified}}.</td><td><a href="/data/illinois-2026.csv">CSV</a></td></tr>
+      <tr><th scope="row"><a href="/platforms/">Platform audit</a></th><td>{{n_platforms}} platforms and one shared registry: self-exclusion, terms, reversal, limits, reach and five summary flags.</td><td><a href="/data/platforms.csv">CSV</a>, <a href="/data/platforms.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/changes/">Change log</a></th><td>{{n_changes}} dated changes in law, regulation, court orders and platform policy.</td><td><a href="/data/changes.csv">CSV</a>, <a href="/data/changes.json">JSON</a>, <a href="/changes/feed.xml">Atom</a></td></tr>
+      <tr><th scope="row"><a href="/states/minnesota/">Minnesota findings, 2026</a></th><td>What each kind of gambling and each tribal nation publishes about self-exclusion. Not scored.</td><td><a href="/data/minnesota-2026.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/sportsbooks-vs-prediction-markets/">Sportsbooks and prediction markets</a></th><td>{{n_compare}} protections compared across the two regimes.</td><td><a href="/data/compare.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/states/">Audit status by state</a></th><td>Which states are scored, documented or not yet audited.</td><td><a href="/data/states.json">JSON</a></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Illinois scorecard columns</h2>
+  <div class="table-wrap"><table class="plain">
+    <thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">product, examples</th><td>The kind of gambling and the operators or venues it covers.</td></tr>
+      <tr><th scope="row">minimum_age, age_source</th><td>The minimum age and the statute, rule or operator terms that set it.</td></tr>
+      <tr><th scope="row">regulator</th><td>Who oversees the product, if anyone.</td></tr>
+      <tr><th scope="row">illinois_sep_applies</th><td>Whether the Illinois Gaming Board’s Self-Exclusion Program covers it.</td></tr>
+      <tr><th scope="row">separate_exclusion, cross_platform, duration, reversal, marketing_stops</th><td>The exclusion available outside the state list, whether it follows the person, how long it lasts, how it ends and whether marketing stops.</td></tr>
+      <tr><th scope="row">key_gap</th><td>The most important thing the exclusion does not do.</td></tr>
+      <tr><th scope="row">A_statewide to E_marketing</th><td>The five criterion scores: 0 met, 0.5 partly met, 1 not met.</td></tr>
+      <tr><th scope="row">gap_score_0_5</th><td>The sum of the five criteria.</td></tr>
+      <tr><th scope="row">uncertain_criteria</th><td>Criteria scored 1 because nothing was documented, shown as (u) on the page.</td></tr>
+      <tr><th scope="row">sources, last_verified</th><td>The source addresses, separated by spaces, and the date the record was last checked.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Licence and citation</h2>
+  <div class="measure">
+    <p>The datasets, text and tables are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them for anything, including commercially, with credit and a link. The laws, rules and company policies they describe belong to their authors. A suggested citation: <i>Gambling Safeguards Observatory, [dataset name], gamblingsafeguards.org, retrieved [date]</i>.</p>
+    <p>The files, the build script and the full history of every record are in the <a href="{{repo_url}}">public repository</a>. To report an error, write to {{contact}} or open an issue there.</p>
+  </div>
+</div>
+</div>

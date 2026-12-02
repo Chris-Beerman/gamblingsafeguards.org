@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+src/static/img/_card.html
+watch-report.md
+preview/

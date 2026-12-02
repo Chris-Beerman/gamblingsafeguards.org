@@ -1,0 +1,72 @@
+[
+  {
+    "id": "self-exclusion",
+    "name": "Self-exclusion coverage and enforcement gaps",
+    "question": "When a person bans themselves, which kinds of gambling does the ban reach, how long does it hold, and what still gets through?",
+    "status": "published",
+    "status_label": "Published for Illinois",
+    "now": "{n_products} kinds of gambling in Illinois, each scored on five criteria.",
+    "href": "/states/illinois/",
+    "next": "Repeat the rubric in every state for the 2027 report."
+  },
+  {
+    "id": "scorecards",
+    "name": "State protection scorecards",
+    "question": "Taken together, how much protection does a resident of each state actually have?",
+    "status": "started",
+    "status_label": "{n_scored} state scored, {n_documented} documented",
+    "now": "Illinois is scored. Minnesota's programs are documented and awaiting scores.",
+    "href": "/states/",
+    "next": "All 50 states and the District of Columbia, published annually."
+  },
+  {
+    "id": "sportsbooks-vs-prediction-markets",
+    "name": "Sportsbooks compared with prediction markets",
+    "question": "The same wager can be placed under state gambling law or federal derivatives law. What protections follow it across that line?",
+    "status": "published",
+    "status_label": "Published",
+    "now": "{n_compare} protections compared, using Illinois sportsbook rules and each platform's published terms.",
+    "href": "/sportsbooks-vs-prediction-markets/",
+    "next": "Add a second state's sportsbook rules for contrast."
+  },
+  {
+    "id": "closure-reopening",
+    "name": "Account closure and reopening",
+    "question": "How hard is it to close an account for good, and how easy is it to get back in?",
+    "status": "started",
+    "status_label": "Recorded for {n_platforms} platforms",
+    "now": "Reversal and reopening terms are recorded wherever a platform publishes them.",
+    "href": "/platforms/",
+    "next": "Extend to state-licensed sportsbooks and online casinos."
+  },
+  {
+    "id": "limits",
+    "name": "Deposit and loss limits",
+    "question": "Can a customer cap what they deposit or lose, and can the cap be raised on impulse?",
+    "status": "started",
+    "status_label": "Recorded for {n_platforms} platforms",
+    "now": "Deposit limits, and any waiting period to raise them, are recorded where a platform publishes them. Loss limits have not been audited yet.",
+    "href": "/platforms/",
+    "next": "Record which states require limits and which leave them to the operator."
+  },
+  {
+    "id": "underage",
+    "name": "Underage gambling protections",
+    "question": "What is the minimum age for each product, and what stands behind it?",
+    "status": "started",
+    "status_label": "Minimum ages recorded for Illinois",
+    "now": "Minimum age and its legal or contractual source for ten kinds of gambling.",
+    "href": "/states/illinois/#ages",
+    "next": "Audit how age is verified at sign-up and at the point of play."
+  },
+  {
+    "id": "changes",
+    "name": "Documented changes in operator and regulator policy",
+    "question": "What changed, on what date, and who said so?",
+    "status": "published",
+    "status_label": "Running log",
+    "now": "Dated entries for rules, court orders, laws and platform policies, each with its source.",
+    "href": "/changes/",
+    "next": "A weekly automated check of every cited source flags pages that change."
+  }
+]

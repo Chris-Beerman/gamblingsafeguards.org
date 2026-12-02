@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data and downloads | Gambling Safeguards Observatory</title>
+<meta name="description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log and the Minnesota findings, with a data dictionary. Licensed CC BY 4.0.">
+<link rel="canonical" href="https://gamblingsafeguards.org/data/">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#3B36A3">
+<meta property="og:site_name" content="Gambling Safeguards Observatory">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Data and downloads">
+<meta property="og:description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log and the Minnesota findings, with a data dictionary. Licensed CC BY 4.0.">
+<meta property="og:url" content="https://gamblingsafeguards.org/data/">
+<meta property="og:image" content="https://gamblingsafeguards.org/static/img/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="wordmark" href="/" aria-label="Gambling Safeguards Observatory, home">
+      <svg class="wordmark-door" viewBox="0 0 22 30" width="22" height="30" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="27" fill="#F2A900" stroke="#1B1A33" stroke-width="3"/><path d="M3 3 13 6.5V23.5L3 27Z" fill="#3B36A3"/></svg>
+      <span>Gambling Safeguards <span class="wordmark-2">Observatory</span></span>
+    </a>
+    <p class="masthead-note">Independent. No gambling industry money.</p>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a href="/states/">States</a>
+      <a href="/platforms/">Platforms</a>
+      <a href="/sportsbooks-vs-prediction-markets/">Sportsbooks vs. prediction markets</a>
+      <a href="/changes/">Change log</a>
+      <a href="/methodology/">Methodology</a>
+      <a href="/report/2027/">2027 report</a>
+      <a href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+<header class="page-head">
+  <h1>Data and downloads</h1>
+  <p class="lede">The pages on this site are built from these files. What you download is what was published, with the sources and the date each record was last checked.</p>
+</header>
+
+<div class="body">
+  <div class="table-wrap"><table class="plain downloads">
+    <thead><tr><th scope="col">Dataset</th><th scope="col">What it holds</th><th scope="col">Files</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="/states/illinois/">Illinois scorecard, 2026</a></th><td>10 kinds of gambling, five criterion scores each, the terms behind every score and its sources. Verified November 1, 2026.</td><td><a href="/data/illinois-2026.csv">CSV</a></td></tr>
+      <tr><th scope="row"><a href="/platforms/">Platform audit</a></th><td>14 platforms and one shared registry: self-exclusion, terms, reversal, limits, reach and five summary flags.</td><td><a href="/data/platforms.csv">CSV</a>, <a href="/data/platforms.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/changes/">Change log</a></th><td>9 dated changes in law, regulation, court orders and platform policy.</td><td><a href="/data/changes.csv">CSV</a>, <a href="/data/changes.json">JSON</a>, <a href="/changes/feed.xml">Atom</a></td></tr>
+      <tr><th scope="row"><a href="/states/minnesota/">Minnesota findings, 2026</a></th><td>What each kind of gambling and each tribal nation publishes about self-exclusion. Not scored.</td><td><a href="/data/minnesota-2026.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/sportsbooks-vs-prediction-markets/">Sportsbooks and prediction markets</a></th><td>11 protections compared across the two regimes.</td><td><a href="/data/compare.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/states/">Audit status by state</a></th><td>Which states are scored, documented or not yet audited.</td><td><a href="/data/states.json">JSON</a></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Illinois scorecard columns</h2>
+  <div class="table-wrap"><table class="plain">
+    <thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">product, examples</th><td>The kind of gambling and the operators or venues it covers.</td></tr>
+      <tr><th scope="row">minimum_age, age_source</th><td>The minimum age and the statute, rule or operator terms that set it.</td></tr>
+      <tr><th scope="row">regulator</th><td>Who oversees the product, if anyone.</td></tr>
+      <tr><th scope="row">illinois_sep_applies</th><td>Whether the Illinois Gaming Board’s Self-Exclusion Program covers it.</td></tr>
+      <tr><th scope="row">separate_exclusion, cross_platform, duration, reversal, marketing_stops</th><td>The exclusion available outside the state list, whether it follows the person, how long it lasts, how it ends and whether marketing stops.</td></tr>
+      <tr><th scope="row">key_gap</th><td>The most important thing the exclusion does not do.</td></tr>
+      <tr><th scope="row">A_statewide to E_marketing</th><td>The five criterion scores: 0 met, 0.5 partly met, 1 not met.</td></tr>
+      <tr><th scope="row">gap_score_0_5</th><td>The sum of the five criteria.</td></tr>
+      <tr><th scope="row">uncertain_criteria</th><td>Criteria scored 1 because nothing was documented, shown as (u) on the page.</td></tr>
+      <tr><th scope="row">sources, last_verified</th><td>The source addresses, separated by spaces, and the date the record was last checked.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Licence and citation</h2>
+  <div class="measure">
+    <p>The datasets, text and tables are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use them for anything, including commercially, with credit and a link. The laws, rules and company policies they describe belong to their authors. A suggested citation: <i>Gambling Safeguards Observatory, [dataset name], gamblingsafeguards.org, retrieved [date]</i>.</p>
+    <p>The files, the build script and the full history of every record are in the <a href="https://github.com/Chris-Beerman/gamblingsafeguards.org">public repository</a>. To report an error, write to <a href="mailto:chris@chicagoaddictiontherapy.com?subject=Gambling%20Safeguards%20Observatory">chris@chicagoaddictiontherapy.com</a> or open an issue there.</p>
+  </div>
+</div>
+</div>
+
+</main>
+<footer class="colophon">
+  <div class="wrap colophon-grid">
+    <div class="colophon-about">
+      <p class="colophon-name">Gambling Safeguards Observatory</p>
+      <p>An independent record of how well gambling companies and regulators protect the people most at risk, kept by <a href="/about/">Chris Beerman, LCSW, CADC, PCGC</a>, a gambling addiction therapist at <a href="https://www.chicagoaddictiontherapy.com/">Chicago Addiction Therapy</a>. No funding, advertising or data from gambling operators, exchanges, suppliers or affiliates.</p>
+      <p class="colophon-help">If gambling is a problem for you or someone you love: call <a href="tel:18006973738"><span class="nowrap">1-800-MY-RESET</span></a> (national), or in Illinois <a href="tel:18004262537"><span class="nowrap">1-800-GAMBLER</span></a>. In a crisis, call or text <a href="tel:988">988</a>.</p>
+      <p class="colophon-badge"><a href="https://www.ncpgambling.org/" rel="noopener"><img src="/static/img/ncpg-2026-individual-member.png" alt="National Council on Problem Gambling, 2026 Individual Member" width="640" height="302" loading="lazy" decoding="async"></a></p>
+    </div>
+    <div>
+      <p class="colophon-head">Findings</p>
+      <p><a href="/states/">State scorecards</a><br><a href="/states/illinois/">Illinois</a><br><a href="/states/minnesota/">Minnesota</a><br><a href="/platforms/">Platform audit</a><br><a href="/sportsbooks-vs-prediction-markets/">Sportsbooks vs. prediction markets</a><br><a href="/changes/">Change log</a></p>
+    </div>
+    <div>
+      <p class="colophon-head">The Observatory</p>
+      <p><a href="/methodology/">Methodology</a><br><a href="/report/2027/">The 2027 report</a><br><a href="/data/">Data and downloads</a><br><a href="/about/">About and standards</a><br><a href="/about/#corrections">Corrections</a><br><a href="https://github.com/Chris-Beerman/gamblingsafeguards.org">Source on GitHub</a></p>
+      <p class="colophon-head">Also by the editor</p>
+      <p><a href="https://www.chicagoaddictiontherapy.com/">Chicago Addiction Therapy</a><br><a href="https://gambling-data.com/">Gambling Data</a><br><a href="https://gambling-research.com/">Gambling Research Index</a></p>
+    </div>
+  </div>
+  <div class="wrap colophon-fine">
+    <p>Text, tables and datasets are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every record names its sources and the date it was last checked; laws and platform terms change, so confirm anything time-sensitive with the regulator or the operator. Site built December 2, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

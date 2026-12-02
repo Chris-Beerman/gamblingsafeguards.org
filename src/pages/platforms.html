@@ -1,0 +1,48 @@
+<!--meta
+{
+  "path": "/platforms/",
+  "title": "Prediction market self-exclusion audit: Kalshi, Polymarket, Robinhood and more",
+  "og_title": "Platform audit: what each app lets you shut off",
+  "description": "What {{n_platforms}} prediction exchanges, brokerages and betting-brand apps publish about self-exclusion: how to enroll, how long it holds, whether it can be reversed, and whether it reaches any other platform. Each record sourced and dated."
+}
+meta-->
+<div class="wrap">
+<header class="page-head">
+  <h1>Platform audit: what each app lets you shut off</h1>
+  <p class="lede">Prediction exchanges, brokerages and the new apps from sportsbook brands sit outside every state self-exclusion list. This audit records what each one publishes about excluding yourself, how long the exclusion holds, and whether it reaches any other platform.</p>
+  <dl class="strip">
+    <div><dt>Platforms audited</dt><dd class="big">{{n_platforms}}</dd></div>
+    <div><dt>Publish no terms for the exclusion</dt><dd class="big">{{pf_terms_unpublished}}</dd></div>
+    <div><dt>Live on a shared registry</dt><dd class="big">{{pf_shared_live}}</dd></div>
+    <div><dt>Full check</dt><dd>{{pf_verified}}</dd></div>
+    <div><dt>Data</dt><dd><a href="/data/platforms.csv">Download CSV</a></dd></div>
+  </dl>
+</header>
+
+<div class="body">
+  <h2>At a glance</h2>
+  <p class="measure">Five questions, answered from each platform’s own help pages, terms and rulebook. An indigo mark is a protection the platform has put in writing; amber is a gap.</p>
+  {{platform_matrix}}
+  <p class="legend"><span><span class="mark mark-yes"></span>In writing</span><span><span class="mark mark-part"></span>Partly, or announced</span><span><span class="mark mark-no"></span>Absent</span><span><span class="mark mark-unknown"></span>Checked, and the platform does not say</span><span><span class="mark mark-blank"></span>Not recorded by this audit yet</span></p>
+
+  <h2>What the audit shows</h2>
+  <ul class="findings">
+    <li><b>Most have a tool; a third make you ask.</b> Of the {{n_platforms}}, {{pf_self_serve}} let a customer exclude from inside the product. Another {{pf_request}} require a request to support or a form, and one documents no tool at all.</li>
+    <li><b>Half do not say how long it lasts.</b> Of the {{n_platforms}}, {{pf_terms_unpublished}} publish no terms for the exclusion, so a customer cannot know before enrolling what they are agreeing to or when it ends.</li>
+    <li><b>Only {{pf_locks}} say in writing that the exclusion holds for its full term.</b> One lifts it after a support review. The rest publish nothing about ending early, or have not been recorded.</li>
+    <li><b>One list covers {{pf_shared_live}} platforms.</b> SelfExclude.io passes a single exclusion to Kalshi and Novig. Its longest term is twelve months, after which the block lifts automatically.</li>
+    <li><b>An exclusion can stop at the brand’s own door.</b> A Kalshi exclusion does not prevent trading Kalshi’s contracts through a broker, by Kalshi’s own account.</li>
+  </ul>
+
+  <h2>Each platform, with its sources</h2>
+  {{platform_records}}
+
+  <h2>How to read this audit</h2>
+  <div class="measure">
+    <p>The audit records what a platform has published where a customer could read it. It does not test whether an excluded customer is in fact kept out, and a platform may do more than it says. “Not published” means the platform’s pages were checked and are silent. “Not recorded” means this audit has not captured the field yet, and it should not be read as a finding about the platform.</p>
+    <p>State-licensed sportsbooks and online casinos are not in this table because state rules, not company policy, set their self-exclusion terms. They are covered in the <a href="/states/">state scorecards</a> and compared with these platforms in <a href="/sportsbooks-vs-prediction-markets/">sportsbooks and prediction markets</a>.</p>
+    <p>Platforms change their terms without notice. Each record shows the date it was last checked, and changes are entered in the <a href="/changes/">change log</a>. A platform, or anyone else, can send a correction with the published policy attached to {{contact}}.</p>
+  </div>
+  <p class="help"><b>If you are trying to exclude from these platforms.</b> The editor’s practice keeps a step-by-step reader’s guide: <a href="https://www.chicagoaddictiontherapy.com/blog/prediction-market-self-exclusion">how to self-exclude from prediction markets</a>. The national helpline is 1-800-MY-RESET (1-800-697-3738). In a crisis, call or text 988.</p>
+</div>
+</div>

@@ -1,0 +1,178 @@
+{
+  "state": "Minnesota",
+  "status": "documented",
+  "last_verified": "2026-10-08",
+  "summary": "Minnesota has no statewide self-exclusion program. Blocking gambling there means dealing with each tribe, each track and each app separately, and two legal products offer no exclusion at all.",
+  "coverage": [
+    {
+      "product": "Tribal casinos",
+      "status": "Legal; run by 11 tribal nations",
+      "exclusion": "partial",
+      "detail": "Usually available, one tribe at a time. Only one tribe publishes its full process."
+    },
+    {
+      "product": "Card rooms and horse racing",
+      "status": "Legal (Canterbury Park, Running Aces)",
+      "exclusion": "partial",
+      "detail": "Canterbury Park says it has a self-exclusion policy and gives no details. Running Aces' responsible gaming page does not mention one."
+    },
+    {
+      "product": "Minnesota Lottery",
+      "status": "Legal; sold in stores",
+      "exclusion": "none",
+      "detail": "No self-exclusion program found."
+    },
+    {
+      "product": "Pull-tabs and electronic pull-tabs",
+      "status": "Legal charitable gambling, sold in bars",
+      "exclusion": "none",
+      "detail": "No self-exclusion. Play must be paid for in cash."
+    },
+    {
+      "product": "Prediction markets",
+      "status": "Operating; the state's ban has been on hold in federal court since July 27, 2026",
+      "exclusion": "operator",
+      "detail": "Each app has its own tool. No list covers them together."
+    },
+    {
+      "product": "Fantasy and pick'em apps",
+      "status": "Operating; not regulated by the state",
+      "exclusion": "operator",
+      "detail": "Each app has its own tool, in its responsible gaming settings."
+    },
+    {
+      "product": "Sweepstakes casinos",
+      "status": "Operating; the attorney general calls them illegal",
+      "exclusion": "operator",
+      "detail": "Usually available, one site at a time."
+    },
+    {
+      "product": "Offshore sportsbooks and casinos",
+      "status": "Illegal and unlicensed",
+      "exclusion": "none",
+      "detail": "No reliable exclusion."
+    }
+  ],
+  "tribes": [
+    {
+      "tribe": "Mille Lacs Band of Ojibwe",
+      "casinos": "Grand Casino Mille Lacs, Grand Casino Hinckley",
+      "published": "full",
+      "detail": "Full process published. One form covers both casinos; enroll in person, or by mail with a notarized form and photo. Minimum terms run from six months to lifetime, and an exclusion continues until the Band's regulator removes it."
+    },
+    {
+      "tribe": "Leech Lake Band of Ojibwe",
+      "casinos": "Cedar Lakes, Northern Lights, White Oak, Shingobee On The Bay",
+      "published": "partial",
+      "detail": "Tribal law requires enrolling in person at the regulator's offices. No terms published."
+    },
+    {
+      "tribe": "Fond du Lac Band of Lake Superior Chippewa",
+      "casinos": "Black Bear, Fond-du-Luth",
+      "published": "partial",
+      "detail": "Tribal law provides a voluntary exclusion list covering every facility. No process published."
+    },
+    {
+      "tribe": "White Earth Nation",
+      "casinos": "Shooting Star Mahnomen, Shooting Star Bagley",
+      "published": "partial",
+      "detail": "A brochure says guests can ask security or player development for limits or a self-ban from the property."
+    },
+    {
+      "tribe": "Shakopee Mdewakanton Sioux Community",
+      "casinos": "Mystic Lake, Little Six",
+      "published": "partial",
+      "detail": "Self-exclusion covering casino privileges and marketing mail. No process published."
+    },
+    {
+      "tribe": "Prairie Island Indian Community",
+      "casinos": "Treasure Island",
+      "published": "partial",
+      "detail": "A self-limit program that ends mailings and privileges such as the players club and check cashing. It is not a ban on entry."
+    },
+    {
+      "tribe": "Bois Forte Band of Chippewa",
+      "casinos": "Fortune Bay",
+      "published": "partial",
+      "detail": "Says a self-exclusion policy exists. No details."
+    },
+    {
+      "tribe": "Lower Sioux Indian Community",
+      "casinos": "Jackpot Junction",
+      "published": "partial",
+      "detail": "The Minnesota Alliance on Problem Gambling reports a program. Nothing appears on the casino's site."
+    },
+    {
+      "tribe": "Red Lake Nation",
+      "casinos": "Seven Clans Red Lake, Thief River Falls and Warroad",
+      "published": "none",
+      "detail": "Nothing published."
+    },
+    {
+      "tribe": "Upper Sioux Community",
+      "casinos": "Prairie's Edge",
+      "published": "none",
+      "detail": "Nothing published."
+    },
+    {
+      "tribe": "Grand Portage Band of Lake Superior Chippewa",
+      "casinos": "Grand Portage Lodge and Casino",
+      "published": "none",
+      "detail": "Nothing published."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Minnesota Indian Gaming Association: Responsible gaming",
+      "url": "https://mnindiangamingassoc.com/about/responsible-gaming/"
+    },
+    {
+      "label": "Mille Lacs Band: Indian gaming regulation",
+      "url": "https://millelacsband.com/government/indian-gaming-regulation"
+    },
+    {
+      "label": "Leech Lake Band amended gaming ordinance, NIGC approval May 22, 2023",
+      "url": "https://www.nigc.gov/images/uploads/gamingordinances/20230522LLBOOrdinanceApproval.pdf"
+    },
+    {
+      "label": "Fond du Lac Band gaming ordinance, amended June 10, 2020",
+      "url": "https://about.fdlband.org/government/ords/09-93GamingOrdinance2020.06.10.pdf"
+    },
+    {
+      "label": "Mystic Lake: Responsible gaming",
+      "url": "https://mysticlake.com/responsible-gaming"
+    },
+    {
+      "label": "Treasure Island: Responsible gaming",
+      "url": "https://ticasino.com/about/responsible-gaming-2"
+    },
+    {
+      "label": "Canterbury Park: Responsible gaming",
+      "url": "https://canterburypark.com/responsible-gaming/"
+    },
+    {
+      "label": "Running Aces: Responsible gaming",
+      "url": "https://runaces.com/responsible-gaming/"
+    },
+    {
+      "label": "Minnesota Lottery: Gambling help",
+      "url": "https://mnlottery.com/gambling-help"
+    },
+    {
+      "label": "Minn. Stat. 349.12 (lawful gambling definitions)",
+      "url": "https://www.revisor.mn.gov/statutes/cite/349.12"
+    },
+    {
+      "label": "Order on motions for preliminary injunction, D. Minn. No. 26-cv-02661, July 27, 2026",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_26-cv-02661/pdf/USCOURTS-mnd-0_26-cv-02661-0.pdf"
+    },
+    {
+      "label": "Minnesota Attorney General, November 5, 2025, on illegal gambling websites",
+      "url": "https://www.ag.state.mn.us/Office/Communications/2025/11/05_IllegalGamblingWebsites.asp"
+    },
+    {
+      "label": "Minnesota Alliance on Problem Gambling: Resources",
+      "url": "https://mnapg.org/problem-gambler-resources/"
+    }
+  ]
+}

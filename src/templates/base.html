@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#3B36A3">
+<meta property="og:site_name" content="{{site_name}}">
+<meta property="og:type" content="{{og_type}}">
+<meta property="og:title" content="{{og_title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/besley-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css">
+{{ld_json}}
+</head>
+<body class="{{body_class}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="wordmark" href="/" aria-label="{{site_name}}, home">
+      <svg class="wordmark-door" viewBox="0 0 22 30" width="22" height="30" aria-hidden="true"><rect x="1.5" y="1.5" width="19" height="27" fill="#F2A900" stroke="#1B1A33" stroke-width="3"/><path d="M3 3 13 6.5V23.5L3 27Z" fill="#3B36A3"/></svg>
+      <span>Gambling Safeguards <span class="wordmark-2">Observatory</span></span>
+    </a>
+    <p class="masthead-note">Independent. No gambling industry money.</p>
+  </div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      {{nav}}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{content}}
+</main>
+<footer class="colophon">
+  <div class="wrap colophon-grid">
+    <div class="colophon-about">
+      <p class="colophon-name">{{site_name}}</p>
+      <p>An independent record of how well gambling companies and regulators protect the people most at risk, kept by <a href="/about/">Chris Beerman, LCSW, CADC, PCGC</a>, a gambling addiction therapist at <a href="https://www.chicagoaddictiontherapy.com/">Chicago Addiction Therapy</a>. No funding, advertising or data from gambling operators, exchanges, suppliers or affiliates.</p>
+      <p class="colophon-help">If gambling is a problem for you or someone you love: call <a href="tel:18006973738">1-800-MY-RESET</a> (national), or in Illinois <a href="tel:18004262537">1-800-GAMBLER</a>. In a crisis, call or text <a href="tel:988">988</a>.</p>
+      <p class="colophon-badge"><a href="https://www.ncpgambling.org/" rel="noopener"><img src="/static/img/ncpg-2026-individual-member.png" alt="National Council on Problem Gambling, 2026 Individual Member" width="640" height="302" loading="lazy" decoding="async"></a></p>
+    </div>
+    <div>
+      <p class="colophon-head">Findings</p>
+      <p><a href="/states/">State scorecards</a><br><a href="/states/illinois/">Illinois</a><br><a href="/states/minnesota/">Minnesota</a><br><a href="/platforms/">Platform audit</a><br><a href="/sportsbooks-vs-prediction-markets/">Sportsbooks vs. prediction markets</a><br><a href="/changes/">Change log</a></p>
+    </div>
+    <div>
+      <p class="colophon-head">The Observatory</p>
+      <p><a href="/methodology/">Methodology</a><br><a href="/report/2027/">The 2027 report</a><br><a href="/data/">Data and downloads</a><br><a href="/about/">About and standards</a><br><a href="/about/#corrections">Corrections</a><br><a href="{{repo_url}}">Source on GitHub</a></p>
+      <p class="colophon-head">Also by the editor</p>
+      <p><a href="https://www.chicagoaddictiontherapy.com/">Chicago Addiction Therapy</a><br><a href="https://gambling-data.com/">Gambling Data</a><br><a href="https://gambling-research.com/">Gambling Research Index</a></p>
+    </div>
+  </div>
+  <div class="wrap colophon-fine">
+    <p>Text, tables and datasets are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every record names its sources and the date it was last checked; laws and platform terms change, so confirm anything time-sensitive with the regulator or the operator. Site built {{updated}}.</p>
+  </div>
+</footer>
+</body>
+</html>

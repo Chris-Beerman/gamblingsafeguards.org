@@ -1,0 +1,42 @@
+{
+  "name": "Gambling Safeguards Observatory",
+  "short_name": "Safeguards Observatory",
+  "descriptor": "An independent record of how well gambling companies and regulators protect the people most at risk",
+  "url": "https://gamblingsafeguards.org",
+  "canonical_domain": "gamblingsafeguards.org",
+  "alt_domain": "gamblingsafeguards.com",
+  "repo": "Chris-Beerman/gamblingsafeguards.org",
+  "contact_email": "chris@chicagoaddictiontherapy.com",
+  "contact_subject": "Gambling Safeguards Observatory",
+  "rubric_version": "2026.1",
+  "editor": {
+    "name": "Chris Beerman",
+    "credentials": "LCSW, CADC, PCGC",
+    "orcid": "0009-0004-8277-2086",
+    "practice_name": "Chicago Addiction Therapy",
+    "practice_url": "https://www.chicagoaddictiontherapy.com/",
+    "same_as": [
+      "https://www.chicagoaddictiontherapy.com/about",
+      "https://gambling-data.com/about/",
+      "https://gambling-research.com/about/",
+      "https://orcid.org/0009-0004-8277-2086",
+      "https://www.psychologytoday.com/us/therapists/chris-beerman-chicago-il/961506",
+      "https://github.com/Chris-Beerman"
+    ]
+  },
+  "nav": [
+    {"href": "/states/", "label": "States"},
+    {"href": "/platforms/", "label": "Platforms"},
+    {"href": "/sportsbooks-vs-prediction-markets/", "label": "Sportsbooks vs. prediction markets"},
+    {"href": "/changes/", "label": "Change log"},
+    {"href": "/methodology/", "label": "Methodology"},
+    {"href": "/report/2027/", "label": "2027 report"},
+    {"href": "/about/", "label": "About"}
+  ],
+  "helplines": {
+    "national": {"label": "1-800-MY-RESET", "tel": "18006973738"},
+    "illinois": {"label": "1-800-GAMBLER", "tel": "18004262537", "text": "text GAMB to 833234"},
+    "minnesota": {"label": "1-800-333-HOPE", "tel": "18003334673"},
+    "crisis": {"label": "988", "tel": "988"}
+  }
+}

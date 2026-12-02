@@ -1,0 +1,35 @@
+<!--meta
+{
+  "path": "/states/",
+  "title": "State gambling protection scorecards | Gambling Safeguards Observatory",
+  "og_title": "State gambling protection scorecards",
+  "description": "How much protection a resident has from gambling harm, one state at a time: what a self-exclusion covers, what it misses, and the sources behind every score. {{n_scored}} state scored, {{n_documented}} documented."
+}
+meta-->
+<div class="wrap">
+<header class="page-head">
+  <h1>State scorecards</h1>
+  <p class="lede">How much protection a resident actually has, one state at a time. Each scorecard follows a single person through every kind of gambling they can reach and asks what a self-exclusion would do about it.</p>
+  <dl class="strip">
+    <div><dt>Scored</dt><dd>{{n_scored}} state</dd></div>
+    <div><dt>Documented, not yet scored</dt><dd>{{n_documented}} state</dd></div>
+    <div><dt>Not yet audited</dt><dd>{{n_queued}} jurisdictions</dd></div>
+    <div><dt>Rubric</dt><dd><a href="/methodology/">Version {{rubric_version}}</a></dd></div>
+  </dl>
+</header>
+
+<div class="body">
+  <h2>Published</h2>
+  {{states_published}}
+
+  <h2>Where the audit stands</h2>
+  <p class="measure">Every state and the District of Columbia will be scored on the same rubric for the <a href="/report/2027/">2027 report</a>. A state is published only after its records have been checked against primary sources.</p>
+  {{tile_grid}}
+
+  <h2>How a state gets scored</h2>
+  <p class="measure">The audit lists every kind of gambling a resident can reach, including kinds the state does not license. Each is scored on five questions about self-exclusion: is there a binding statewide program, are its terms published, does it follow the person from one operator to the next, is it hard to reverse, and does marketing stop. A protection that is not written down where a customer could find it is scored as absent. The <a href="/methodology/">methodology</a> has the full rubric and its limits.</p>
+
+  <h2>Help audit your state</h2>
+  <p class="measure">Regulators, clinicians, researchers and reporters can speed this up. Send the statute, the rule, the regulator’s program page or an operator’s published policy for a state not yet covered, to {{contact}}. Documents are what count; every one used will be cited.</p>
+</div>
+</div>

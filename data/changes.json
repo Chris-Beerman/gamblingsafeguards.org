@@ -1,0 +1,229 @@
+{
+  "kinds": {
+    "court": "Court order",
+    "proposed-rule": "Proposed rule",
+    "law": "Law",
+    "platform-policy": "Platform policy",
+    "enforcement": "Enforcement",
+    "launch": "Product launch"
+  },
+  "entries": [
+    {
+      "id": "il-prediction-market-injunction",
+      "date": "2026-10-30",
+      "scope": "Illinois",
+      "kind": "court",
+      "title": "Federal court bars Illinois from enforcing its gambling law against federally listed sports contracts",
+      "summary": "Judge Martha Pacold of the Northern District of Illinois entered a preliminary injunction on October 30, 2026, following her October 2 opinion in suits brought by Kalshi, Coinbase and the federal government. Illinois may not apply its Sports Wagering Act to sports event contracts on federally regulated exchanges while the case proceeds. The state has appealed to the Seventh Circuit.",
+      "effect": "Prediction markets stay outside the Illinois Gaming Board's reach, and outside its self-exclusion list.",
+      "status": "In effect; on appeal",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "SBC Americas, November 2, 2026",
+          "url": "https://sbcamericas.com/2026/11/02/illinois-appeal-prediction-markets-law",
+          "type": "reporting"
+        },
+        {
+          "label": "Sports Betting Dime, November 3, 2026",
+          "url": "https://www.sportsbettingdime.com/news/industry/illinois-prediction-market-law-injunction-now-in-effect-but-state-appeals-to-seventh-circuit/",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "il-vgt-self-exclusion-rule",
+      "date": "2026-10-22",
+      "scope": "Illinois",
+      "kind": "proposed-rule",
+      "title": "Illinois Gaming Board proposes bringing video gaming terminals into self-exclusion",
+      "summary": "The Board voted unanimously to propose a rule extending its Self-Exclusion Program to the state's roughly 50,000 video gaming terminals through identity checks at redemption terminals. The rule also sets a framework for player accounts, cashless play and responsible-gaming limits, and machines would stop taking cash directly.",
+      "effect": "If adopted, it closes the widest gap in the Illinois audit. Until then the terminals have no binding exclusion.",
+      "status": "Proposed; before the Joint Committee on Administrative Rules",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "CDC Gaming, October 2026",
+          "url": "https://cdcgaming.com/illinois-regulators-to-bring-video-gaming-terminals-under-self-exclusion-program/",
+          "type": "reporting"
+        },
+        {
+          "label": "PlayUSA, October 2026",
+          "url": "https://www.playusa.com/news/illinois-moves-to-add-video-gaming-terminals-to-self-exclusion-program/",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "polymarket-self-exclusion",
+      "date": "2026-09-30",
+      "scope": "Polymarket",
+      "kind": "platform-policy",
+      "title": "Polymarket adds self-exclusion and deposit limits",
+      "summary": "Polymarket announced voluntary self-exclusion for 30 days, one year or permanently, and daily, weekly or monthly deposit limits for U.S. customers. Lowering a limit takes effect at once; raising or removing one requires a cooling-off period. The announcement did not say whether an exclusion follows a customer across linked accounts or wallets.",
+      "effect": "The second large prediction exchange now offers an exclusion. It is not yet part of any shared registry.",
+      "status": "In effect",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "Polymarket US: Trust and safety",
+          "url": "https://polymarket.us/trust",
+          "type": "primary"
+        },
+        {
+          "label": "Gambling.com, September 30, 2026",
+          "url": "https://www.gambling.com/news/polymarket-adds-self-exclusion-tools-partners-with-birches-health",
+          "type": "reporting"
+        },
+        {
+          "label": "Finance Magnates, September 30, 2026",
+          "url": "https://www.financemagnates.com/fintech/polymarket-adds-self-exclusion-and-deposit-limits-for-prediction-traders/",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "il-self-exclusion-amendments",
+      "date": "2026-09-03",
+      "scope": "Illinois",
+      "kind": "proposed-rule",
+      "title": "Illinois Gaming Board proposes shorter terms, remote enrollment and a marketing rule",
+      "summary": "The Board voted unanimously to advance three rules. One adds six-month, one-year and three-year self-exclusion terms beside today's five-year minimum. One opens the way to enrolling by notarized mail, through a treatment provider or online; enrollment today is in person only. One restricts targeted marketing to people after their exclusion ends. The Board also adopted a rule bringing fantasy contests under its oversight, with a minimum age of 21 and a place in the self-exclusion program.",
+      "effect": "Lower barriers to enrolling, if adopted. Review could take six months to a year, according to the reporting cited below.",
+      "status": "Proposed; before the Joint Committee on Administrative Rules",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "Capitol News Illinois and Illinois Answers Project, via NPR Illinois, September 4, 2026",
+          "url": "https://www.nprillinois.org/economy-business/2026-09-04/illinois-regulators-propose-expansion-to-self-exclusion-program-for-compulsive-gamblers",
+          "type": "reporting"
+        },
+        {
+          "label": "WTTW, September 2026",
+          "url": "https://news.wttw.com/node/54803",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "mn-prediction-market-ban-enjoined",
+      "date": "2026-07-27",
+      "scope": "Minnesota",
+      "kind": "court",
+      "title": "Federal court blocks Minnesota's ban on prediction markets",
+      "summary": "Judge Katherine Menendez granted a preliminary injunction against a Minnesota law that would have made it a felony to operate or advertise a prediction market, days before the law was to take effect. Kalshi, Polymarket and the federal government had each sued.",
+      "effect": "The platforms keep operating in Minnesota, which has no statewide self-exclusion list. Blocking them means excluding inside each app.",
+      "status": "In effect",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "Order on motions for preliminary injunction, D. Minn. No. 26-cv-02661",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mnd-0_26-cv-02661/pdf/USCOURTS-mnd-0_26-cv-02661-0.pdf",
+          "type": "primary"
+        },
+        {
+          "label": "Courthouse News Service",
+          "url": "https://www.courthousenews.com/judge-blocks-minnesota-ban-on-prediction-markets/",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "il-fantasy-contests-law",
+      "date": "2026-06-16",
+      "scope": "Illinois",
+      "kind": "law",
+      "title": "Illinois law puts fantasy contests under the Gaming Board and its self-exclusion list",
+      "summary": "Public Act 104-0468 took effect on June 16, 2026. It sets 21 as the minimum age for fantasy contests and directs the Gaming Board to include them in its Self-Exclusion Program.",
+      "effect": "On paper only, so far. The implementing rules are pending, and existing operators may continue until 90 days after those rules take effect, so the list does not yet block a fantasy account.",
+      "status": "In force; not yet implemented",
+      "verified": "2026-11-01",
+      "sources": [
+        {
+          "label": "Illinois Public Act 104-0468",
+          "url": "https://www.ilga.gov/documents/legislation/PublicActs/104/104-0468.htm",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "kalshi-selfexclude-io",
+      "date": "2026-04",
+      "scope": "Kalshi",
+      "kind": "platform-policy",
+      "title": "Kalshi joins SelfExclude.io, the first shared exclusion registry for prediction markets",
+      "summary": "Kalshi became the first platform fully integrated with SelfExclude.io, a registry run by the compliance firm IC360 that passes one exclusion to every participating platform. Novig has since joined. Polymarket, Robinhood and others are listed as coming soon.",
+      "effect": "One enrollment can now cover two platforms. Terms run 1 to 12 months and end automatically.",
+      "status": "In effect",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "SelfExclude.io",
+          "url": "https://selfexclude.io/",
+          "type": "primary"
+        },
+        {
+          "label": "Kalshi Help: Voluntary self-exclusion",
+          "url": "https://help.kalshi.com/en/articles/13823789-voluntary-self-exclusion",
+          "type": "primary"
+        },
+        {
+          "label": "PlayUSA",
+          "url": "https://www.playusa.com/news/kalshi-cross-platform-self-exclusion-program/",
+          "type": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "il-sweepstakes-cease-and-desist",
+      "date": "2026-02",
+      "scope": "Illinois",
+      "kind": "enforcement",
+      "title": "Illinois sends cease-and-desist letters to more than 60 sweepstakes casinos",
+      "summary": "The Gaming Board, with the Attorney General, told more than 60 online sweepstakes casinos to stop operating in Illinois.",
+      "effect": "The sites are unlicensed, so the state's self-exclusion list has never applied to them. Any exclusion depends on the operator.",
+      "status": "Letters sent",
+      "verified": "2026-11-01",
+      "sources": [
+        {
+          "label": "Illinois Gaming Board: Cease-and-desist letters",
+          "url": "https://igb.illinois.gov/casino-gambling/cease-and-desist-letters.html",
+          "type": "primary"
+        },
+        {
+          "label": "Illinois Gaming Board release, February 2026",
+          "url": "https://www.illinois.gov/content/dam/soi/en/web/illinois/iisnewsattachments/32173-020526-igb-r-cease-and-desist-online-casinos-final-25025.pdf.pdf",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "id": "sportsbook-brands-prediction-apps",
+      "date": "2025-12-22",
+      "scope": "National",
+      "kind": "launch",
+      "title": "Fanatics, DraftKings and FanDuel open prediction apps outside state gambling rules",
+      "summary": "Fanatics Markets launched on December 3, 2025, DraftKings Predictions on December 19 in 38 states, and FanDuel Predicts on December 22 in five. Each runs under federal derivatives oversight, apart from the company's state-licensed sportsbook.",
+      "effect": "A state self-exclusion covers the company's sportsbook, not its sister app, which needs an exclusion of its own.",
+      "status": "Operating",
+      "verified": "2026-12-02",
+      "sources": [
+        {
+          "label": "DraftKings announcement, December 19, 2025",
+          "url": "https://www.barchart.com/story/news/36711925/draftkings-debuts-predictions-app-entering-prediction-markets",
+          "type": "primary"
+        },
+        {
+          "label": "CDC Gaming, December 22, 2025",
+          "url": "https://cdcgaming.com/brief/fanduel-predicts-launches-in-five-states/",
+          "type": "reporting"
+        },
+        {
+          "label": "Covers, December 19, 2025",
+          "url": "https://www.covers.com/industry/draft-kings-predictions-launches-38-states-december-18-2025",
+          "type": "reporting"
+        }
+      ]
+    }
+  ]
+}
