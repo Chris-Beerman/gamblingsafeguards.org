@@ -1,49 +1,98 @@
 {
   "as_of": "2026-11-05",
   "rows": [
-    {"protection": "Who regulates it",
-     "sportsbook": "The Illinois Gaming Board, under the state's Sports Wagering Act.",
-     "prediction": "The federal Commodity Futures Trading Commission. Illinois's attempt to license and tax these markets has been enjoined by a federal court since October 30, 2026, and is on appeal."},
-    {"protection": "Minimum age",
-     "sportsbook": "21, by statute.",
-     "prediction": "18 on Kalshi, Polymarket US and Robinhood, by their own terms. Interactive Brokers sets 21."},
-    {"protection": "State self-exclusion list",
-     "sportsbook": "Applies. Operators must refuse new accounts, suspend existing ones, void open wagers and refund balances.",
-     "prediction": "Does not apply."},
-    {"protection": "One exclusion across operators",
-     "sportsbook": "Yes. One enrollment covers every Illinois-licensed sportsbook and casino.",
-     "prediction": "Partly. SelfExclude.io covers Kalshi and Novig. Every other platform is excluded one at a time, and a Kalshi exclusion does not reach brokers that sell Kalshi's contracts."},
-    {"protection": "How to enroll",
-     "sportsbook": "In person only, at a sanctioned site, with photo identification. About 30 to 45 minutes.",
-     "prediction": "On a phone, where a tool exists. Robinhood and Coinbase require contacting support; Crypto.com and Interactive Brokers document no tool."},
-    {"protection": "How long it lasts",
-     "sportsbook": "Five years at minimum, then until the Board grants removal.",
-     "prediction": "Whatever each platform offers. Polymarket US: 30 days, 1 year or permanent. SelfExclude.io: 1 to 12 months, ending automatically. Kalshi publishes no terms."},
-    {"protection": "Getting back in",
-     "sportsbook": "A request after five years, supported by a letter from a certified gambling counselor or a psychiatrist, treatment records, a records release and a liability waiver. The Board decides.",
-     "prediction": "Varies. Exclusions on Kalshi and through SelfExclude.io lapse on their own when the term ends. Robinhood re-enables trading after a support review. Several platforms publish nothing."},
-    {"protection": "Marketing to excluded people",
-     "sportsbook": "Prohibited. Targeted marketing to enrollees is barred by rule.",
-     "prediction": "No rule identified. PrizePicks says marketing notifications stop; most platforms publish nothing."},
-    {"protection": "Deposit limits",
-     "sportsbook": "Not yet audited.",
-     "prediction": "Published by Kalshi (a monthly cap), Polymarket US, DraftKings Predictions, FanDuel Predicts, Fanatics Markets and Underdog. Polymarket US delays an increase by 72 hours and Fanatics Markets by 48."},
-    {"protection": "Money in play when the exclusion starts",
-     "sportsbook": "Open wagers are voided. The stake is refunded if the event has not started; if it has, the stake goes to a charity or agency the enrollee names.",
-     "prediction": "Depends on the platform. Kalshi locks open positions until the exclusion ends. Robinhood and Coinbase require closing them first. Fanatics Markets closes them and returns the funds."},
-    {"protection": "Bank and device blocks",
-     "sportsbook": "Card gambling blocks and blocking software generally recognize sportsbooks as gambling.",
-     "prediction": "Less reliable. The apps are listed under Finance in Apple's App Store (checked October 3, 2026), and whether card gambling blocks catch their transactions is unconfirmed."}
+    {
+      "protection": "Who regulates it",
+      "sportsbook": "The Illinois Gaming Board, under the state's Sports Wagering Act.",
+      "prediction": "The federal Commodity Futures Trading Commission. Illinois's attempt to bring sports contracts under its Sports Wagering Act has been enjoined by a federal court since October 30, 2026, and is on appeal."
+    },
+    {
+      "protection": "Minimum age",
+      "sportsbook": "21, by statute.",
+      "prediction": "18 on Kalshi, Polymarket US and Robinhood, by their own terms. Interactive Brokers sets 21."
+    },
+    {
+      "protection": "State self-exclusion list",
+      "sportsbook": "Applies. Operators must refuse new accounts, suspend existing ones, void open wagers and refund balances.",
+      "prediction": "Does not apply."
+    },
+    {
+      "protection": "One exclusion across operators",
+      "sportsbook": "Yes. One enrollment covers every Illinois-licensed sportsbook and casino.",
+      "prediction": "Partly. SelfExclude.io covers Kalshi and Novig. Every other platform is excluded one at a time, and a Kalshi exclusion does not reach brokers that sell Kalshi's contracts."
+    },
+    {
+      "protection": "How to enroll",
+      "sportsbook": "In person only, at a sanctioned site, with photo identification. About 30 to 45 minutes.",
+      "prediction": "On a phone, where a tool exists. Robinhood and Coinbase require contacting support; Crypto.com and Interactive Brokers document no tool."
+    },
+    {
+      "protection": "How long it lasts",
+      "sportsbook": "Five years at minimum, then until the Board grants removal.",
+      "prediction": "Whatever each platform offers. Polymarket US: 30 days, 1 year or permanent. SelfExclude.io: 1 to 12 months, ending automatically. Kalshi publishes no terms."
+    },
+    {
+      "protection": "Getting back in",
+      "sportsbook": "A request after five years, supported by a letter from a certified gambling counselor or a psychiatrist, treatment records, a records release and a liability waiver. The Board decides.",
+      "prediction": "Varies. Exclusions on Kalshi and through SelfExclude.io lapse on their own when the term ends. Robinhood re-enables trading after a support review. Several platforms publish nothing."
+    },
+    {
+      "protection": "Marketing to excluded people",
+      "sportsbook": "Prohibited. Targeted marketing to enrollees is barred by rule.",
+      "prediction": "No rule identified. PrizePicks says marketing notifications stop; most platforms publish nothing."
+    },
+    {
+      "protection": "Deposit limits",
+      "sportsbook": "Not yet audited.",
+      "prediction": "Published by Kalshi (a monthly cap), Polymarket US, DraftKings Predictions, FanDuel Predicts, Fanatics Markets and Underdog. Polymarket US delays an increase by 72 hours and Fanatics Markets by 48."
+    },
+    {
+      "protection": "Money in play when the exclusion starts",
+      "sportsbook": "Open wagers are voided. The stake is refunded if the event has not started; if it has, the stake goes to a charity or agency the enrollee names.",
+      "prediction": "Depends on the platform. Kalshi locks open positions until the exclusion ends. Robinhood and Coinbase require closing them first. Fanatics Markets closes them and returns the funds."
+    },
+    {
+      "protection": "Bank and device blocks",
+      "sportsbook": "Card gambling blocks and blocking software generally recognize sportsbooks as gambling.",
+      "prediction": "Less reliable. Prediction apps are often listed under Finance in Apple's App Store (checked October 3, 2026), and whether card gambling blocks catch their transactions is unconfirmed."
+    }
   ],
   "sources": [
-    {"label": "Illinois Gaming Board: Self-Exclusion Program", "url": "https://igb.illinois.gov/help-for-problem-gamblers/self-exclusion-program.html"},
-    {"label": "230 ILCS 45/25-25 (Sports Wagering Act)", "url": "https://ilga.gov/documents/legislation/ilcs/documents/023000450K25-25.htm"},
-    {"label": "11 Ill. Adm. Code 1900.1730 (sports wagering)", "url": "https://www.ilga.gov/commission/jcar/admincode/011/011019000Q17300R.html"},
-    {"label": "86 Ill. Adm. Code 3000.770, via Cornell LII", "url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-86-SS-3000.770"},
-    {"label": "Kalshi Help: Voluntary self-exclusion", "url": "https://help.kalshi.com/en/articles/13823789-voluntary-self-exclusion"},
-    {"label": "Polymarket US: Trust and safety", "url": "https://polymarket.us/trust"},
-    {"label": "Robinhood Support: Opting out of event contracts", "url": "https://robinhood.com/us/en/support/articles/opting-out-of-event-contracts/"},
-    {"label": "SelfExclude.io", "url": "https://selfexclude.io/"},
-    {"label": "Fanatics Markets: Risk management", "url": "https://www.fanaticsmarkets.com/legal/risk-management"}
+    {
+      "label": "Illinois Gaming Board: Self-Exclusion Program",
+      "url": "https://igb.illinois.gov/help-for-problem-gamblers/self-exclusion-program.html"
+    },
+    {
+      "label": "230 ILCS 45/25-25 (Sports Wagering Act)",
+      "url": "https://ilga.gov/documents/legislation/ilcs/documents/023000450K25-25.htm"
+    },
+    {
+      "label": "11 Ill. Adm. Code 1900.1730 (sports wagering)",
+      "url": "https://www.ilga.gov/commission/jcar/admincode/011/011019000Q17300R.html"
+    },
+    {
+      "label": "86 Ill. Adm. Code 3000.770, via Cornell LII",
+      "url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-86-SS-3000.770"
+    },
+    {
+      "label": "Kalshi Help: Voluntary self-exclusion",
+      "url": "https://help.kalshi.com/en/articles/13823789-voluntary-self-exclusion"
+    },
+    {
+      "label": "Polymarket US: Trust and safety",
+      "url": "https://polymarket.us/trust"
+    },
+    {
+      "label": "Robinhood Support: Opting out of event contracts",
+      "url": "https://robinhood.com/us/en/support/articles/opting-out-of-event-contracts/"
+    },
+    {
+      "label": "SelfExclude.io",
+      "url": "https://selfexclude.io/"
+    },
+    {
+      "label": "Fanatics Markets: Risk management",
+      "url": "https://www.fanaticsmarkets.com/legal/risk-management"
+    }
   ]
 }
