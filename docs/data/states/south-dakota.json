@@ -13,13 +13,13 @@
    "product": "Deadwood casinos",
    "standing": "Licensed by the South Dakota Commission on Gaming",
    "exclusion": "operator",
-   "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan for anyone who asks."
+   "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan, approved by the Commission's executive secretary, for anyone who asks to be excluded."
   },
   {
    "product": "Sports betting in Deadwood",
    "standing": "Licensed by the Commission",
    "exclusion": "operator",
-   "detail": "The sports wagering rules carry their own self-exclusion plan requirement."
+   "detail": "The sports wagering rules include a section titled self-exclusion plan (20:18:35:41). Its text was not read."
   },
   {
    "product": "Video lottery terminals and lottery tickets",
@@ -43,6 +43,10 @@
   {
    "label": "South Dakota Commission on Gaming: administrative rules effective August 9, 2022 (PDF; 20:18:12.01:26, self-exclusion plan)",
    "url": "https://dor.sd.gov/media/bozj5sy4/updated-rules-8-9-22.pdf"
+  },
+  {
+   "label": "South Dakota Administrative Rules chapter 20:18:35, requirements of sports wagering operations (Justia index)",
+   "url": "https://regulations.justia.com/states/south-dakota/title-20/article-20-18/chapter-20-18-35/"
   },
   {
    "label": "South Dakota rules: Commission on Gaming amendment on the self-exclusion plan",

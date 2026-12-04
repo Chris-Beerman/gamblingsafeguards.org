@@ -11,10 +11,10 @@
   {
    "name": "Voluntary Exclusion Program",
    "run_by": "Kansas Racing and Gaming Commission",
-   "reaches": "Kansas casinos. Enrollment is offered at the four state-owned casinos.",
-   "enroll": "In person at any of the four state-owned casinos, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
+   "reaches": "Kansas casinos. Enrollment is offered at the state-owned casinos, of which the page names four.",
+   "enroll": "In person at a state-owned casino, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
    "terms": "Two years or lifetime.",
-   "removal": "Not automatic. After two years the person applies, completes a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
+   "removal": "Not automatic. After two years the person can apply to come off the list, but must first complete a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
    "also": "A person found in a casino can be arrested for trespass and forfeits chips and winnings. Casinos must take the person off marketing lists and refuse check cashing and player programs."
   },
   {
@@ -28,7 +28,7 @@
  "coverage": [
   {
    "product": "State-owned casinos",
-   "standing": "Four casinos regulated by the Kansas Racing and Gaming Commission",
+   "standing": "Regulated by the Kansas Racing and Gaming Commission",
    "exclusion": "state",
    "detail": "Voluntary Exclusion Program."
   },

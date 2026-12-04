@@ -5,16 +5,16 @@
  "status": "first-read",
  "last_verified": "2026-12-03",
  "headline": "one online list, for mobile sports betting only",
- "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. It does not cover fantasy sports, and a lifetime entry cannot be undone.",
+ "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. Fantasy sports are handled operator by operator, and a lifetime entry cannot be undone.",
  "reach": "Mobile sports betting",
  "programs": [
   {
    "name": "Vermont Self-Exclusion List",
    "run_by": "Published by the Vermont Department of Liquor and Lottery",
-   "reaches": "Legal mobile sports wagering in Vermont. Operators may also shut the person out of their services elsewhere. The page says fantasy sports are not covered.",
-   "enroll": "Online only, through an account on the Department's exclusion list system, with photo ID and a selfie.",
+   "reaches": "Legal mobile sports wagering in Vermont. Operators may choose to shut the person out of their services elsewhere too. The page says fantasy sports are handled separately, with each fantasy licensee.",
+   "enroll": "Online, through an account on the Department's exclusion list system, with photo ID and a selfie. No other route is described on the page read.",
    "terms": "One year, three years, five years or lifetime.",
-   "removal": "Only on request, and only after a one-year, three-year or five-year period has run. A lifetime entry cannot be removed."
+   "removal": "A person can remove themselves once a one-year, three-year or five-year period has ended. The page read does not say that an entry lapses by itself. A lifetime entry cannot be removed."
   }
  ],
  "coverage": [
@@ -28,7 +28,7 @@
    "product": "Fantasy sports",
    "standing": "Licensed in Vermont",
    "exclusion": "operator",
-   "detail": "The Department says its list does not cover fantasy sports; a person must opt out with each fantasy operator."
+   "detail": "The Department says self-exclusion for fantasy sports is arranged with each fantasy licensee, not through its list."
   },
   {
    "product": "Vermont Lottery",

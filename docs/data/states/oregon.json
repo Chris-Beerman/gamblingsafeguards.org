@@ -5,15 +5,15 @@
  "status": "first-read",
  "last_verified": "2026-12-03",
  "headline": "no state-run list found; the Lottery's page describes limits, not exclusion",
- "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in its sports betting app and to a helpline, and describes no way to exclude yourself.",
+ "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in the DraftKings app and to a helpline, and describes no way to exclude yourself.",
  "reach": "",
  "programs": [],
  "coverage": [
   {
-   "product": "Sports betting in the Lottery's app",
-   "standing": "Offered through the Oregon Lottery",
+   "product": "Sports betting (the DraftKings app)",
+   "standing": "The sports betting app named on the Oregon Lottery's page",
    "exclusion": "operator",
-   "detail": "The Lottery's page says the app has tools for setting limits. It describes no self-exclusion."
+   "detail": "The Lottery's page says the DraftKings app has tools to help a player keep to limits. It describes no self-exclusion."
   },
   {
    "product": "Video lottery terminals in bars and restaurants",

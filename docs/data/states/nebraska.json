@@ -11,16 +11,16 @@
   {
    "name": "Voluntary Self-Exclusion Program",
    "run_by": "Nebraska Racing and Gaming Commission",
-   "reaches": "All gaming establishments licensed by the Commission. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
-   "enroll": "On the Commission's enrollment form, or electronically through the National Voluntary Self-Exclusion Program, which the Commission adopted in December 2025.",
+   "reaches": "Entering gaming areas and wagering at all gaming establishments licensed by the Commission, and wagering on live or simulcast horse races. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
+   "enroll": "In person at a casino before a designated agent, at the Commission, or by mail or email to the Commission. The Commission's site says applications can also be submitted electronically through the National Voluntary Self-Exclusion Program, which it adopted in December 2025.",
    "terms": "One year, three years, five years or lifetime.",
-   "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run, with an exit session conducted by an approved agent. The Commission then has five business days to act.",
-   "also": "A listed person cannot collect winnings. Casinos suspend credit and withhold complimentary services."
+   "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run. The person books an appointment, completes an exit session and signs the petition, and the Commission then has five business days to act. The policy says a lifetime exclusion is permanent.",
+   "also": "A person who breaks the exclusion can be removed and forfeits winnings. Casinos suspend credit and withhold complimentary services."
   }
  ],
  "coverage": [
   {
-   "product": "Racetrack casinos, and betting at licensed racetrack enclosures",
+   "product": "Racetrack casinos, and betting on live or simulcast horse races",
    "standing": "Licensed by the Nebraska Racing and Gaming Commission",
    "exclusion": "state",
    "detail": "Voluntary Self-Exclusion Program."

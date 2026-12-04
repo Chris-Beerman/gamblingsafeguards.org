@@ -4,7 +4,7 @@
  "slug": "louisiana",
  "status": "first-read",
  "last_verified": "2026-12-03",
- "headline": "one list for the Board's casinos, five years at least, and a hearing to leave",
+ "headline": "one list for the Board's casinos, five years at least, and a hearing to leave; video poker is exempt",
  "lede": "Louisiana's Gaming Control Board keeps a self-exclusion list for the casino gaming establishments it regulates. It is joined in person at a State Police office, lasts at least five years and ends only after a hearing.",
  "reach": "Casino gaming establishments",
  "programs": [
@@ -15,7 +15,7 @@
    "enroll": "In person at a State Police gaming field office (Baton Rouge, Breaux Bridge, Lake Charles, New Orleans or Bossier City), with photo ID. Staff take a photograph.",
    "terms": "At least five years. It does not end by itself.",
    "removal": "After five years the person may ask in writing for a hearing, with a written recommendation from a qualified mental health professional. The name comes off only if the Board decides there is no longer a basis for the listing.",
-   "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalized $25,000 for willfully failing to exclude a listed person."
+   "also": "Winnings, chips and credits are withheld and sent to the state, and the person is subject to arrest. A casino that willfully fails to exclude a listed person faces a $25,000 penalty or administrative action."
   }
  ],
  "coverage": [
@@ -32,10 +32,16 @@
    "detail": "The pages read speak of casino gaming establishments and do not name sports wagering."
   },
   {
-   "product": "Video poker in bars and truck stops, and fantasy sports",
+   "product": "Video poker in bars and truck stops",
+   "standing": "Licensed in Louisiana",
+   "exclusion": "none",
+   "detail": "The statute printed with the Board's instructions says the section that sets up the self-exclusion list does not apply to video draw poker licensees, apart from a helpline sign, and tells the Board to adopt separate rules for them. Those rules were not read."
+  },
+  {
+   "product": "Fantasy sports",
    "standing": "Legal in Louisiana",
    "exclusion": "unread",
-   "detail": "Not named on the pages read."
+   "detail": "Not named in the documents read."
   },
   {
    "product": "Louisiana Lottery and tribal casinos",
@@ -45,7 +51,7 @@
   }
  ],
  "unread": [
-  "Whether the list reaches sports betting apps, video poker outlets and fantasy contests.",
+  "Whether the list reaches sports betting apps and fantasy contests, and the separate compulsive gambling rules for video poker licensees.",
   "The Louisiana Lottery, and each tribal casino's own policy.",
   "The statute and rule the instructions cite (La. R.S. 27:27.1 and LAC 42:III.304), read in full."
  ],

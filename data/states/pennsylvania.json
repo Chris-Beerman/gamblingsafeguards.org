@@ -19,7 +19,7 @@
   {
    "name": "iGaming Self-Exclusion",
    "run_by": "Pennsylvania Gaming Control Board",
-   "reaches": "Online casino games and online sports wagering sites.",
+   "reaches": "Online gaming. The Board's question-and-answer page speaks of iGaming websites as including sports wagering sites, but the pages read do not set out the program's reach in so many words.",
    "enroll": "The same site and offices. Each list is selected separately.",
    "terms": "One year, five years or lifetime.",
    "removal": "A one-year or five-year exclusion expires by itself unless the person extends it. Lifetime does not expire."
@@ -49,10 +49,10 @@
    "detail": "Casino Self-Exclusion."
   },
   {
-   "product": "Online casino and online sports betting",
+   "product": "Online casino gaming, and online sports betting",
    "standing": "Licensed by the Board",
    "exclusion": "separate",
-   "detail": "iGaming Self-Exclusion, selected separately. The Board notes a licensee may choose to apply one exclusion more widely."
+   "detail": "iGaming Self-Exclusion, selected separately. Whether it takes in every online sports betting site was not confirmed. The Board notes a licensee may choose to apply one exclusion more widely."
   },
   {
    "product": "Video gaming terminals at truck stops",
@@ -80,6 +80,7 @@
   }
  ],
  "unread": [
+  "Exactly what the iGaming list covers, including online sports betting, read from the regulation.",
   "The Pennsylvania Lottery's own program for online games.",
   "Horse race wagering, and the skill-game machines found outside casinos.",
   "The removal rules for the three lists other than casinos, read from the regulations themselves."

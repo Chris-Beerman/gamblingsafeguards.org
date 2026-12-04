@@ -101,7 +101,7 @@
      "name": "Casino self-exclusion",
      "run_by": "Arizona Department of Gaming",
      "reaches": "All Arizona tribal casinos, including their restaurants, hotels and concert venues.",
-     "enroll": "By mail, with a notarized form and a current color photograph; in person by appointment at the Department's Phoenix office; or online using a remote notary.",
+     "enroll": "By mail, with a notarized form and a current color photograph; in person by appointment with the Department; or online using a remote notary.",
      "terms": "One, five or ten years. The Department calls it irrevocable for the term chosen.",
      "removal": "The name is removed when the period ends, and no notice is sent. To continue, the person files a new notarized form and photograph.",
      "also": "An excluded person cannot collect winnings or recover losses, and may be cited or arrested for trespass at the tribal gaming office's discretion."
@@ -348,9 +348,9 @@
      "name": "Connecticut Gaming Self-Exclusion",
      "run_by": "Connecticut Department of Consumer Protection, Gaming Division",
      "reaches": "The page cites a regulation covering online casino gaming, retail and online sports wagering, fantasy contests, keno and online lottery ticket sales.",
-     "enroll": "Online only, through the Department's sign-up page.",
+     "enroll": "Online, through the Department's sign-up form. No other route is described on the page read.",
      "terms": "One year, five years or lifetime.",
-     "removal": "Not automatic. After a one-year or five-year term the person must start a removal request. A lifetime exclusion cannot be removed.",
+     "removal": "Once a one-year or five-year period ends the person can start the removal process. The page read does not say whether the exclusion would end without it. A lifetime exclusion cannot be removed.",
      "also": "The program's terms say licensees use the list to deny gaming services and stop gaming marketing, and that a licensee may apply stricter rules of its own."
     }
    ],
@@ -415,17 +415,17 @@
    "status": "first-read",
    "last_verified": "2026-12-03",
    "headline": "one list, joined in person in Dover, for the three casinos and their online sites",
-   "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and leaving, means going to the Lottery office in Dover.",
+   "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and asking to be reinstated, means going to the Lottery office in Dover.",
    "reach": "Casinos, online casino, the Lottery's gaming and sports app",
    "programs": [
     {
      "name": "Self-Exclusion Program",
      "run_by": "Delaware Lottery",
      "reaches": "Gaming at the three licensed video lottery agents (Delaware Park, Bally's Dover and Harrington Raceway), their online gaming sites, and the Lottery's gaming and sports mobile app.",
-     "enroll": "In person only, at the Delaware Lottery office in Dover. An appointment is recommended. Forms are not mailed out.",
-     "terms": "One year, five years or lifetime.",
-     "removal": "Not automatic. After a one-year or five-year term the person must come to the Lottery office in person to ask to be removed. A lifetime exclusion cannot be removed.",
-     "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are forfeited."
+     "enroll": "In person at the Delaware Lottery office in Dover. An appointment is recommended and walk-ins are taken when possible. The page says forms cannot be requested by phone and mailed.",
+     "terms": "A minimum of one year, a minimum of five years, or lifetime.",
+     "removal": "After a one-year or five-year term the person may appear in person at the Lottery office and ask to be reinstated. A lifetime exclusion cannot be removed.",
+     "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are subject to forfeiture."
     }
    ],
    "coverage": [
@@ -533,7 +533,7 @@
      "product": "Pari-mutuel facilities with slot machines",
      "standing": "Licensed by the Florida Gaming Control Commission",
      "exclusion": "operator",
-     "detail": "A state rule has each slot machine licensee keep its own exclusion list, and treats people self-excluded as compulsive gamblers as a separate group. State law requires licensees to train staff and work with a compulsive gambling prevention program."
+     "detail": "A state rule has each slot machine licensee keep its own exclusion list, which also carries people who have excluded themselves, and make every reasonable effort to remove a listed person. The rule creates no statewide self-exclusion list. State law requires licensees to train staff and work with a compulsive gambling prevention program."
     },
     {
      "product": "Cardrooms and race wagering",
@@ -733,7 +733,7 @@
      "reaches": "All Indiana casinos. The Commission's brochure says it also applies at the Four Winds South Bend tribal casino, under the state's compact with the Pokagon Band of Potawatomi.",
      "enroll": "Online with an identity check, in person at a casino or the Commission's Indianapolis office, or through a designated problem gambling treatment provider.",
      "terms": "One year, five years or lifetime.",
-     "removal": "Not automatic. After the term ends the person files a written request for removal with photo ID, and stays excluded until the Commission accepts it in writing.",
+     "removal": "Not automatic. After the term ends the person asks for removal, at the Commission's office, at a casino, by mail or online, with photo ID, and stays excluded until the Commission accepts the form and replies in writing.",
      "also": "The brochure says winnings found on a participant in a casino are forfeited, a participant found there can be arrested for trespass, and participants come off casino and sports wagering marketing lists."
     },
     {
@@ -743,7 +743,7 @@
      "enroll": "Online, through the Commission's site.",
      "terms": "One year or five years.",
      "removal": "Not automatic. The restriction continues past the chosen term until the person asks to be removed, in person, by mail or online, and the Commission confirms in writing.",
-     "also": "Winnings are forfeited, and operators must stop direct marketing to the person."
+     "also": "A participant found gambling on a mobile sports wagering site forfeits the winnings, and operators must stop direct marketing to the person."
     }
    ],
    "coverage": [
@@ -893,10 +893,10 @@
     {
      "name": "Voluntary Exclusion Program",
      "run_by": "Kansas Racing and Gaming Commission",
-     "reaches": "Kansas casinos. Enrollment is offered at the four state-owned casinos.",
-     "enroll": "In person at any of the four state-owned casinos, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
+     "reaches": "Kansas casinos. Enrollment is offered at the state-owned casinos, of which the page names four.",
+     "enroll": "In person at a state-owned casino, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
      "terms": "Two years or lifetime.",
-     "removal": "Not automatic. After two years the person applies, completes a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
+     "removal": "Not automatic. After two years the person can apply to come off the list, but must first complete a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
      "also": "A person found in a casino can be arrested for trespass and forfeits chips and winnings. Casinos must take the person off marketing lists and refuse check cashing and player programs."
     },
     {
@@ -910,7 +910,7 @@
    "coverage": [
     {
      "product": "State-owned casinos",
-     "standing": "Four casinos regulated by the Kansas Racing and Gaming Commission",
+     "standing": "Regulated by the Kansas Racing and Gaming Commission",
      "exclusion": "state",
      "detail": "Voluntary Exclusion Program."
     },
@@ -1037,7 +1037,7 @@
    "slug": "louisiana",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "one list for the Board's casinos, five years at least, and a hearing to leave",
+   "headline": "one list for the Board's casinos, five years at least, and a hearing to leave; video poker is exempt",
    "lede": "Louisiana's Gaming Control Board keeps a self-exclusion list for the casino gaming establishments it regulates. It is joined in person at a State Police office, lasts at least five years and ends only after a hearing.",
    "reach": "Casino gaming establishments",
    "programs": [
@@ -1048,7 +1048,7 @@
      "enroll": "In person at a State Police gaming field office (Baton Rouge, Breaux Bridge, Lake Charles, New Orleans or Bossier City), with photo ID. Staff take a photograph.",
      "terms": "At least five years. It does not end by itself.",
      "removal": "After five years the person may ask in writing for a hearing, with a written recommendation from a qualified mental health professional. The name comes off only if the Board decides there is no longer a basis for the listing.",
-     "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalized $25,000 for willfully failing to exclude a listed person."
+     "also": "Winnings, chips and credits are withheld and sent to the state, and the person is subject to arrest. A casino that willfully fails to exclude a listed person faces a $25,000 penalty or administrative action."
     }
    ],
    "coverage": [
@@ -1065,10 +1065,16 @@
      "detail": "The pages read speak of casino gaming establishments and do not name sports wagering."
     },
     {
-     "product": "Video poker in bars and truck stops, and fantasy sports",
+     "product": "Video poker in bars and truck stops",
+     "standing": "Licensed in Louisiana",
+     "exclusion": "none",
+     "detail": "The statute printed with the Board's instructions says the section that sets up the self-exclusion list does not apply to video draw poker licensees, apart from a helpline sign, and tells the Board to adopt separate rules for them. Those rules were not read."
+    },
+    {
+     "product": "Fantasy sports",
      "standing": "Legal in Louisiana",
      "exclusion": "unread",
-     "detail": "Not named on the pages read."
+     "detail": "Not named in the documents read."
     },
     {
      "product": "Louisiana Lottery and tribal casinos",
@@ -1078,7 +1084,7 @@
     }
    ],
    "unread": [
-    "Whether the list reaches sports betting apps, video poker outlets and fantasy contests.",
+    "Whether the list reaches sports betting apps and fantasy contests, and the separate compulsive gambling rules for video poker licensees.",
     "The Louisiana Lottery, and each tribal casino's own policy.",
     "The statute and rule the instructions cite (La. R.S. 27:27.1 and LAC 42:III.304), read in full."
    ],
@@ -1107,10 +1113,10 @@
      "name": "Self-exclusion list",
      "run_by": "Maine Gambling Control Board, Department of Public Safety (rule Chapter 13, last amended effective October 4, 2025)",
      "reaches": "Whichever of these the person selects: casinos, slot facilities, advance deposit wagering, fantasy contests and sports wagering.",
-     "enroll": "In person at a Board office, at a licensed casino or slot facility, or at an office of the state's problem gambling services provider; by a virtual meeting requested through the Gambling Control Unit; or through an internet wagering operator's platform. Photo ID is required.",
+     "enroll": "In person at a Board office, at a licensed casino or slot facility or other in-person facility, or at an office of the state's problem gambling services provider; by a virtual meeting requested through the Gambling Control Unit; or through an internet wagering operator's platform. Photo ID is required.",
      "terms": "One year, three years, five years or lifetime.",
-     "removal": "A fixed term ends automatically; the rule sets the end at the last day of the month of the original exclusion. A lifetime exclusion can be lifted only by petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
-     "also": "Operators must keep excluded people off the gaming floor and digital platforms, close their player cards or accounts and stop comps and promotions. Winnings are intercepted and forfeited."
+     "removal": "A fixed term ends automatically; the rule sets the end at the last day of the month of the original self-exclusion. For a lifetime exclusion the rule provides a petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
+     "also": "Operators must, as far as practicable, refuse excluded people access to the gaming floor and digital platforms, close their player cards or accounts and stop comps and promotions. Winnings are intercepted and passed to the Board, and are forfeited unless the person asks for a hearing within 30 days."
     }
    ],
    "coverage": [
@@ -1173,7 +1179,7 @@
     {
      "name": "Voluntary Exclusion Program: casinos",
      "run_by": "Maryland Lottery and Gaming Control Agency",
-     "reaches": "Entering or gambling at any Maryland casino. Casinos must also drop the person from direct marketing and refuse check cashing and credit card advances.",
+     "reaches": "Entering or gambling at any Maryland casino. The person is also taken off casino direct marketing and barred from cashing checks or taking credit card advances at a casino.",
      "enroll": "In person only: at the agency's Baltimore headquarters by appointment, or at any Maryland casino, with photo ID.",
      "terms": "Two years or lifetime.",
      "removal": "Not automatic. After two years the person applies for removal, is assessed by a state-certified problem gambling professional, completes any recommended treatment and a prevention program, and the agency decides. The page read does not say whether a lifetime exclusion can be lifted.",
@@ -1383,11 +1389,11 @@
     {
      "name": "Self-Exclusion Program",
      "run_by": "Mississippi Gaming Commission",
-     "reaches": "All state-regulated casinos in Mississippi.",
-     "enroll": "The Commission's user guide describes an online application: create an account, upload photographs of ID, submit the request. An older question-and-answer page on the Commission's site, and the regulation as published, say the person must appear at a Commission office.",
+     "reaches": "All state-regulated casinos in Mississippi, including casino property, restaurants and events.",
+     "enroll": "Online, with an email address, identification and photographs, according to the program page and user guide; the Commission offers a device at its offices to anyone without one. An older question-and-answer page on the Commission's site, and the regulation as published, say the person must appear at a Commission office.",
      "terms": "The program page gives a minimum of three years, and the user guide a choice of three to ten years, with lifetime open only to someone who already has an exclusion on file. The older page and the regulation give a minimum of five years, up to lifetime.",
      "removal": "The older page says a name comes off automatically when the chosen period ends, except for lifetime, and cannot come off early.",
-     "also": "The request form says a person's details may be passed to the Louisiana and Choctaw gaming commissions for casinos in those jurisdictions."
+     "also": "Enrollees are taken off casino marketing lists. The request form says a person's details may be passed to the Louisiana and Choctaw gaming commissions for casinos in those jurisdictions."
     }
    ],
    "coverage": [
@@ -1597,16 +1603,16 @@
     {
      "name": "Voluntary Self-Exclusion Program",
      "run_by": "Nebraska Racing and Gaming Commission",
-     "reaches": "All gaming establishments licensed by the Commission. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
-     "enroll": "On the Commission's enrollment form, or electronically through the National Voluntary Self-Exclusion Program, which the Commission adopted in December 2025.",
+     "reaches": "Entering gaming areas and wagering at all gaming establishments licensed by the Commission, and wagering on live or simulcast horse races. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
+     "enroll": "In person at a casino before a designated agent, at the Commission, or by mail or email to the Commission. The Commission's site says applications can also be submitted electronically through the National Voluntary Self-Exclusion Program, which it adopted in December 2025.",
      "terms": "One year, three years, five years or lifetime.",
-     "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run, with an exit session conducted by an approved agent. The Commission then has five business days to act.",
-     "also": "A listed person cannot collect winnings. Casinos suspend credit and withhold complimentary services."
+     "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run. The person books an appointment, completes an exit session and signs the petition, and the Commission then has five business days to act. The policy says a lifetime exclusion is permanent.",
+     "also": "A person who breaks the exclusion can be removed and forfeits winnings. Casinos suspend credit and withhold complimentary services."
     }
    ],
    "coverage": [
     {
-     "product": "Racetrack casinos, and betting at licensed racetrack enclosures",
+     "product": "Racetrack casinos, and betting on live or simulcast horse races",
      "standing": "Licensed by the Nebraska Racing and Gaming Commission",
      "exclusion": "state",
      "detail": "Voluntary Self-Exclusion Program."
@@ -1787,15 +1793,15 @@
    "slug": "new-jersey",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "one list with two settings, online only or casinos and online together",
-   "lede": "New Jersey's Division of Gaming Enforcement offers two self-exclusions. One covers online gaming and sports betting. The other adds the casinos, simulcasting and racetrack sportsbooks. Neither ends without a request.",
+   "headline": "one program with two registrations, online and property",
+   "lede": "New Jersey's Division of Gaming Enforcement takes two self-exclusion registrations: one for internet gaming and sports wagering, and one it calls property. Removal has to be requested once the chosen period has run.",
    "reach": "Casinos, online casino, sports betting",
    "programs": [
     {
      "name": "Voluntary Self-Exclusion",
      "run_by": "New Jersey Division of Gaming Enforcement",
-     "reaches": "Two options. Internet gaming and sports wagering covers online gaming and sports betting. Property covers casino and simulcasting activities and racetrack sports wagering, as well as internet gaming and sports wagering.",
-     "enroll": "Online for either option; by phone to arrange a video or in-person conference; or in person at a New Jersey racetrack.",
+     "reaches": "Two registrations: internet gaming and sports wagering, and property. The page also names a form covering casino and simulcasting activities, racetrack sports wagering, and internet gaming and sports wagering, without saying in so many words which registration it belongs to.",
+     "enroll": "Online for either registration; by phone to arrange a video or in-person conference; or in person at a New Jersey racetrack.",
      "terms": "The page read gives a minimum of one year or five years. It does not mention a lifetime option.",
      "removal": "Only on request, through the Division's removal page, once the chosen period has run."
     }
@@ -1805,19 +1811,19 @@
      "product": "Atlantic City casinos",
      "standing": "Regulated by the Division of Gaming Enforcement",
      "exclusion": "state",
-     "detail": "Voluntary Self-Exclusion, property option."
+     "detail": "The property registration, as far as the page read shows. It does not spell out what each registration covers."
     },
     {
      "product": "Online casino gaming",
      "standing": "Regulated by the Division",
      "exclusion": "state",
-     "detail": "Either option."
+     "detail": "The internet gaming and sports wagering registration."
     },
     {
      "product": "Sports betting, online and at racetracks",
      "standing": "Regulated by the Division",
      "exclusion": "state",
-     "detail": "Online under either option; racetrack sportsbooks under the property option."
+     "detail": "Online under the internet gaming and sports wagering registration. The page names a form that also covers racetrack sports wagering."
     },
     {
      "product": "New Jersey Lottery",
@@ -1833,6 +1839,7 @@
     }
    ],
    "unread": [
+    "Exactly what the property registration covers, read from the registration form itself.",
     "Whether a lifetime exclusion is offered, and what happens to winnings, neither of which the page read states.",
     "The New Jersey Lottery's responsible gaming pages.",
     "Horse race wagering at the tracks and through account wagering, and fantasy contests."
@@ -1850,14 +1857,14 @@
    "slug": "new-mexico",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "a state list joined in person in Albuquerque; the page read does not say what it covers",
-   "lede": "New Mexico's Gaming Control Board takes self-exclusion requests in person, by appointment, in Albuquerque, for a minimum of one year. The page read does not list the venues covered. It says tribes may exclude the person at their discretion.",
+   "headline": "a state list joined at a meeting in Albuquerque; the page read does not say what it covers",
+   "lede": "New Mexico's Gaming Control Board takes self-exclusion requests at a meeting at its Albuquerque office, booked online, for a minimum of one year. The page read does not list the venues covered.",
    "reach": "Not stated on the page read",
    "programs": [
     {
      "name": "Self-exclusion",
      "run_by": "New Mexico Gaming Control Board",
-     "enroll": "In person at the Board's Albuquerque office, at a meeting booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
+     "enroll": "At a meeting held at the Board's Albuquerque office, booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
      "terms": "At least one year. Longer terms are not described on the page read."
     }
    ],
@@ -1872,7 +1879,7 @@
      "product": "Tribal casinos",
      "standing": "Run by tribal nations",
      "exclusion": "venue",
-     "detail": "The Board's page says a tribal casino may, at the tribe's discretion, exclude a person who has self-excluded with the Board."
+     "detail": "The applicant must acknowledge that tribal casinos may, at the tribe's discretion, exclude a person from all tribal facilities on the reservation. The page does not say the Board's list is sent to them."
     },
     {
      "product": "New Mexico Lottery",
@@ -1912,10 +1919,10 @@
      "name": "Voluntary Self-Exclusion",
      "run_by": "New York State Gaming Commission",
      "reaches": "Commercial casinos, video lottery games, sports wagering, internet and account wagering, on-track and off-track pari-mutuel wagering, interactive fantasy sports, charitable gaming, New York Lottery draw and instant games and Quick Draw, and any gaming that later comes under the Commission.",
-     "enroll": "A form and a recent photograph, handed in at a licensed gaming facility, mailed (notarized) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
+     "enroll": "A form and a recent photograph, handed in at a licensed gaming facility's problem gambling intake area, mailed (notarized) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
      "terms": "One year, three years, five years or lifetime.",
      "removal": "A one-year, three-year or five-year exclusion ends and the person is removed, unless they file a new form within 30 days. The page read does not say how a lifetime exclusion can end.",
-     "also": "Winnings are forfeited, and a person found at a licensed facility can be arrested for trespass."
+     "also": "Winnings are forfeited, and a person found at a licensed facility may be subject to arrest for trespass."
     }
    ],
    "coverage": [
@@ -2102,7 +2109,7 @@
      "run_by": "Ohio Casino Control Commission and Ohio Lottery Commission, as one combined program",
      "reaches": "All casino facilities, all video lottery terminal facilities at racetracks, sports gaming online and at sports gaming facilities, and the Lottery's own sports gaming product.",
      "enroll": "Through the program's online portal, or in person at a casino or a video lottery terminal facility.",
-     "terms": "One year, five years or lifetime.",
+     "terms": "A minimum of one year, a minimum of five years, or lifetime.",
      "removal": "Not automatic. After the minimum period the person applies for removal. Leaving a lifetime exclusion takes at least five years in the program, the program's problem gambling education course and an application."
     }
    ],
@@ -2166,8 +2173,8 @@
    "slug": "oklahoma",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "the Lottery blocks large prize claims; casino exclusion runs through a nonprofit and the tribes",
-   "lede": "The Oklahoma Lottery offers a lifetime agreement that blocks prize claims over $600. For casinos, the state keeps no list: a nonprofit runs a shared exclusion that it says reaches 17 tribal gaming bodies and one racetrack casino.",
+   "headline": "the Lottery blocks large prize claims; casino exclusion runs through an association and the tribes",
+   "lede": "The Oklahoma Lottery offers a lifetime agreement that blocks prize claims over $600. For casinos, no state list was found: an association runs a shared exclusion whose page lists 17 participants, most of them tribal gaming bodies.",
    "reach": "Lottery prize claims",
    "programs": [
     {
@@ -2175,7 +2182,8 @@
      "run_by": "Oklahoma Lottery",
      "reaches": "Cashing lottery prizes worth more than $600.",
      "enroll": "Information and forms from Lottery headquarters in Oklahoma City, or by mail.",
-     "terms": "Lifetime."
+     "terms": "Lifetime.",
+     "also": "The Lottery's page for this program was read from a search engine's copy. When opened directly on December 3, 2026 the address redirected to the Lottery's home page, so whether the program is still offered needs confirming."
     }
    ],
    "coverage": [
@@ -2189,10 +2197,11 @@
      "product": "Tribal casinos and Remington Park",
      "standing": "Run by tribal nations under compacts; one racetrack casino",
      "exclusion": "shared",
-     "detail": "The Oklahoma Association on Problem Gambling and Gaming, a nonprofit, runs one enrollment that it says is honored by 17 tribal gaming bodies and Remington Park, with others free to join. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarized mail, or in person in Norman."
+     "detail": "The Oklahoma Association on Problem Gambling and Gaming runs one enrollment and says a person is then added to ban lists at casinos across Oklahoma. Its page listed 17 participants when read, Remington Park among them, and says tribal nations may opt in at any time. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarized mail, or in person in Norman."
     }
    ],
    "unread": [
+    "Whether the Lottery's self-exclusion program is still offered, and where its page now lives.",
     "Which tribes take part in the shared program and which do not.",
     "Whether the Lottery's program stops purchases, and how it ends.",
     "Horse race wagering away from Remington Park."
@@ -2200,12 +2209,13 @@
    "sources": [
     {
      "label": "Oklahoma Lottery: Self Exclusion Program",
-     "url": "https://lottery.ok.gov/play-responsibly/self-exclusion"
+     "url": "https://lottery.ok.gov/play-responsibly/self-exclusion",
+     "type": "Read from a search engine's copy on December 3, 2026; the address now redirects to the Lottery's home page"
     },
     {
      "label": "Oklahoma Association on Problem Gambling and Gaming: self-exclusion",
      "url": "https://www.oapgg.org/self-exclusion",
-     "type": "Nonprofit that runs the shared casino program"
+     "type": "Association that runs the shared casino program"
     }
    ]
   },
@@ -2216,15 +2226,15 @@
    "status": "first-read",
    "last_verified": "2026-12-03",
    "headline": "no state-run list found; the Lottery's page describes limits, not exclusion",
-   "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in its sports betting app and to a helpline, and describes no way to exclude yourself.",
+   "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in the DraftKings app and to a helpline, and describes no way to exclude yourself.",
    "reach": "",
    "programs": [],
    "coverage": [
     {
-     "product": "Sports betting in the Lottery's app",
-     "standing": "Offered through the Oregon Lottery",
+     "product": "Sports betting (the DraftKings app)",
+     "standing": "The sports betting app named on the Oregon Lottery's page",
      "exclusion": "operator",
-     "detail": "The Lottery's page says the app has tools for setting limits. It describes no self-exclusion."
+     "detail": "The Lottery's page says the DraftKings app has tools to help a player keep to limits. It describes no self-exclusion."
     },
     {
      "product": "Video lottery terminals in bars and restaurants",
@@ -2283,7 +2293,7 @@
     {
      "name": "iGaming Self-Exclusion",
      "run_by": "Pennsylvania Gaming Control Board",
-     "reaches": "Online casino games and online sports wagering sites.",
+     "reaches": "Online gaming. The Board's question-and-answer page speaks of iGaming websites as including sports wagering sites, but the pages read do not set out the program's reach in so many words.",
      "enroll": "The same site and offices. Each list is selected separately.",
      "terms": "One year, five years or lifetime.",
      "removal": "A one-year or five-year exclusion expires by itself unless the person extends it. Lifetime does not expire."
@@ -2313,10 +2323,10 @@
      "detail": "Casino Self-Exclusion."
     },
     {
-     "product": "Online casino and online sports betting",
+     "product": "Online casino gaming, and online sports betting",
      "standing": "Licensed by the Board",
      "exclusion": "separate",
-     "detail": "iGaming Self-Exclusion, selected separately. The Board notes a licensee may choose to apply one exclusion more widely."
+     "detail": "iGaming Self-Exclusion, selected separately. Whether it takes in every online sports betting site was not confirmed. The Board notes a licensee may choose to apply one exclusion more widely."
     },
     {
      "product": "Video gaming terminals at truck stops",
@@ -2344,6 +2354,7 @@
     }
    ],
    "unread": [
+    "Exactly what the iGaming list covers, including online sports betting, read from the regulation.",
     "The Pennsylvania Lottery's own program for online games.",
     "Horse race wagering, and the skill-game machines found outside casinos.",
     "The removal rules for the three lists other than casinos, read from the regulations themselves."
@@ -2494,13 +2505,13 @@
      "product": "Deadwood casinos",
      "standing": "Licensed by the South Dakota Commission on Gaming",
      "exclusion": "operator",
-     "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan for anyone who asks."
+     "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan, approved by the Commission's executive secretary, for anyone who asks to be excluded."
     },
     {
      "product": "Sports betting in Deadwood",
      "standing": "Licensed by the Commission",
      "exclusion": "operator",
-     "detail": "The sports wagering rules carry their own self-exclusion plan requirement."
+     "detail": "The sports wagering rules include a section titled self-exclusion plan (20:18:35:41). Its text was not read."
     },
     {
      "product": "Video lottery terminals and lottery tickets",
@@ -2524,6 +2535,10 @@
     {
      "label": "South Dakota Commission on Gaming: administrative rules effective August 9, 2022 (PDF; 20:18:12.01:26, self-exclusion plan)",
      "url": "https://dor.sd.gov/media/bozj5sy4/updated-rules-8-9-22.pdf"
+    },
+    {
+     "label": "South Dakota Administrative Rules chapter 20:18:35, requirements of sports wagering operations (Justia index)",
+     "url": "https://regulations.justia.com/states/south-dakota/title-20/article-20-18/chapter-20-18-35/"
     },
     {
      "label": "South Dakota rules: Commission on Gaming amendment on the self-exclusion plan",
@@ -2702,16 +2717,16 @@
    "status": "first-read",
    "last_verified": "2026-12-03",
    "headline": "one online list, for mobile sports betting only",
-   "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. It does not cover fantasy sports, and a lifetime entry cannot be undone.",
+   "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. Fantasy sports are handled operator by operator, and a lifetime entry cannot be undone.",
    "reach": "Mobile sports betting",
    "programs": [
     {
      "name": "Vermont Self-Exclusion List",
      "run_by": "Published by the Vermont Department of Liquor and Lottery",
-     "reaches": "Legal mobile sports wagering in Vermont. Operators may also shut the person out of their services elsewhere. The page says fantasy sports are not covered.",
-     "enroll": "Online only, through an account on the Department's exclusion list system, with photo ID and a selfie.",
+     "reaches": "Legal mobile sports wagering in Vermont. Operators may choose to shut the person out of their services elsewhere too. The page says fantasy sports are handled separately, with each fantasy licensee.",
+     "enroll": "Online, through an account on the Department's exclusion list system, with photo ID and a selfie. No other route is described on the page read.",
      "terms": "One year, three years, five years or lifetime.",
-     "removal": "Only on request, and only after a one-year, three-year or five-year period has run. A lifetime entry cannot be removed."
+     "removal": "A person can remove themselves once a one-year, three-year or five-year period has ended. The page read does not say that an entry lapses by itself. A lifetime entry cannot be removed."
     }
    ],
    "coverage": [
@@ -2725,7 +2740,7 @@
      "product": "Fantasy sports",
      "standing": "Licensed in Vermont",
      "exclusion": "operator",
-     "detail": "The Department says its list does not cover fantasy sports; a person must opt out with each fantasy operator."
+     "detail": "The Department says self-exclusion for fantasy sports is arranged with each fantasy licensee, not through its list."
     },
     {
      "product": "Vermont Lottery",
@@ -2760,10 +2775,10 @@
      "name": "Voluntary Exclusion Program",
      "run_by": "Virginia Lottery",
      "reaches": "Casino gaming, sports betting, account-based Virginia Lottery games, charitable gaming (raffles, bingo, network bingo and instant bingo) and horse racing (live racing, off-track betting, historical horse racing and advance deposit wagering).",
-     "enroll": "Online for a two-year or five-year term. A lifetime exclusion is made in person, by appointment, at Lottery headquarters in Richmond or at an open casino.",
+     "enroll": "Online for a two-year or five-year term. A lifetime exclusion is made in person, by appointment, at Lottery headquarters or at an open casino.",
      "terms": "Two years, five years or lifetime.",
      "removal": "A two-year or five-year exclusion ends automatically and cannot be lifted early. To extend one, the person contacts the Lottery before it ends. The page read does not say whether a lifetime exclusion can be reversed.",
-     "also": "Winnings are forfeited to the state's Problem Gambling Treatment and Support Fund, and trespass charges are possible at a casino."
+     "also": "Winnings from gambling during an exclusion are subject to forfeiture to the state's Problem Gambling Treatment and Support Fund, and trespass charges are possible at a casino."
     }
    ],
    "coverage": [

@@ -5,17 +5,17 @@
  "status": "first-read",
  "last_verified": "2026-12-03",
  "headline": "one list, joined in person in Dover, for the three casinos and their online sites",
- "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and leaving, means going to the Lottery office in Dover.",
+ "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and asking to be reinstated, means going to the Lottery office in Dover.",
  "reach": "Casinos, online casino, the Lottery's gaming and sports app",
  "programs": [
   {
    "name": "Self-Exclusion Program",
    "run_by": "Delaware Lottery",
    "reaches": "Gaming at the three licensed video lottery agents (Delaware Park, Bally's Dover and Harrington Raceway), their online gaming sites, and the Lottery's gaming and sports mobile app.",
-   "enroll": "In person only, at the Delaware Lottery office in Dover. An appointment is recommended. Forms are not mailed out.",
-   "terms": "One year, five years or lifetime.",
-   "removal": "Not automatic. After a one-year or five-year term the person must come to the Lottery office in person to ask to be removed. A lifetime exclusion cannot be removed.",
-   "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are forfeited."
+   "enroll": "In person at the Delaware Lottery office in Dover. An appointment is recommended and walk-ins are taken when possible. The page says forms cannot be requested by phone and mailed.",
+   "terms": "A minimum of one year, a minimum of five years, or lifetime.",
+   "removal": "After a one-year or five-year term the person may appear in person at the Lottery office and ask to be reinstated. A lifetime exclusion cannot be removed.",
+   "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are subject to forfeiture."
   }
  ],
  "coverage": [

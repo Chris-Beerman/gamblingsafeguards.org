@@ -4,14 +4,14 @@
  "slug": "new-mexico",
  "status": "first-read",
  "last_verified": "2026-12-03",
- "headline": "a state list joined in person in Albuquerque; the page read does not say what it covers",
- "lede": "New Mexico's Gaming Control Board takes self-exclusion requests in person, by appointment, in Albuquerque, for a minimum of one year. The page read does not list the venues covered. It says tribes may exclude the person at their discretion.",
+ "headline": "a state list joined at a meeting in Albuquerque; the page read does not say what it covers",
+ "lede": "New Mexico's Gaming Control Board takes self-exclusion requests at a meeting at its Albuquerque office, booked online, for a minimum of one year. The page read does not list the venues covered.",
  "reach": "Not stated on the page read",
  "programs": [
   {
    "name": "Self-exclusion",
    "run_by": "New Mexico Gaming Control Board",
-   "enroll": "In person at the Board's Albuquerque office, at a meeting booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
+   "enroll": "At a meeting held at the Board's Albuquerque office, booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
    "terms": "At least one year. Longer terms are not described on the page read."
   }
  ],
@@ -26,7 +26,7 @@
    "product": "Tribal casinos",
    "standing": "Run by tribal nations",
    "exclusion": "venue",
-   "detail": "The Board's page says a tribal casino may, at the tribe's discretion, exclude a person who has self-excluded with the Board."
+   "detail": "The applicant must acknowledge that tribal casinos may, at the tribe's discretion, exclude a person from all tribal facilities on the reservation. The page does not say the Board's list is sent to them."
   },
   {
    "product": "New Mexico Lottery",
