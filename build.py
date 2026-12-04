@@ -313,6 +313,7 @@ ST_EXCL = {
     "separate": ("yes", "Its own state-run list", "a separate state-run list, with its own enrollment"),
     "partial": ("part", "Partly", "a state-run program that stops short of a full exclusion"),
     "venue": ("part", "Venue by venue", "each venue or tribal nation keeps its own"),
+    "shared": ("part", "Shared list, not state-run", "one enrollment reaches several operators, run outside state government"),
     "operator": ("part", "Operator by operator", "each operator keeps its own, under state rules"),
     "none": ("no", "None found", "no exclusion found in the pages read"),
     "unread": ("blank", "Not yet read", "left for the full audit"),

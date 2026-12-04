@@ -1,0 +1,63 @@
+{
+ "code": "TN",
+ "state": "Tennessee",
+ "slug": "tennessee",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for online sports betting; fantasy sports operator by operator",
+ "lede": "Tennessee's Sports Wagering Council keeps one self-exclusion list for online sports betting with every licensed operator. The Council says there is no central program for fantasy sports.",
+ "reach": "Online sports betting",
+ "programs": [
+  {
+   "name": "Statewide sports wagering self-exclusion",
+   "run_by": "Tennessee Sports Wagering Council",
+   "reaches": "Online sports wagering with all operators licensed in Tennessee.",
+   "enroll": "An application sent to the Council by mail or email, with a copy of a driver's license and a photograph of the applicant holding the ID.",
+   "terms": "One year, three years or five years.",
+   "also": "The Council shares the person's identifying details with every licensed operator. An operator may apply stricter rules of its own."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Online sports betting",
+   "standing": "Licensed by the Tennessee Sports Wagering Council",
+   "exclusion": "state",
+   "detail": "Statewide sports wagering self-exclusion."
+  },
+  {
+   "product": "Fantasy sports",
+   "standing": "Licensed by the Council",
+   "exclusion": "operator",
+   "detail": "The Council says Tennessee has no centralized program for fantasy sports; a person must ask each fantasy operator, and it lists how."
+  },
+  {
+   "product": "Tennessee Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "What happens when the chosen period ends, which the pages read do not say.",
+  "The Tennessee Lottery's responsible gaming pages.",
+  "The Council's rules on self-exclusion."
+ ],
+ "sources": [
+  {
+   "label": "Tennessee Sports Wagering Council: voluntary sports wagering self-exclusion application",
+   "url": "https://www.tn.gov/swac/forms/self-exclusion.html"
+  },
+  {
+   "label": "Tennessee Sports Wagering Council: self-exclusion application form (PDF)",
+   "url": "https://www.Tennessee.gov/content/dam/tn/swac/documents/forms/Self-Exclusion.pdf"
+  },
+  {
+   "label": "Tennessee Sports Wagering Council: fantasy sports self-exclusion",
+   "url": "https://www.tn.gov/swac/fantasy/fantasy-sports-self-exclusion.html"
+  },
+  {
+   "label": "State of Tennessee: self-exclusion one-page guide (PDF, revised September 2026)",
+   "url": "https://www.tn.gov/content/dam/tn/mentalhealth/documents/Self-Exclusion_Onepager.pdf"
+  }
+ ]
+}

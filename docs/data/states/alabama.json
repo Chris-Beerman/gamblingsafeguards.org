@@ -1,0 +1,42 @@
+{
+ "code": "AL",
+ "state": "Alabama",
+ "slug": "alabama",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list; the tribal casinos keep their own",
+ "lede": "No state-run self-exclusion list was found for Alabama. Casino gambling is at the Poarch Band of Creek Indians' Wind Creek properties, whose operator says it keeps its own voluntary exclusions.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Tribal casinos",
+   "standing": "Wind Creek casinos, run by the gaming arm of the Poarch Band of Creek Indians",
+   "exclusion": "venue",
+   "detail": "A trade association profile of Wind Creek Hospitality says the company keeps a universal ban for voluntary self-exclusions across all its properties and its online gaming. No enrollment process was found."
+  },
+  {
+   "product": "Dog and horse race wagering and electronic bingo halls",
+   "standing": "Operate at a few sites in Alabama",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The Poarch Band's own published policy, and how a person enrolls.",
+  "Racetracks and electronic bingo halls.",
+  "Any Alabama statute or agency page: none was read in this pass."
+ ],
+ "sources": [
+  {
+   "label": "American Gaming Association: profile of Wind Creek Hospitality",
+   "url": "https://www.americangaming.org/esg-landing/wind-creek-hospitality/",
+   "type": "Trade association page describing the operator"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

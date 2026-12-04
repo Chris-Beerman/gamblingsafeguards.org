@@ -3,6 +3,107 @@
  "license": "CC BY 4.0",
  "records": [
   {
+   "code": "AL",
+   "state": "Alabama",
+   "slug": "alabama",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list; the tribal casinos keep their own",
+   "lede": "No state-run self-exclusion list was found for Alabama. Casino gambling is at the Poarch Band of Creek Indians' Wind Creek properties, whose operator says it keeps its own voluntary exclusions.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Tribal casinos",
+     "standing": "Wind Creek casinos, run by the gaming arm of the Poarch Band of Creek Indians",
+     "exclusion": "venue",
+     "detail": "A trade association profile of Wind Creek Hospitality says the company keeps a universal ban for voluntary self-exclusions across all its properties and its online gaming. No enrollment process was found."
+    },
+    {
+     "product": "Dog and horse race wagering and electronic bingo halls",
+     "standing": "Operate at a few sites in Alabama",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "The Poarch Band's own published policy, and how a person enrolls.",
+    "Racetracks and electronic bingo halls.",
+    "Any Alabama statute or agency page: none was read in this pass."
+   ],
+   "sources": [
+    {
+     "label": "American Gaming Association: profile of Wind Creek Hospitality",
+     "url": "https://www.americangaming.org/esg-landing/wind-creek-hospitality/",
+     "type": "Trade association page describing the operator"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "AR",
+   "state": "Arkansas",
+   "slug": "arkansas",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run self-exclusion list found",
+   "lede": "No state-run self-exclusion list was found for Arkansas. The Racing Commission keeps a list of people it has banned from casinos. Its online betting rule refers to each operator's own self-exclusion list.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Oaklawn, Southland and Saracen, licensed by the Arkansas Racing Commission",
+     "exclusion": "unread",
+     "detail": "The rule read sets up an exclusion list for people the Commission bans. No rule on voluntary self-exclusion at the casinos was found in the parts read, and the rulebook was not read in full."
+    },
+    {
+     "product": "Online and mobile betting",
+     "standing": "Offered by the casino licensees under the Commission's interactive gaming rule",
+     "exclusion": "operator",
+     "detail": "The rule refers to each operator's own self-exclusion list when an account is opened."
+    },
+    {
+     "product": "Arkansas Scholarship Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "The full casino gaming rulebook, which is very long, for any voluntary exclusion duty.",
+    "Each casino's own self-exclusion terms. A directory checked for cross-reference says enrollment runs through the casinos.",
+    "The Arkansas Scholarship Lottery, and horse race wagering."
+   ],
+   "sources": [
+    {
+     "label": "Arkansas Racing Commission",
+     "url": "https://www.dfa.arkansas.gov/office/racing-commission/"
+    },
+    {
+     "label": "Arkansas Racing Commission: casino gaming, frequently asked questions (PDF)",
+     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/FAQ_Casino_Gaming.pdf"
+    },
+    {
+     "label": "Arkansas Casino Gaming Rule 25, exclusions (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/arkansas/006-06-19-Ark-Code-R-025"
+    },
+    {
+     "label": "Arkansas Casino Gaming Rule 5, operation of interactive gaming (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/arkansas/006-06-19-Ark-Code-R-005"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
    "code": "CT",
    "state": "Connecticut",
    "slug": "connecticut",
@@ -183,6 +284,126 @@
     {
      "label": "DC Lottery: Self-Exclusion Program",
      "url": "https://dclottery.com/player-resources/play-responsibly/self-exclusion-program"
+    }
+   ]
+  },
+  {
+   "code": "FL",
+   "state": "Florida",
+   "slug": "florida",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run self-exclusion list found; each slot facility keeps its own",
+   "lede": "No state-run self-exclusion list was found for Florida. State rules leave exclusion lists to each slot machine licensee. The list the Gaming Control Commission publishes is of people it has excluded by order.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Pari-mutuel facilities with slot machines",
+     "standing": "Licensed by the Florida Gaming Control Commission",
+     "exclusion": "operator",
+     "detail": "A state rule has each slot machine licensee keep its own exclusion list, and treats people self-excluded as compulsive gamblers as a separate group. State law requires licensees to train staff and work with a compulsive gambling prevention program."
+    },
+    {
+     "product": "Cardrooms and race wagering",
+     "standing": "Licensed by the Commission",
+     "exclusion": "unread",
+     "detail": "The Commission's published exclusion list covers people excluded by order from pari-mutuel facilities. No self-exclusion route is described on the pages read."
+    },
+    {
+     "product": "Seminole Tribe casinos and the tribe's sports betting app",
+     "standing": "Operate under a compact with the state",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    },
+    {
+     "product": "Florida Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "The Seminole Tribe's own self-exclusion program, in its casinos and in its betting app.",
+    "How each pari-mutuel facility handles a self-exclusion request, which the rule leaves to the licensee.",
+    "The Florida Lottery's responsible gaming pages."
+   ],
+   "sources": [
+    {
+     "label": "Florida Gaming Control Commission: pari-mutuel wagering",
+     "url": "https://flgaming.gov/pmw/"
+    },
+    {
+     "label": "Florida Gaming Control Commission: exclusion list",
+     "url": "https://flgaming.gov/pmw/exclusion/"
+    },
+    {
+     "label": "Fla. Stat. 551.118, compulsive or addictive gambling prevention program",
+     "url": "https://m.flsenate.gov/Statutes/551.118"
+    },
+    {
+     "label": "Fla. Admin. Code R. 75-14.020, excluded persons (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-75-14-020"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "GA",
+   "state": "Georgia",
+   "slug": "georgia",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "the Lottery's online accounts only",
+   "lede": "Georgia's one state-run exclusion is the Lottery's Play Break, which locks a player's online account for a set period. Nothing was found for tickets bought in shops or for coin-operated machines.",
+   "reach": "Online lottery accounts",
+   "programs": [
+    {
+     "name": "Play Break (self-exclusion)",
+     "run_by": "Georgia Lottery Corporation",
+     "reaches": "The player's online lottery account: online and mobile play, deposits, withdrawals, purchases and second-chance promotions.",
+     "enroll": "In the account, under the My Account menu.",
+     "terms": "Three months, six months, or one, two, five or ten years.",
+     "removal": "After the period ends the player calls the Lottery's player line to reactivate. The Lottery says it cannot reverse a Play Break early for any reason."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Online lottery play",
+     "standing": "Georgia Lottery Corporation",
+     "exclusion": "state",
+     "detail": "Play Break."
+    },
+    {
+     "product": "Lottery tickets at retailers",
+     "standing": "Georgia Lottery Corporation",
+     "exclusion": "unread",
+     "detail": "Not addressed on the page read."
+    },
+    {
+     "product": "Coin-operated amusement machines",
+     "standing": "Regulated in Georgia",
+     "exclusion": "unread",
+     "detail": "Not addressed on the page read."
+    }
+   ],
+   "unread": [
+    "Lottery tickets sold in shops and coin-operated amusement machines.",
+    "Charitable bingo and raffles."
+   ],
+   "sources": [
+    {
+     "label": "Georgia Lottery: Play Break (self-exclusion)",
+     "url": "https://www.galottery.com/en-us/myaccount/self-exclusion.html"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
     }
    ]
   },
@@ -428,6 +649,68 @@
     {
      "label": "Kentucky Horse Racing and Gaming Corporation",
      "url": "https://khrc.ky.gov/"
+    }
+   ]
+  },
+  {
+   "code": "LA",
+   "state": "Louisiana",
+   "slug": "louisiana",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for the Board's casinos, five years at least, and a hearing to leave",
+   "lede": "Louisiana's Gaming Control Board keeps a self-exclusion list for the casino gaming establishments it regulates. It is joined in person at a State Police office, lasts at least five years and ends only after a hearing.",
+   "reach": "Casino gaming establishments",
+   "programs": [
+    {
+     "name": "Voluntary exclusion (self-exclusion list)",
+     "run_by": "Louisiana Gaming Control Board, with the Louisiana State Police Gaming Enforcement Division",
+     "reaches": "Casino gaming activities at all casino gaming establishments regulated by the Board.",
+     "enroll": "In person at a State Police gaming field office (Baton Rouge, Breaux Bridge, Lake Charles, New Orleans or Bossier City), with photo ID. Staff take a photograph.",
+     "terms": "At least five years. It does not end by itself.",
+     "removal": "After five years the person may ask in writing for a hearing, with a written recommendation from a qualified mental health professional. The name comes off only if the Board decides there is no longer a basis for the listing.",
+     "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalised $25,000 for wilfully failing to exclude a listed person."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Casino gaming establishments regulated by the Louisiana Gaming Control Board",
+     "exclusion": "state",
+     "detail": "Voluntary exclusion."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Legal in Louisiana",
+     "exclusion": "unread",
+     "detail": "The pages read speak of casino gaming establishments and do not name sports wagering."
+    },
+    {
+     "product": "Video poker in bars and truck stops, and fantasy sports",
+     "standing": "Legal in Louisiana",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    },
+    {
+     "product": "Louisiana Lottery and tribal casinos",
+     "standing": "State lottery; casinos run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "Whether the list reaches sports betting apps, video poker outlets and fantasy contests.",
+    "The Louisiana Lottery, and each tribal casino's own policy.",
+    "The statute and rule the instructions cite (La. R.S. 27:27.1 and LAC 42:III.304), read in full."
+   ],
+   "sources": [
+    {
+     "label": "Louisiana Gaming Control Board: voluntary exclusions",
+     "url": "https://lgcb.dps.louisiana.gov/voluntary-exclusions/"
+    },
+    {
+     "label": "Louisiana Gaming Control Board: self-exclusion instructions (PDF)",
+     "url": "https://lgcb.dps.louisiana.gov/media/ygqkkvtj/instructions.pdf?d=84882"
     }
    ]
   },
@@ -705,6 +988,74 @@
     {
      "label": "Michigan Gaming Control Board: responsible gaming, frequently asked questions",
      "url": "https://www.michigan.gov/mgcb/resources/responsible-gaming/frequently-asked-questions"
+    }
+   ]
+  },
+  {
+   "code": "MS",
+   "state": "Mississippi",
+   "slug": "mississippi",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for all state-regulated casinos, and the Commission's pages disagree on its terms",
+   "lede": "The Mississippi Gaming Commission's self-exclusion covers every state-regulated casino. Its program page gives a three-year minimum and an online application. An older page and the published regulation say five years, in person.",
+   "reach": "State-regulated casinos",
+   "programs": [
+    {
+     "name": "Self-Exclusion Program",
+     "run_by": "Mississippi Gaming Commission",
+     "reaches": "All state-regulated casinos in Mississippi.",
+     "enroll": "The Commission's user guide describes an online application: create an account, upload photographs of ID, submit the request. An older question-and-answer page on the Commission's site, and the regulation as published, say the person must appear at a Commission office.",
+     "terms": "The program page gives a minimum of three years, and the user guide a choice of three to ten years, with lifetime open only to someone who already has an exclusion on file. The older page and the regulation give a minimum of five years, up to lifetime.",
+     "removal": "The older page says a name comes off automatically when the chosen period ends, except for lifetime, and cannot come off early.",
+     "also": "The request form says a person's details may be passed to the Louisiana and Choctaw gaming commissions for casinos in those jurisdictions."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Licensed by the Mississippi Gaming Commission",
+     "exclusion": "state",
+     "detail": "Self-Exclusion Program."
+    },
+    {
+     "product": "Choctaw casinos",
+     "standing": "Run by the Mississippi Band of Choctaw Indians",
+     "exclusion": "unread",
+     "detail": "The Commission's form says details may be shared with the Choctaw gaming commission. Whether that excludes the person there was not read."
+    },
+    {
+     "product": "Mississippi Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "Which of the Commission's own statements is current: three years and online, or five years and in person.",
+    "Sports betting, which the pages read do not name.",
+    "The Mississippi Lottery, charitable bingo and the Choctaw casinos' own policy."
+   ],
+   "sources": [
+    {
+     "label": "Mississippi Gaming Commission: self-exclusion program",
+     "url": "https://www.msgamingcommission.com/links/problemgaming/problem_gaming"
+    },
+    {
+     "label": "Mississippi Gaming Commission: self-exclusion user guide (PDF)",
+     "url": "https://www.msgamingcommission.com/images/uploads/user-guide.pdf"
+    },
+    {
+     "label": "Mississippi Gaming Commission: self-exclusion, frequently asked questions",
+     "url": "https://www.msgamingcommission.com/links/problemgaming/Self_Exclusion_FAQ"
+    },
+    {
+     "label": "13 Miss. Code R. 3-10.2, request for self-exclusion (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/mississippi/13-Miss-Code-R-SS-3-10-2"
+    },
+    {
+     "label": "Mississippi Gaming Commission: request for self-exclusion form (PDF)",
+     "url": "https://www.msgamingcommission.com/images/uploads/Self_Exclusion_Form.pdf"
     }
    ]
   },
@@ -990,6 +1341,68 @@
    ]
   },
   {
+   "code": "NC",
+   "state": "North Carolina",
+   "slug": "north-carolina",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for sports betting and horse race wagering",
+   "lede": "North Carolina's Lottery Commission runs one self-exclusion for sports betting and horse race wagering with every licensed operator. It can be joined online and ends by itself when the term is up.",
+   "reach": "Sports betting, horse race wagering",
+   "programs": [
+    {
+     "name": "Voluntary Self-Exclusion Program",
+     "run_by": "North Carolina State Lottery Commission",
+     "reaches": "Sports wagering, online and at sportsbooks, and pari-mutuel horse race wagering, including advance deposit accounts.",
+     "enroll": "Online, with identity verification, or in person at a claims center of the North Carolina Education Lottery.",
+     "terms": "One year, three years, five years or lifetime.",
+     "removal": "Automatic when the chosen period ends. Earlier removal takes a written petition to the Commission and is limited to cases such as mistaken identity or fraud.",
+     "also": "Winnings are surrendered and losses cannot be recovered. The Commission notes that operators also offer an exclusion inside each app."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Sports betting",
+     "standing": "Licensed by the North Carolina State Lottery Commission",
+     "exclusion": "state",
+     "detail": "Voluntary Self-Exclusion Program."
+    },
+    {
+     "product": "Horse race wagering",
+     "standing": "Licensed by the Commission",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "North Carolina Education Lottery",
+     "standing": "State lottery, including online play",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "The Lottery's own tools for tickets and online play.",
+    "Each tribal casino's own policy.",
+    "The statute and rules behind the program."
+   ],
+   "sources": [
+    {
+     "label": "North Carolina State Lottery Commission: responsible gaming and self-exclusion",
+     "url": "https://ncgaming.gov/responsible-gaming-2/"
+    },
+    {
+     "label": "North Carolina State Lottery Commission: information and tools",
+     "url": "https://ncgaming.gov/responsible-gaming"
+    }
+   ]
+  },
+  {
    "code": "OH",
    "state": "Ohio",
    "slug": "ohio",
@@ -1059,6 +1472,55 @@
     {
      "label": "Ohio Administrative Code chapter 3770:2-8 (voluntary exclusion, Lottery Commission)",
      "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3770:2-8"
+    }
+   ]
+  },
+  {
+   "code": "OK",
+   "state": "Oklahoma",
+   "slug": "oklahoma",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "the Lottery blocks large prize claims; casino exclusion runs through a nonprofit and the tribes",
+   "lede": "The Oklahoma Lottery offers a lifetime agreement that blocks prize claims over $600. For casinos, the state keeps no list: a nonprofit runs a shared exclusion that it says reaches 17 tribal gaming bodies and one racetrack casino.",
+   "reach": "Lottery prize claims",
+   "programs": [
+    {
+     "name": "Self Exclusion Program (lottery)",
+     "run_by": "Oklahoma Lottery",
+     "reaches": "Cashing lottery prizes worth more than $600.",
+     "enroll": "Information and forms from Lottery headquarters in Oklahoma City, or by mail.",
+     "terms": "Lifetime."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Oklahoma Lottery",
+     "standing": "State lottery",
+     "exclusion": "partial",
+     "detail": "Its own lifetime program blocks prize claims over $600."
+    },
+    {
+     "product": "Tribal casinos and Remington Park",
+     "standing": "Run by tribal nations under compacts; one racetrack casino",
+     "exclusion": "shared",
+     "detail": "The Oklahoma Association on Problem Gambling and Gaming, a nonprofit, runs one enrollment that it says is honoured by 17 tribal gaming bodies and Remington Park, with others free to join. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarised mail, or in person in Norman."
+    }
+   ],
+   "unread": [
+    "Which tribes take part in the shared program and which do not.",
+    "Whether the Lottery's program stops purchases, and how it ends.",
+    "Horse race wagering away from Remington Park."
+   ],
+   "sources": [
+    {
+     "label": "Oklahoma Lottery: Self Exclusion Program",
+     "url": "https://lottery.ok.gov/play-responsibly/self-exclusion"
+    },
+    {
+     "label": "Oklahoma Association on Problem Gambling and Gaming: self-exclusion",
+     "url": "https://www.oapgg.org/self-exclusion",
+     "type": "Nonprofit that runs the shared casino program"
     }
    ]
   },
@@ -1241,6 +1703,163 @@
    ]
   },
   {
+   "code": "SC",
+   "state": "South Carolina",
+   "slug": "south-carolina",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list found",
+   "lede": "No state-run self-exclusion list was found for South Carolina, where the state's gambling product is the Education Lottery. Nothing in the Lottery material read describes a way to exclude yourself.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "South Carolina Education Lottery",
+     "standing": "State lottery",
+     "exclusion": "none",
+     "detail": "The Lottery material read promotes responsible play and a helpline. No self-exclusion was found, and a university survey lists South Carolina among states with none outside individual properties."
+    }
+   ],
+   "unread": [
+    "The Education Lottery's own website, which was not opened in this pass.",
+    "Charitable bingo and raffles."
+   ],
+   "sources": [
+    {
+     "label": "South Carolina Education Lottery Act, S.C. Code Title 59, Chapter 150",
+     "url": "https://www.scstatehouse.gov/Archives/CodeofLaws2025/t59c150.php"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "TN",
+   "state": "Tennessee",
+   "slug": "tennessee",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for online sports betting; fantasy sports operator by operator",
+   "lede": "Tennessee's Sports Wagering Council keeps one self-exclusion list for online sports betting with every licensed operator. The Council says there is no central program for fantasy sports.",
+   "reach": "Online sports betting",
+   "programs": [
+    {
+     "name": "Statewide sports wagering self-exclusion",
+     "run_by": "Tennessee Sports Wagering Council",
+     "reaches": "Online sports wagering with all operators licensed in Tennessee.",
+     "enroll": "An application sent to the Council by mail or email, with a copy of a driver's license and a photograph of the applicant holding the ID.",
+     "terms": "One year, three years or five years.",
+     "also": "The Council shares the person's identifying details with every licensed operator. An operator may apply stricter rules of its own."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Online sports betting",
+     "standing": "Licensed by the Tennessee Sports Wagering Council",
+     "exclusion": "state",
+     "detail": "Statewide sports wagering self-exclusion."
+    },
+    {
+     "product": "Fantasy sports",
+     "standing": "Licensed by the Council",
+     "exclusion": "operator",
+     "detail": "The Council says Tennessee has no centralized program for fantasy sports; a person must ask each fantasy operator, and it lists how."
+    },
+    {
+     "product": "Tennessee Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "What happens when the chosen period ends, which the pages read do not say.",
+    "The Tennessee Lottery's responsible gaming pages.",
+    "The Council's rules on self-exclusion."
+   ],
+   "sources": [
+    {
+     "label": "Tennessee Sports Wagering Council: voluntary sports wagering self-exclusion application",
+     "url": "https://www.tn.gov/swac/forms/self-exclusion.html"
+    },
+    {
+     "label": "Tennessee Sports Wagering Council: self-exclusion application form (PDF)",
+     "url": "https://www.Tennessee.gov/content/dam/tn/swac/documents/forms/Self-Exclusion.pdf"
+    },
+    {
+     "label": "Tennessee Sports Wagering Council: fantasy sports self-exclusion",
+     "url": "https://www.tn.gov/swac/fantasy/fantasy-sports-self-exclusion.html"
+    },
+    {
+     "label": "State of Tennessee: self-exclusion one-page guide (PDF, revised September 2026)",
+     "url": "https://www.tn.gov/content/dam/tn/mentalhealth/documents/Self-Exclusion_Onepager.pdf"
+    }
+   ]
+  },
+  {
+   "code": "TX",
+   "state": "Texas",
+   "slug": "texas",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list found",
+   "lede": "No state-run self-exclusion list was found for Texas. The lottery, now run by the Department of Licensing and Regulation, publishes responsible gambling principles and help resources but no way to exclude yourself was found.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Texas Lottery",
+     "standing": "Run by the Texas Department of Licensing and Regulation since the Lottery Commission was abolished in 2025",
+     "exclusion": "none",
+     "detail": "The Lottery's responsible gambling page sets out principles and help resources. No self-exclusion was found in the parts read, and a university survey lists Texas among states with none outside individual properties."
+    },
+    {
+     "product": "Charitable bingo",
+     "standing": "Regulated by the Department",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    },
+    {
+     "product": "Horse and greyhound race wagering, and tribal gaming",
+     "standing": "Legal in parts of Texas",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "Charitable bingo, race wagering and the tribal gaming venues.",
+    "The Lottery's full responsible gambling plan."
+   ],
+   "sources": [
+    {
+     "label": "Texas Lottery: guiding principles for responsible gambling",
+     "url": "https://www.texaslottery.com/export/sites/lottery/Social_Responsibility/responsible_gambling/main.html"
+    },
+    {
+     "label": "Texas Sunset Advisory Commission: State Lottery Program",
+     "url": "https://www.sunset.texas.gov/reviews-and-reports/agencies/state-lottery-program"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
    "code": "VT",
    "state": "Vermont",
    "slug": "vermont",
@@ -1288,6 +1907,155 @@
     {
      "label": "Vermont Department of Liquor and Lottery: exclusion list",
      "url": "https://liquorandlottery.vermont.gov/exclusion-list"
+    }
+   ]
+  },
+  {
+   "code": "VA",
+   "state": "Virginia",
+   "slug": "virginia",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for casinos, sports betting, online lottery, charitable gaming and racing",
+   "lede": "One enrollment with the Virginia Lottery covers casinos, sports betting, account-based lottery games, charitable gaming and horse racing. The two-year and five-year terms can be joined online and end by themselves.",
+   "reach": "Casinos, sports betting, account-based lottery, charitable gaming, horse racing",
+   "programs": [
+    {
+     "name": "Voluntary Exclusion Program",
+     "run_by": "Virginia Lottery",
+     "reaches": "Casino gaming, sports betting, account-based Virginia Lottery games, charitable gaming (raffles, bingo, network bingo and instant bingo) and horse racing (live racing, off-track betting, historical horse racing and advance deposit wagering).",
+     "enroll": "Online for a two-year or five-year term. A lifetime exclusion is made in person, by appointment, at Lottery headquarters in Richmond or at an open casino.",
+     "terms": "Two years, five years or lifetime.",
+     "removal": "A two-year or five-year exclusion ends automatically and cannot be lifted early. To extend one, the person contacts the Lottery before it ends. The page read does not say whether a lifetime exclusion can be reversed.",
+     "also": "Winnings are forfeited to the state's Problem Gambling Treatment and Support Fund, and trespass charges are possible at a casino."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Licensed in Virginia",
+     "exclusion": "state",
+     "detail": "Voluntary Exclusion Program."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Licensed in Virginia",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Account-based Virginia Lottery games",
+     "standing": "Virginia Lottery",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Charitable gaming",
+     "standing": "Regulated in Virginia",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Horse racing, including historical horse racing machines",
+     "standing": "Regulated in Virginia",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Lottery tickets at retailers",
+     "standing": "Virginia Lottery",
+     "exclusion": "unread",
+     "detail": "The program names account-based games. Tickets bought in shops are not addressed on the page read."
+    },
+    {
+     "product": "Fantasy contests",
+     "standing": "Regulated in Virginia",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Lottery tickets bought at retailers, and fantasy contests.",
+    "Whether and how a lifetime exclusion can end.",
+    "The regulation behind the program (11VAC5-60), read in full."
+   ],
+   "sources": [
+    {
+     "label": "Virginia Lottery: Voluntary Exclusion Program",
+     "url": "https://www.valottery.com/playingmatters/voluntaryexclusionprogram"
+    },
+    {
+     "label": "Virginia Administrative Code 11VAC5-60, Self-Exclusion Program",
+     "url": "https://law.lis.virginia.gov/admincodefull/title11/agency5/chapter60/"
+    }
+   ]
+  },
+  {
+   "code": "WV",
+   "state": "West Virginia",
+   "slug": "west-virginia",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "a statewide list kept by the Lottery Commission, whose terms could not be read",
+   "lede": "West Virginia's Lottery Commission keeps an exclusion list that goes to every casino and to the betting apps it oversees. The Lottery's own self-exclusion page could not be opened, so the terms are not recorded here.",
+   "reach": "Casinos and the betting apps under the Lottery",
+   "programs": [
+    {
+     "name": "Statewide self-exclusion",
+     "run_by": "West Virginia Lottery Commission",
+     "reaches": "The Commission's sports wagering rule says its exclusion list is released to all West Virginia casinos, their agents and affiliates, and the mobile apps and gaming offered through the Lottery. State law bars anyone on the Commission's list, or on an operator's own, from sports wagering.",
+     "enroll": "An operator's published notice says the Lottery's security offices inside each casino have taken statewide self-exclusion requests in person since July 24, 2019. The Lottery's own instructions could not be opened."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Licensed by the West Virginia Lottery Commission",
+     "exclusion": "state",
+     "detail": "Statewide self-exclusion."
+    },
+    {
+     "product": "Sports betting and online casino apps",
+     "standing": "Licensed by the Commission",
+     "exclusion": "state",
+     "detail": "The rule says the list is released to the mobile apps and gaming offered through the Lottery."
+    },
+    {
+     "product": "Limited video lottery in bars and clubs",
+     "standing": "Regulated by the Commission",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    },
+    {
+     "product": "Lottery tickets",
+     "standing": "West Virginia Lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "The Lottery's own self-exclusion page and form, which the fetcher could not read: the lengths offered, how to enroll and how an exclusion ends.",
+    "Limited video lottery rooms, and lottery tickets.",
+    "Whether the rule's exclusion list and the voluntary program are one list or two."
+   ],
+   "sources": [
+    {
+     "label": "W. Va. Code R. 179-9-25, exclusion list (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-179-9-25"
+    },
+    {
+     "label": "W. Va. Code 29-22D-15, sports wagering requirements",
+     "url": "https://code.wvlegislature.gov/29-22D-15/"
+    },
+    {
+     "label": "Caesars Sportsbook and Casino, West Virginia: responsible gaming",
+     "url": "https://www.caesars.com/sportsbook-and-casino/wv/support/responsible-gaming",
+     "type": "Operator's page"
+    },
+    {
+     "label": "West Virginia Lottery: self-exclusion",
+     "url": "https://wvlottery.com/iplay-with-purpose/self-exclusion",
+     "type": "Official page; its text could not be read in this pass"
     }
    ]
   },

@@ -1,0 +1,49 @@
+{
+ "code": "OK",
+ "state": "Oklahoma",
+ "slug": "oklahoma",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "the Lottery blocks large prize claims; casino exclusion runs through a nonprofit and the tribes",
+ "lede": "The Oklahoma Lottery offers a lifetime agreement that blocks prize claims over $600. For casinos, the state keeps no list: a nonprofit runs a shared exclusion that it says reaches 17 tribal gaming bodies and one racetrack casino.",
+ "reach": "Lottery prize claims",
+ "programs": [
+  {
+   "name": "Self Exclusion Program (lottery)",
+   "run_by": "Oklahoma Lottery",
+   "reaches": "Cashing lottery prizes worth more than $600.",
+   "enroll": "Information and forms from Lottery headquarters in Oklahoma City, or by mail.",
+   "terms": "Lifetime."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Oklahoma Lottery",
+   "standing": "State lottery",
+   "exclusion": "partial",
+   "detail": "Its own lifetime program blocks prize claims over $600."
+  },
+  {
+   "product": "Tribal casinos and Remington Park",
+   "standing": "Run by tribal nations under compacts; one racetrack casino",
+   "exclusion": "shared",
+   "detail": "The Oklahoma Association on Problem Gambling and Gaming, a nonprofit, runs one enrollment that it says is honoured by 17 tribal gaming bodies and Remington Park, with others free to join. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarised mail, or in person in Norman."
+  }
+ ],
+ "unread": [
+  "Which tribes take part in the shared program and which do not.",
+  "Whether the Lottery's program stops purchases, and how it ends.",
+  "Horse race wagering away from Remington Park."
+ ],
+ "sources": [
+  {
+   "label": "Oklahoma Lottery: Self Exclusion Program",
+   "url": "https://lottery.ok.gov/play-responsibly/self-exclusion"
+  },
+  {
+   "label": "Oklahoma Association on Problem Gambling and Gaming: self-exclusion",
+   "url": "https://www.oapgg.org/self-exclusion",
+   "type": "Nonprofit that runs the shared casino program"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "code": "AR",
+ "state": "Arkansas",
+ "slug": "arkansas",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run self-exclusion list found",
+ "lede": "No state-run self-exclusion list was found for Arkansas. The Racing Commission keeps a list of people it has banned from casinos. Its online betting rule refers to each operator's own self-exclusion list.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Oaklawn, Southland and Saracen, licensed by the Arkansas Racing Commission",
+   "exclusion": "unread",
+   "detail": "The rule read sets up an exclusion list for people the Commission bans. No rule on voluntary self-exclusion at the casinos was found in the parts read, and the rulebook was not read in full."
+  },
+  {
+   "product": "Online and mobile betting",
+   "standing": "Offered by the casino licensees under the Commission's interactive gaming rule",
+   "exclusion": "operator",
+   "detail": "The rule refers to each operator's own self-exclusion list when an account is opened."
+  },
+  {
+   "product": "Arkansas Scholarship Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The full casino gaming rulebook, which is very long, for any voluntary exclusion duty.",
+  "Each casino's own self-exclusion terms. A directory checked for cross-reference says enrollment runs through the casinos.",
+  "The Arkansas Scholarship Lottery, and horse race wagering."
+ ],
+ "sources": [
+  {
+   "label": "Arkansas Racing Commission",
+   "url": "https://www.dfa.arkansas.gov/office/racing-commission/"
+  },
+  {
+   "label": "Arkansas Racing Commission: casino gaming, frequently asked questions (PDF)",
+   "url": "https://www.dfa.arkansas.gov/wp-content/uploads/FAQ_Casino_Gaming.pdf"
+  },
+  {
+   "label": "Arkansas Casino Gaming Rule 25, exclusions (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-06-19-Ark-Code-R-025"
+  },
+  {
+   "label": "Arkansas Casino Gaming Rule 5, operation of interactive gaming (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/arkansas/006-06-19-Ark-Code-R-005"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "code": "VA",
+ "state": "Virginia",
+ "slug": "virginia",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for casinos, sports betting, online lottery, charitable gaming and racing",
+ "lede": "One enrollment with the Virginia Lottery covers casinos, sports betting, account-based lottery games, charitable gaming and horse racing. The two-year and five-year terms can be joined online and end by themselves.",
+ "reach": "Casinos, sports betting, account-based lottery, charitable gaming, horse racing",
+ "programs": [
+  {
+   "name": "Voluntary Exclusion Program",
+   "run_by": "Virginia Lottery",
+   "reaches": "Casino gaming, sports betting, account-based Virginia Lottery games, charitable gaming (raffles, bingo, network bingo and instant bingo) and horse racing (live racing, off-track betting, historical horse racing and advance deposit wagering).",
+   "enroll": "Online for a two-year or five-year term. A lifetime exclusion is made in person, by appointment, at Lottery headquarters in Richmond or at an open casino.",
+   "terms": "Two years, five years or lifetime.",
+   "removal": "A two-year or five-year exclusion ends automatically and cannot be lifted early. To extend one, the person contacts the Lottery before it ends. The page read does not say whether a lifetime exclusion can be reversed.",
+   "also": "Winnings are forfeited to the state's Problem Gambling Treatment and Support Fund, and trespass charges are possible at a casino."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed in Virginia",
+   "exclusion": "state",
+   "detail": "Voluntary Exclusion Program."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Licensed in Virginia",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Account-based Virginia Lottery games",
+   "standing": "Virginia Lottery",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Charitable gaming",
+   "standing": "Regulated in Virginia",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Horse racing, including historical horse racing machines",
+   "standing": "Regulated in Virginia",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Lottery tickets at retailers",
+   "standing": "Virginia Lottery",
+   "exclusion": "unread",
+   "detail": "The program names account-based games. Tickets bought in shops are not addressed on the page read."
+  },
+  {
+   "product": "Fantasy contests",
+   "standing": "Regulated in Virginia",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Lottery tickets bought at retailers, and fantasy contests.",
+  "Whether and how a lifetime exclusion can end.",
+  "The regulation behind the program (11VAC5-60), read in full."
+ ],
+ "sources": [
+  {
+   "label": "Virginia Lottery: Voluntary Exclusion Program",
+   "url": "https://www.valottery.com/playingmatters/voluntaryexclusionprogram"
+  },
+  {
+   "label": "Virginia Administrative Code 11VAC5-60, Self-Exclusion Program",
+   "url": "https://law.lis.virginia.gov/admincodefull/title11/agency5/chapter60/"
+  }
+ ]
+}

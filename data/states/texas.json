@@ -1,0 +1,55 @@
+{
+ "code": "TX",
+ "state": "Texas",
+ "slug": "texas",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list found",
+ "lede": "No state-run self-exclusion list was found for Texas. The lottery, now run by the Department of Licensing and Regulation, publishes responsible gambling principles and help resources but no way to exclude yourself was found.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Texas Lottery",
+   "standing": "Run by the Texas Department of Licensing and Regulation since the Lottery Commission was abolished in 2025",
+   "exclusion": "none",
+   "detail": "The Lottery's responsible gambling page sets out principles and help resources. No self-exclusion was found in the parts read, and a university survey lists Texas among states with none outside individual properties."
+  },
+  {
+   "product": "Charitable bingo",
+   "standing": "Regulated by the Department",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  },
+  {
+   "product": "Horse and greyhound race wagering, and tribal gaming",
+   "standing": "Legal in parts of Texas",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "Charitable bingo, race wagering and the tribal gaming venues.",
+  "The Lottery's full responsible gambling plan."
+ ],
+ "sources": [
+  {
+   "label": "Texas Lottery: guiding principles for responsible gambling",
+   "url": "https://www.texaslottery.com/export/sites/lottery/Social_Responsibility/responsible_gambling/main.html"
+  },
+  {
+   "label": "Texas Sunset Advisory Commission: State Lottery Program",
+   "url": "https://www.sunset.texas.gov/reviews-and-reports/agencies/state-lottery-program"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

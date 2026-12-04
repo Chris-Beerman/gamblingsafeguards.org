@@ -1,0 +1,62 @@
+{
+ "code": "NC",
+ "state": "North Carolina",
+ "slug": "north-carolina",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for sports betting and horse race wagering",
+ "lede": "North Carolina's Lottery Commission runs one self-exclusion for sports betting and horse race wagering with every licensed operator. It can be joined online and ends by itself when the term is up.",
+ "reach": "Sports betting, horse race wagering",
+ "programs": [
+  {
+   "name": "Voluntary Self-Exclusion Program",
+   "run_by": "North Carolina State Lottery Commission",
+   "reaches": "Sports wagering, online and at sportsbooks, and pari-mutuel horse race wagering, including advance deposit accounts.",
+   "enroll": "Online, with identity verification, or in person at a claims center of the North Carolina Education Lottery.",
+   "terms": "One year, three years, five years or lifetime.",
+   "removal": "Automatic when the chosen period ends. Earlier removal takes a written petition to the Commission and is limited to cases such as mistaken identity or fraud.",
+   "also": "Winnings are surrendered and losses cannot be recovered. The Commission notes that operators also offer an exclusion inside each app."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Sports betting",
+   "standing": "Licensed by the North Carolina State Lottery Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Self-Exclusion Program."
+  },
+  {
+   "product": "Horse race wagering",
+   "standing": "Licensed by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "North Carolina Education Lottery",
+   "standing": "State lottery, including online play",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "The Lottery's own tools for tickets and online play.",
+  "Each tribal casino's own policy.",
+  "The statute and rules behind the program."
+ ],
+ "sources": [
+  {
+   "label": "North Carolina State Lottery Commission: responsible gaming and self-exclusion",
+   "url": "https://ncgaming.gov/responsible-gaming-2/"
+  },
+  {
+   "label": "North Carolina State Lottery Commission: information and tools",
+   "url": "https://ncgaming.gov/responsible-gaming"
+  }
+ ]
+}

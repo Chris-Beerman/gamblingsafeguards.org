@@ -1,0 +1,55 @@
+{
+ "code": "GA",
+ "state": "Georgia",
+ "slug": "georgia",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "the Lottery's online accounts only",
+ "lede": "Georgia's one state-run exclusion is the Lottery's Play Break, which locks a player's online account for a set period. Nothing was found for tickets bought in shops or for coin-operated machines.",
+ "reach": "Online lottery accounts",
+ "programs": [
+  {
+   "name": "Play Break (self-exclusion)",
+   "run_by": "Georgia Lottery Corporation",
+   "reaches": "The player's online lottery account: online and mobile play, deposits, withdrawals, purchases and second-chance promotions.",
+   "enroll": "In the account, under the My Account menu.",
+   "terms": "Three months, six months, or one, two, five or ten years.",
+   "removal": "After the period ends the player calls the Lottery's player line to reactivate. The Lottery says it cannot reverse a Play Break early for any reason."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Online lottery play",
+   "standing": "Georgia Lottery Corporation",
+   "exclusion": "state",
+   "detail": "Play Break."
+  },
+  {
+   "product": "Lottery tickets at retailers",
+   "standing": "Georgia Lottery Corporation",
+   "exclusion": "unread",
+   "detail": "Not addressed on the page read."
+  },
+  {
+   "product": "Coin-operated amusement machines",
+   "standing": "Regulated in Georgia",
+   "exclusion": "unread",
+   "detail": "Not addressed on the page read."
+  }
+ ],
+ "unread": [
+  "Lottery tickets sold in shops and coin-operated amusement machines.",
+  "Charitable bingo and raffles."
+ ],
+ "sources": [
+  {
+   "label": "Georgia Lottery: Play Break (self-exclusion)",
+   "url": "https://www.galottery.com/en-us/myaccount/self-exclusion.html"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

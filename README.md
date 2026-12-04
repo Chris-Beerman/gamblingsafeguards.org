@@ -60,7 +60,7 @@ when only the month is known), `scope` (a state, a platform or `National`), `kin
 where the sources say, `reaches`, `enroll`, `terms`, `removal`, `also`), `coverage` (each kind of gambling: `product`,
 `standing`, `exclusion`, `detail`), `unread` (what was left for the full audit) and `sources` (`label`, `url`, and a
 `type` note when the source is not a statute, rule or regulator page). `exclusion` is one of `state`, `separate`,
-`partial`, `venue`, `operator`, `none` or `unread`. The state must still be `queued` in `data/states.json`; the build
+`partial`, `venue`, `shared`, `operator`, `none` or `unread`. The state must still be `queued` in `data/states.json`; the build
 gives it its page, tile, hub row and downloads, and labels all of them "first read, not yet checked by the editor".
 A first read carries no scores. Write only what the sources read on `last_verified` say, leave a field out when they
 are silent (the page prints "Not stated on the pages read"), and put anything not opened under `unread`.

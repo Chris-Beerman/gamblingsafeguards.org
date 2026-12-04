@@ -11,7 +11,13 @@
    "name": "Alabama",
    "col": 7,
    "row": 6,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "alabama",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list; the tribal casinos keep their own",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "AK",
@@ -32,7 +38,13 @@
    "name": "Arkansas",
    "col": 5,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "arkansas",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run self-exclusion list found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "CA",
@@ -92,14 +104,26 @@
    "name": "Florida",
    "col": 9,
    "row": 7,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "florida",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run self-exclusion list found; each slot facility keeps its own",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "GA",
    "name": "Georgia",
    "col": 8,
    "row": 6,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "georgia",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "The Lottery's online accounts only",
+   "lists": 1,
+   "reach": "Online lottery accounts"
   },
   {
    "code": "HI",
@@ -179,7 +203,13 @@
    "name": "Louisiana",
    "col": 5,
    "row": 6,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "louisiana",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for the Board's casinos, five years at least, and a hearing to leave",
+   "lists": 1,
+   "reach": "Casino gaming establishments"
   },
   {
    "code": "ME",
@@ -249,7 +279,13 @@
    "name": "Mississippi",
    "col": 6,
    "row": 6,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "mississippi",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for all state-regulated casinos, and the Commission's pages disagree on its terms",
+   "lists": 1,
+   "reach": "State-regulated casinos"
   },
   {
    "code": "MO",
@@ -336,7 +372,13 @@
    "name": "North Carolina",
    "col": 7,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "north-carolina",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for sports betting and horse race wagering",
+   "lists": 1,
+   "reach": "Sports betting, horse race wagering"
   },
   {
    "code": "ND",
@@ -363,7 +405,13 @@
    "name": "Oklahoma",
    "col": 4,
    "row": 6,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "oklahoma",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "The Lottery blocks large prize claims; casino exclusion runs through a nonprofit and the tribes",
+   "lists": 1,
+   "reach": "Lottery prize claims"
   },
   {
    "code": "OR",
@@ -403,7 +451,13 @@
    "name": "South Carolina",
    "col": 8,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "south-carolina",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "SD",
@@ -417,14 +471,26 @@
    "name": "Tennessee",
    "col": 6,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "tennessee",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for online sports betting; fantasy sports operator by operator",
+   "lists": 1,
+   "reach": "Online sports betting"
   },
   {
    "code": "TX",
    "name": "Texas",
    "col": 4,
    "row": 7,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "texas",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "UT",
@@ -451,7 +517,13 @@
    "name": "Virginia",
    "col": 8,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "virginia",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for casinos, sports betting, online lottery, charitable gaming and racing",
+   "lists": 1,
+   "reach": "Casinos, sports betting, account-based lottery, charitable gaming, horse racing"
   },
   {
    "code": "WA",
@@ -465,7 +537,13 @@
    "name": "West Virginia",
    "col": 7,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "west-virginia",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "A statewide list kept by the Lottery Commission, whose terms could not be read",
+   "lists": 1,
+   "reach": "Casinos and the betting apps under the Lottery"
   },
   {
    "code": "WI",

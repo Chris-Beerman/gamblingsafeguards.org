@@ -1,0 +1,65 @@
+{
+ "code": "FL",
+ "state": "Florida",
+ "slug": "florida",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run self-exclusion list found; each slot facility keeps its own",
+ "lede": "No state-run self-exclusion list was found for Florida. State rules leave exclusion lists to each slot machine licensee. The list the Gaming Control Commission publishes is of people it has excluded by order.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Pari-mutuel facilities with slot machines",
+   "standing": "Licensed by the Florida Gaming Control Commission",
+   "exclusion": "operator",
+   "detail": "A state rule has each slot machine licensee keep its own exclusion list, and treats people self-excluded as compulsive gamblers as a separate group. State law requires licensees to train staff and work with a compulsive gambling prevention program."
+  },
+  {
+   "product": "Cardrooms and race wagering",
+   "standing": "Licensed by the Commission",
+   "exclusion": "unread",
+   "detail": "The Commission's published exclusion list covers people excluded by order from pari-mutuel facilities. No self-exclusion route is described on the pages read."
+  },
+  {
+   "product": "Seminole Tribe casinos and the tribe's sports betting app",
+   "standing": "Operate under a compact with the state",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  },
+  {
+   "product": "Florida Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The Seminole Tribe's own self-exclusion program, in its casinos and in its betting app.",
+  "How each pari-mutuel facility handles a self-exclusion request, which the rule leaves to the licensee.",
+  "The Florida Lottery's responsible gaming pages."
+ ],
+ "sources": [
+  {
+   "label": "Florida Gaming Control Commission: pari-mutuel wagering",
+   "url": "https://flgaming.gov/pmw/"
+  },
+  {
+   "label": "Florida Gaming Control Commission: exclusion list",
+   "url": "https://flgaming.gov/pmw/exclusion/"
+  },
+  {
+   "label": "Fla. Stat. 551.118, compulsive or addictive gambling prevention program",
+   "url": "https://m.flsenate.gov/Statutes/551.118"
+  },
+  {
+   "label": "Fla. Admin. Code R. 75-14.020, excluded persons (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-75-14-020"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

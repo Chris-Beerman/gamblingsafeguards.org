@@ -1,0 +1,69 @@
+{
+ "code": "WV",
+ "state": "West Virginia",
+ "slug": "west-virginia",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "a statewide list kept by the Lottery Commission, whose terms could not be read",
+ "lede": "West Virginia's Lottery Commission keeps an exclusion list that goes to every casino and to the betting apps it oversees. The Lottery's own self-exclusion page could not be opened, so the terms are not recorded here.",
+ "reach": "Casinos and the betting apps under the Lottery",
+ "programs": [
+  {
+   "name": "Statewide self-exclusion",
+   "run_by": "West Virginia Lottery Commission",
+   "reaches": "The Commission's sports wagering rule says its exclusion list is released to all West Virginia casinos, their agents and affiliates, and the mobile apps and gaming offered through the Lottery. State law bars anyone on the Commission's list, or on an operator's own, from sports wagering.",
+   "enroll": "An operator's published notice says the Lottery's security offices inside each casino have taken statewide self-exclusion requests in person since July 24, 2019. The Lottery's own instructions could not be opened."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the West Virginia Lottery Commission",
+   "exclusion": "state",
+   "detail": "Statewide self-exclusion."
+  },
+  {
+   "product": "Sports betting and online casino apps",
+   "standing": "Licensed by the Commission",
+   "exclusion": "state",
+   "detail": "The rule says the list is released to the mobile apps and gaming offered through the Lottery."
+  },
+  {
+   "product": "Limited video lottery in bars and clubs",
+   "standing": "Regulated by the Commission",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  },
+  {
+   "product": "Lottery tickets",
+   "standing": "West Virginia Lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "The Lottery's own self-exclusion page and form, which the fetcher could not read: the lengths offered, how to enroll and how an exclusion ends.",
+  "Limited video lottery rooms, and lottery tickets.",
+  "Whether the rule's exclusion list and the voluntary program are one list or two."
+ ],
+ "sources": [
+  {
+   "label": "W. Va. Code R. 179-9-25, exclusion list (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-179-9-25"
+  },
+  {
+   "label": "W. Va. Code 29-22D-15, sports wagering requirements",
+   "url": "https://code.wvlegislature.gov/29-22D-15/"
+  },
+  {
+   "label": "Caesars Sportsbook and Casino, West Virginia: responsible gaming",
+   "url": "https://www.caesars.com/sportsbook-and-casino/wv/support/responsible-gaming",
+   "type": "Operator's page"
+  },
+  {
+   "label": "West Virginia Lottery: self-exclusion",
+   "url": "https://wvlottery.com/iplay-with-purpose/self-exclusion",
+   "type": "Official page; its text could not be read in this pass"
+  }
+ ]
+}

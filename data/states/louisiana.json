@@ -1,0 +1,62 @@
+{
+ "code": "LA",
+ "state": "Louisiana",
+ "slug": "louisiana",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for the Board's casinos, five years at least, and a hearing to leave",
+ "lede": "Louisiana's Gaming Control Board keeps a self-exclusion list for the casino gaming establishments it regulates. It is joined in person at a State Police office, lasts at least five years and ends only after a hearing.",
+ "reach": "Casino gaming establishments",
+ "programs": [
+  {
+   "name": "Voluntary exclusion (self-exclusion list)",
+   "run_by": "Louisiana Gaming Control Board, with the Louisiana State Police Gaming Enforcement Division",
+   "reaches": "Casino gaming activities at all casino gaming establishments regulated by the Board.",
+   "enroll": "In person at a State Police gaming field office (Baton Rouge, Breaux Bridge, Lake Charles, New Orleans or Bossier City), with photo ID. Staff take a photograph.",
+   "terms": "At least five years. It does not end by itself.",
+   "removal": "After five years the person may ask in writing for a hearing, with a written recommendation from a qualified mental health professional. The name comes off only if the Board decides there is no longer a basis for the listing.",
+   "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalised $25,000 for wilfully failing to exclude a listed person."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Casino gaming establishments regulated by the Louisiana Gaming Control Board",
+   "exclusion": "state",
+   "detail": "Voluntary exclusion."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Legal in Louisiana",
+   "exclusion": "unread",
+   "detail": "The pages read speak of casino gaming establishments and do not name sports wagering."
+  },
+  {
+   "product": "Video poker in bars and truck stops, and fantasy sports",
+   "standing": "Legal in Louisiana",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  },
+  {
+   "product": "Louisiana Lottery and tribal casinos",
+   "standing": "State lottery; casinos run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "Whether the list reaches sports betting apps, video poker outlets and fantasy contests.",
+  "The Louisiana Lottery, and each tribal casino's own policy.",
+  "The statute and rule the instructions cite (La. R.S. 27:27.1 and LAC 42:III.304), read in full."
+ ],
+ "sources": [
+  {
+   "label": "Louisiana Gaming Control Board: voluntary exclusions",
+   "url": "https://lgcb.dps.louisiana.gov/voluntary-exclusions/"
+  },
+  {
+   "label": "Louisiana Gaming Control Board: self-exclusion instructions (PDF)",
+   "url": "https://lgcb.dps.louisiana.gov/media/ygqkkvtj/instructions.pdf?d=84882"
+  }
+ ]
+}

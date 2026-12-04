@@ -1,0 +1,68 @@
+{
+ "code": "MS",
+ "state": "Mississippi",
+ "slug": "mississippi",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for all state-regulated casinos, and the Commission's pages disagree on its terms",
+ "lede": "The Mississippi Gaming Commission's self-exclusion covers every state-regulated casino. Its program page gives a three-year minimum and an online application. An older page and the published regulation say five years, in person.",
+ "reach": "State-regulated casinos",
+ "programs": [
+  {
+   "name": "Self-Exclusion Program",
+   "run_by": "Mississippi Gaming Commission",
+   "reaches": "All state-regulated casinos in Mississippi.",
+   "enroll": "The Commission's user guide describes an online application: create an account, upload photographs of ID, submit the request. An older question-and-answer page on the Commission's site, and the regulation as published, say the person must appear at a Commission office.",
+   "terms": "The program page gives a minimum of three years, and the user guide a choice of three to ten years, with lifetime open only to someone who already has an exclusion on file. The older page and the regulation give a minimum of five years, up to lifetime.",
+   "removal": "The older page says a name comes off automatically when the chosen period ends, except for lifetime, and cannot come off early.",
+   "also": "The request form says a person's details may be passed to the Louisiana and Choctaw gaming commissions for casinos in those jurisdictions."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the Mississippi Gaming Commission",
+   "exclusion": "state",
+   "detail": "Self-Exclusion Program."
+  },
+  {
+   "product": "Choctaw casinos",
+   "standing": "Run by the Mississippi Band of Choctaw Indians",
+   "exclusion": "unread",
+   "detail": "The Commission's form says details may be shared with the Choctaw gaming commission. Whether that excludes the person there was not read."
+  },
+  {
+   "product": "Mississippi Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "Which of the Commission's own statements is current: three years and online, or five years and in person.",
+  "Sports betting, which the pages read do not name.",
+  "The Mississippi Lottery, charitable bingo and the Choctaw casinos' own policy."
+ ],
+ "sources": [
+  {
+   "label": "Mississippi Gaming Commission: self-exclusion program",
+   "url": "https://www.msgamingcommission.com/links/problemgaming/problem_gaming"
+  },
+  {
+   "label": "Mississippi Gaming Commission: self-exclusion user guide (PDF)",
+   "url": "https://www.msgamingcommission.com/images/uploads/user-guide.pdf"
+  },
+  {
+   "label": "Mississippi Gaming Commission: self-exclusion, frequently asked questions",
+   "url": "https://www.msgamingcommission.com/links/problemgaming/Self_Exclusion_FAQ"
+  },
+  {
+   "label": "13 Miss. Code R. 3-10.2, request for self-exclusion (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/mississippi/13-Miss-Code-R-SS-3-10-2"
+  },
+  {
+   "label": "Mississippi Gaming Commission: request for self-exclusion form (PDF)",
+   "url": "https://www.msgamingcommission.com/images/uploads/Self_Exclusion_Form.pdf"
+  }
+ ]
+}

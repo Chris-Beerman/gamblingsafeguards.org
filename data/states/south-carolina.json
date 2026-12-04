@@ -1,0 +1,39 @@
+{
+ "code": "SC",
+ "state": "South Carolina",
+ "slug": "south-carolina",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list found",
+ "lede": "No state-run self-exclusion list was found for South Carolina, where the state's gambling product is the Education Lottery. Nothing in the Lottery material read describes a way to exclude yourself.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "South Carolina Education Lottery",
+   "standing": "State lottery",
+   "exclusion": "none",
+   "detail": "The Lottery material read promotes responsible play and a helpline. No self-exclusion was found, and a university survey lists South Carolina among states with none outside individual properties."
+  }
+ ],
+ "unread": [
+  "The Education Lottery's own website, which was not opened in this pass.",
+  "Charitable bingo and raffles."
+ ],
+ "sources": [
+  {
+   "label": "South Carolina Education Lottery Act, S.C. Code Title 59, Chapter 150",
+   "url": "https://www.scstatehouse.gov/Archives/CodeofLaws2025/t59c150.php"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}
