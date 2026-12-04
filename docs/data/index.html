@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data and downloads | Gambling Safeguards Observatory</title>
-<meta name="description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log and the Minnesota findings, with a data dictionary. Licensed CC BY 4.0.">
+<meta name="description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log, the Minnesota findings and the state first reads, with a data dictionary. Licensed CC BY 4.0.">
 <link rel="canonical" href="https://gamblingsafeguards.org/data/">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#3B36A3">
 <meta property="og:site_name" content="Gambling Safeguards Observatory">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Data and downloads">
-<meta property="og:description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log and the Minnesota findings, with a data dictionary. Licensed CC BY 4.0.">
+<meta property="og:description" content="Every record on the Gambling Safeguards Observatory as a CSV or JSON file: the Illinois scorecard, the platform audit, the change log, the Minnesota findings and the state first reads, with a data dictionary. Licensed CC BY 4.0.">
 <meta property="og:url" content="https://gamblingsafeguards.org/data/">
 <meta property="og:image" content="https://gamblingsafeguards.org/static/img/social-card.png">
 <meta property="og:image:width" content="1200">
@@ -60,7 +60,8 @@
       <tr><th scope="row"><a href="/changes/">Change log</a></th><td>9 dated changes in law, regulation, court orders and platform policy.</td><td><a href="/data/changes.csv">CSV</a>, <a href="/data/changes.json">JSON</a>, <a href="/changes/feed.xml">Atom</a></td></tr>
       <tr><th scope="row"><a href="/states/minnesota/">Minnesota findings, 2026</a></th><td>What each kind of gambling and each tribal nation publishes about self-exclusion. Not scored.</td><td><a href="/data/minnesota-2026.json">JSON</a></td></tr>
       <tr><th scope="row"><a href="/sportsbooks-vs-prediction-markets/">Sportsbooks and prediction markets</a></th><td>11 protections compared across the two regimes.</td><td><a href="/data/compare.json">JSON</a></td></tr>
-      <tr><th scope="row"><a href="/states/">Audit status by state</a></th><td>Which states are scored, documented or not yet audited.</td><td><a href="/data/states.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/states/#first-reads">State-run self-exclusion lists, first reads</a></th><td>7 jurisdictions and 11 state-run lists: who runs each, what it reaches, enrollment, terms and removal, plus what was found for each kind of gambling. Not yet checked by the editor; not scored. Read December 3, 2026.</td><td><a href="/data/state-lists.csv">Lists CSV</a>, <a href="/data/state-coverage.csv">Coverage CSV</a>, <a href="/data/state-first-reads.json">JSON</a></td></tr>
+      <tr><th scope="row"><a href="/states/">Audit status by state</a></th><td>Which states are scored, documented, first read or not yet audited.</td><td><a href="/data/states.json">JSON</a></td></tr>
     </tbody>
   </table></div>
 
@@ -78,6 +79,19 @@
       <tr><th scope="row">gap_score_0_5</th><td>The sum of the five criteria.</td></tr>
       <tr><th scope="row">uncertain_criteria</th><td>Criteria scored 1 because nothing was documented, shown as (u) on the page.</td></tr>
       <tr><th scope="row">sources, last_verified</th><td>The source addresses, separated by spaces, and the date the record was last checked.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>First-read columns</h2>
+  <div class="table-wrap"><table class="plain">
+    <thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">state_code, state</th><td>The jurisdiction. Each also has its own JSON file at <code>/data/states/[state].json</code>.</td></tr>
+      <tr><th scope="row">list, run_by</th><td>A state-run self-exclusion list and the body that keeps it (lists file).</td></tr>
+      <tr><th scope="row">reaches, enroll, terms, removal, also</th><td>What the list binds, how a person gets on it, how long it lasts, how it ends, and anything else on the record. Blank means the pages read did not say.</td></tr>
+      <tr><th scope="row">product, standing</th><td>A kind of gambling and how it stands in that state (coverage file).</td></tr>
+      <tr><th scope="row">exclusion</th><td><code>state</code>: a state-run list reaches it. <code>separate</code>: its own state-run list. <code>partial</code>: a state program short of a full exclusion. <code>venue</code>: venue by venue. <code>operator</code>: operator by operator. <code>none</code>: none found. <code>unread</code>: not yet read.</td></tr>
+      <tr><th scope="row">status, last_verified</th><td><code>first-read</code> means compiled in one pass and not yet checked by the editor; the date is the day the sources were read.</td></tr>
     </tbody>
   </table></div>
 
@@ -110,7 +124,7 @@
     </div>
   </div>
   <div class="wrap colophon-fine">
-    <p>Text, tables and datasets are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every record names its sources and the date it was last checked; laws and platform terms change, so confirm anything time-sensitive with the regulator or the operator. Site built December 2, 2026.</p>
+    <p>Text, tables and datasets are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Every record names its sources and the date it was last checked; laws and platform terms change, so confirm anything time-sensitive with the regulator or the operator. Site built December 4, 2026.</p>
   </div>
 </footer>
 </body>

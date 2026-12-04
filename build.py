@@ -5,7 +5,8 @@
     python3 build.py --preview DIR   # same site with relative links, for opening from disk
 
 No dependencies beyond the standard library. Records live in data/ (one CSV,
-the rest JSON). Pages are src/pages/*.html: a JSON block between <!--meta and
+the rest JSON; data/states/ holds one first-read record per state, rendered
+through src/templates/state.html). Pages are src/pages/*.html: a JSON block between <!--meta and
 meta-->, then the page body, which may place generated components with
 {{component_name}}. src/templates/base.html supplies the chrome.
 """
@@ -303,6 +304,83 @@ def changes_feed(changes) -> str:
 
 # ---------- states ----------
 
+STATE_DIR = DATA / "states"
+NUM_WORDS = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+
+# How a kind of gambling stands against self-exclusion on a first-read page.
+ST_EXCL = {
+    "state": ("yes", "State list", "a state-run list reaches it"),
+    "separate": ("yes", "Its own state-run list", "a separate state-run list, with its own enrollment"),
+    "partial": ("part", "Partly", "a state-run program that stops short of a full exclusion"),
+    "venue": ("part", "Venue by venue", "each venue or tribal nation keeps its own"),
+    "operator": ("part", "Operator by operator", "each operator keeps its own, under state rules"),
+    "none": ("no", "None found", "no exclusion found in the pages read"),
+    "unread": ("blank", "Not yet read", "left for the full audit"),
+}
+PROGRAM_FIELDS = [("run_by", "Run by", False), ("reaches", "What it reaches", True), ("enroll", "How to enroll", True),
+                  ("terms", "How long it lasts", True), ("removal", "Getting off the list", True),
+                  ("also", "Also on the record", False)]
+RECORD_KEYS = ("code", "state", "slug", "status", "last_verified", "headline", "lede", "reach", "programs",
+               "coverage", "unread", "sources")
+
+
+def cap(text: str) -> str:
+    return text[:1].upper() + text[1:]
+
+
+def load_state_records() -> dict:
+    """data/states/<slug>.json, keyed by state code: first reads of each state's self-exclusion lists."""
+    out = {}
+    for f in sorted(STATE_DIR.glob("*.json")):
+        where = f"data/states/{f.name}"
+        r = json.loads(f.read_text())
+        missing = [k for k in RECORD_KEYS if k not in r]
+        if missing:
+            raise SystemExit(f"{where}: missing " + ", ".join(missing))
+        if r["slug"] != f.stem:
+            raise SystemExit(f"{where}: slug '{r['slug']}' does not match the file name")
+        if r["status"] != "first-read":
+            raise SystemExit(f"{where}: status must be 'first-read'")
+        dt.date.fromisoformat(r["last_verified"])
+        if not 30 <= len(r["lede"]) <= 250:
+            raise SystemExit(f"{where}: lede is {len(r['lede'])} characters; keep it between 30 and 250")
+        for row in r["coverage"]:
+            if row["exclusion"] not in ST_EXCL:
+                raise SystemExit(f"{where}: unknown exclusion '{row['exclusion']}' for {row['product']}")
+        for prog in r["programs"]:
+            if not prog.get("name") or not prog.get("run_by"):
+                raise SystemExit(f"{where}: every list needs a name and 'run_by'")
+        if not r["sources"]:
+            raise SystemExit(f"{where}: a record needs at least one source")
+        urls = [s["url"] for s in r["sources"]]
+        if len(urls) != len(set(urls)):
+            raise SystemExit(f"{where}: a source is listed twice")
+        if r["code"] in out:
+            raise SystemExit(f"{where}: second record for {r['code']}")
+        out[r["code"]] = r
+    return out
+
+
+def merge_states(states, records):
+    """Give each state with a first-read record its status, link and summary on the hub."""
+    known = {s["code"] for s in states["states"]}
+    stray = sorted(set(records) - known)
+    if stray:
+        raise SystemExit("data/states/: no tile for " + ", ".join(stray))
+    for s in states["states"]:
+        r = records.get(s["code"])
+        if not r:
+            continue
+        if s["status"] != "queued":
+            raise SystemExit(f'{s["name"]} is already {s["status"]} in data/states.json; it cannot also be a first read')
+        if s["name"] != r["state"]:
+            raise SystemExit(f'data/states/{r["slug"]}.json: state name does not match data/states.json')
+        s.update(status="first-read", slug=r["slug"], year=int(r["last_verified"][:4]),
+                 last_verified=r["last_verified"], headline=cap(r["headline"]), lists=len(r["programs"]),
+                 reach=r["reach"])
+    return states
+
+
 def tile_grid(states) -> str:
     tiles = []
     for s in states["states"]:
@@ -317,16 +395,18 @@ def tile_grid(states) -> str:
         else:
             tiles.append(f'<span class="tile tile-queued" style="{style}" title="{E(label)}" role="img" '
                          f'aria-label="{E(label)}">{inner}</span>')
-    key = ('<p class="legend"><span><span class="key key-scored"></span>Scored, with its gap index</span>'
-           '<span><span class="key key-documented"></span>Documented, not yet scored</span>'
-           '<span><span class="key key-queued"></span>Not yet audited</span></p>')
+    present = {s["status"] for s in states["states"]}
+    keys = [("scored", "Scored, with its gap index"), ("documented", "Documented and checked, not yet scored"),
+            ("first-read", "First read, not yet checked by the editor"), ("queued", "Not yet audited")]
+    key = '<p class="legend">' + "".join(
+        f'<span><span class="key key-{k}"></span>{text}</span>' for k, text in keys if k in present) + "</p>"
     return '<div class="tiles" role="group" aria-label="Audit status by state">' + "".join(tiles) + "</div>" + key
 
 
 def states_published(states) -> str:
     rows = []
     for s in states["states"]:
-        if s["status"] == "queued":
+        if s["status"] not in ("scored", "documented"):
             continue
         figure = (f'<span class="pub-num">{s["index"]}</span><span class="pub-unit">gap index, 0 to 100</span>'
                   if s["status"] == "scored" else '<span class="pub-unit">Scores due with the 2027 report</span>')
@@ -338,11 +418,151 @@ def states_published(states) -> str:
     return '<ul class="published">' + "".join(rows) + "</ul>"
 
 
+def first_reads_table(states) -> str:
+    rows = sorted((s for s in states["states"] if s["status"] == "first-read"), key=lambda s: s["name"])
+    if not rows:
+        return ""
+    body = "".join(
+        f'<tr><th scope="row"><a href="/states/{s["slug"]}/">{E(s["name"])}</a></th>'
+        f'<td class="num">{s["lists"] if s["lists"] else "None found"}</td><td>{E(s["reach"] or "Not applicable")}</td>'
+        f'<td>{E(s["headline"])}</td></tr>' for s in rows)
+    return ('<div class="table-wrap"><table class="plain first-reads"><caption class="visually-hidden">First reads: '
+            'state-run self-exclusion lists by state</caption><thead><tr><th scope="col">State</th>'
+            '<th scope="col" class="num">State-run lists</th><th scope="col">What they reach</th>'
+            '<th scope="col">What the first read found</th></tr></thead><tbody>' + body + "</tbody></table></div>")
+
+
 def states_counts(states) -> dict:
-    c = {"scored": 0, "documented": 0, "queued": 0}
+    c = {"scored": 0, "documented": 0, "first-read": 0, "queued": 0}
     for s in states["states"]:
         c[s["status"]] += 1
     return c
+
+
+def plural(n: int, one: str, many: str) -> str:
+    return f"{n} {one if n == 1 else many}"
+
+
+def states_tally(sc) -> str:
+    parts = [f'{sc["scored"]} state scored', f'{sc["documented"]} documented and checked']
+    if sc["first-read"]:
+        parts.append(plural(sc["first-read"], "first read", "first reads"))
+    if sc["queued"]:
+        parts.append(f'{sc["queued"]} not yet audited')
+    return ", ".join(parts) + "."
+
+
+def first_reads_summary(records) -> str:
+    """'As of <date>: 49 jurisdictions, 61 state-run lists, and 12 jurisdictions where none was found.'"""
+    if not records:
+        return ""
+    n_lists = sum(len(r["programs"]) for r in records.values())
+    n_none = sum(1 for r in records.values() if not r["programs"])
+    when = long_date(max(r["last_verified"] for r in records.values()))
+    none = (f', and {plural(n_none, "jurisdiction", "jurisdictions")} where no state-run list was found'
+            if n_none else "")
+    return (f'As of {when}: {plural(len(records), "jurisdiction", "jurisdictions")}, '
+            f'{plural(n_lists, "state-run list", "state-run lists")}{none}.')
+
+
+def states_strip(sc, rubric_version) -> str:
+    cells = [("Scored", plural(sc["scored"], "state", "states")),
+             ("Documented and checked", plural(sc["documented"], "state", "states"))]
+    if sc["first-read"]:
+        cells.append(("First reads", plural(sc["first-read"], "jurisdiction", "jurisdictions")))
+    if sc["queued"]:
+        cells.append(("Not yet audited", plural(sc["queued"], "jurisdiction", "jurisdictions")))
+    out = "".join(f"<div><dt>{E(k)}</dt><dd>{E(v)}</dd></div>" for k, v in cells)
+    return (f'<dl class="strip">{out}<div><dt>Rubric</dt><dd><a href="/methodology/">Version {E(rubric_version)}</a>'
+            f'</dd></div></dl>')
+
+
+def state_fields(r) -> dict:
+    """The pieces of one first-read state page, keyed by the placeholders in src/templates/state.html."""
+    n, name = len(r["programs"]), r["state"]
+    used = [k for k in ST_EXCL if any(row["exclusion"] == k for row in r["coverage"])]
+    if r["coverage"]:
+        body = "".join(
+            f'<tr><th scope="row">{E(row["product"])}</th><td>{E(row["standing"])}</td>'
+            f'<td class="nowrap">{mark(ST_EXCL[row["exclusion"]][0], "", ST_EXCL[row["exclusion"]][1])}</td>'
+            f'<td>{E(row["detail"])}</td></tr>' for row in r["coverage"])
+        coverage = ('<div class="table-wrap"><table class="plain"><thead><tr><th scope="col">Kind of gambling</th>'
+                    f'<th scope="col">Standing in {E(name)}</th><th scope="col">Self-exclusion</th>'
+                    '<th scope="col">What the first read found</th></tr></thead><tbody>' + body +
+                    "</tbody></table></div>")
+        legend = '<p class="legend wrap">' + "".join(
+            f'<span><span class="mark mark-{ST_EXCL[k][0]}"></span>{E(ST_EXCL[k][1])}: {E(ST_EXCL[k][2])}</span>'
+            for k in used) + "</p>"
+    else:
+        coverage = legend = ""
+    if r.get("coverage_intro"):
+        intro = E(r["coverage_intro"])
+    elif n == 0:
+        intro = (f"No state-run self-exclusion list was found for {E(name)} in this first read. The table records "
+                 f"what was found for each kind of gambling the state licenses, runs or hosts.")
+    else:
+        intro = (f'{E(name)} has {NUM_WORDS.get(n, str(n))} state-run self-exclusion {"list" if n == 1 else "lists"} '
+                 f'on this record. The table shows which kinds of gambling {"it reaches" if n == 1 else "they reach"}, '
+                 f'as far as the pages read for this first pass say.')
+    programs = ""
+    if n:
+        parts = [f'<h2>The state-run {"list" if n == 1 else "lists"}</h2>'
+                 f'<p class="measure">Terms as the regulator publishes them. A field marked “not stated” means the '
+                 f'pages read did not say, not that the answer is no.</p>']
+        for prog in r["programs"]:
+            dl = ""
+            for key, label, always in PROGRAM_FIELDS:
+                if prog.get(key):
+                    dl += f"<div><dt>{E(label)}</dt><dd>{E(prog[key])}</dd></div>"
+                elif always:
+                    dl += f'<div class="blank"><dt>{E(label)}</dt><dd>Not stated on the pages read</dd></div>'
+            parts.append(f'<section class="record" id="{slug(prog["name"])}"><header><h3>{E(prog["name"])}</h3>'
+                         f'</header><dl class="fields">{dl}</dl></section>')
+        programs = "".join(parts)
+    if n == 0:
+        outside = "no state-run list was found here that could reach them"
+    elif n == 1:
+        outside = "the list recorded here does not name them"
+    else:
+        outside = "none of the lists recorded here names them"
+    unread = ""
+    if r["unread"]:
+        unread = ('<h2>Not yet read</h2><div class="measure"><p>Left for the full audit, and for anyone who can send '
+                  'the documents:</p><ul>' + "".join(f"<li>{E(u)}</li>" for u in r["unread"]) + "</ul></div>")
+    return {
+        "st_name": E(name), "st_slug": r["slug"], "st_h1": f'{E(name)}: {E(r["headline"])}', "st_lede": E(r["lede"]),
+        "st_lists": str(n) if n else "None found", "st_verified": long_date(r["last_verified"]),
+        "st_coverage_intro": intro, "st_coverage": coverage, "st_legend": legend, "st_programs": programs,
+        "st_outside": outside, "st_unread": unread, "st_sources": sources_ul(r["sources"]),
+    }
+
+
+def state_lists_csv(records) -> str:
+    cols = ["state_code", "state", "list", "run_by", "reaches", "enroll", "terms", "removal", "also", "status",
+            "last_verified"]
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(cols)
+    for r in sorted(records.values(), key=lambda r: r["state"]):
+        for prog in r["programs"]:
+            w.writerow([r["code"], r["state"], prog["name"], prog["run_by"], prog.get("reaches", ""),
+                        prog.get("enroll", ""), prog.get("terms", ""), prog.get("removal", ""), prog.get("also", ""),
+                        r["status"], r["last_verified"]])
+    return buf.getvalue()
+
+
+def state_coverage_csv(records) -> str:
+    cols = ["state_code", "state", "state_run_lists", "product", "standing", "exclusion", "detail", "status",
+            "sources", "last_verified"]
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(cols)
+    for r in sorted(records.values(), key=lambda r: r["state"]):
+        srcs = " ".join(s["url"] for s in r["sources"])
+        for row in r["coverage"] or [{"product": "", "standing": "", "exclusion": "", "detail": ""}]:
+            w.writerow([r["code"], r["state"], len(r["programs"]), row["product"], row["standing"], row["exclusion"],
+                        row["detail"], r["status"], srcs, r["last_verified"]])
+    return buf.getvalue()
 
 
 # ---------- Minnesota ----------
@@ -542,7 +762,8 @@ def main() -> None:
     rows = load_illinois()
     il = illinois_facts(rows)
     changes = load_changes()
-    states = json.loads((DATA / "states.json").read_text())
+    records = load_state_records()
+    states = merge_states(json.loads((DATA / "states.json").read_text()), records)
     mn = json.loads((DATA / "minnesota-2026.json").read_text())
     pf = json.loads((DATA / "platforms.json").read_text())
     compare = json.loads((DATA / "compare.json").read_text())
@@ -550,7 +771,8 @@ def main() -> None:
     sc = states_counts(states)
     n_platforms = sum(1 for p in pf["platforms"] if p["group"] != "registry")
     counts = {"n_platforms": n_platforms, "n_compare": len(compare["rows"]), "n_scored": sc["scored"],
-              "n_documented": sc["documented"], "n_queued": sc["queued"], "n_products": il["n_products"],
+              "n_documented": sc["documented"], "n_first": sc["first-read"], "n_queued": sc["queued"],
+              "n_products": il["n_products"],
               "n_changes": len(changes["entries"])}
     audited = [p for p in pf["platforms"] if p["group"] != "registry"]
     flag_count = lambda key, value: sum(1 for p in audited if p["flags"][key] == value)  # noqa: E731
@@ -568,6 +790,12 @@ def main() -> None:
         "il_verified": long_date(il["last_verified"]), "mn_verified": long_date(mn["last_verified"]),
         "pf_verified": long_date(pf["as_of"]), "n_platforms": str(n_platforms), "n_compare": str(len(compare["rows"])),
         "n_scored": str(sc["scored"]), "n_documented": str(sc["documented"]), "n_queued": str(sc["queued"]),
+        "n_first": str(sc["first-read"]), "n_first_lists": str(sum(len(r["programs"]) for r in records.values())),
+        "n_first_none": str(sum(1 for r in records.values() if not r["programs"])),
+        "first_read_date": long_date(max((r["last_verified"] for r in records.values()), default=TODAY.isoformat())),
+        "first_reads_summary": first_reads_summary(records),
+        "states_tally": states_tally(sc), "states_strip": states_strip(sc, SITE_CFG["rubric_version"]),
+        "first_reads_table": first_reads_table(states),
         "n_changes": str(len(changes["entries"])), "rubric_version": SITE_CFG["rubric_version"],
         "latest_change": long_date(changes["entries"][0]["date"]),
         "pf_self_serve": str(flag_count("self_serve", "yes")), "pf_request": str(flag_count("self_serve", "request")),
@@ -600,6 +828,22 @@ def main() -> None:
         meta, body = read_page(f)
         pages[meta["path"]] = (meta, body, f.stem)
 
+    state_tpl = (SRC / "templates" / "state.html").read_text()
+    for r in sorted(records.values(), key=lambda r: r["state"]):
+        body = state_tpl
+        for k, v in state_fields(r).items():
+            body = body.replace("{{" + k + "}}", v)
+        path = f'/states/{r["slug"]}/'
+        year = r["last_verified"][:4]
+        meta = {"path": path, "lastmod": r["last_verified"],
+                "title": f'{r["state"]} gambling self-exclusion lists, first read {year} | {SITE_CFG["name"]}',
+                "og_title": f'{r["state"]}: {r["headline"]}',
+                "description": f'{r["lede"]} First read {long_date(r["last_verified"])}; not yet checked by the '
+                               f'editor, not scored.'}
+        if path in pages:
+            raise SystemExit(f"{path} has both a page in src/pages and a record in data/states")
+        pages[path] = (meta, body, "state-" + r["slug"])
+
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True)
@@ -614,8 +858,20 @@ def main() -> None:
     shutil.copy(DATA / "illinois-2026.csv", dd / "illinois-2026.csv")
     (dd / "platforms.csv").write_text(platforms_csv(pf))
     (dd / "changes.csv").write_text(changes_csv(changes))
-    for name in ("platforms.json", "changes.json", "minnesota-2026.json", "states.json", "compare.json"):
+    for name in ("platforms.json", "changes.json", "minnesota-2026.json", "compare.json"):
         shutil.copy(DATA / name, dd / name)
+    # states.json goes out with the first reads merged in, so the download matches the hub.
+    (dd / "states.json").write_text(json.dumps(states, indent=1, ensure_ascii=False) + "\n")
+    (dd / "states").mkdir()
+    for r in records.values():
+        shutil.copy(STATE_DIR / (r["slug"] + ".json"), dd / "states" / (r["slug"] + ".json"))
+    (dd / "state-lists.csv").write_text(state_lists_csv(records))
+    (dd / "state-coverage.csv").write_text(state_coverage_csv(records))
+    (dd / "state-first-reads.json").write_text(json.dumps(
+        {"about": "First reads of state-run gambling self-exclusion lists. Compiled in a single pass from the sources "
+                  "each record lists; not yet checked line by line by the editor; not scored.",
+         "license": "CC BY 4.0", "records": sorted(records.values(), key=lambda r: r["state"])},
+        indent=1, ensure_ascii=False) + "\n")
 
     datasets = {
         "/states/illinois/": dataset_ld(
@@ -638,6 +894,9 @@ def main() -> None:
     }
     crumbs = {"/states/illinois/": [("/", SITE_CFG["name"]), ("/states/", "State scorecards"), ("/states/illinois/", "Illinois")],
               "/states/minnesota/": [("/", SITE_CFG["name"]), ("/states/", "State scorecards"), ("/states/minnesota/", "Minnesota")]}
+    for r in records.values():
+        crumbs[f'/states/{r["slug"]}/'] = [("/", SITE_CFG["name"]), ("/states/", "State scorecards"),
+                                           (f'/states/{r["slug"]}/', r["state"])]
 
     sitemap = []
     for path, (meta, body, stem) in pages.items():

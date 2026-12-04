@@ -54,6 +54,10 @@ def cited() -> dict:
         add(s["url"], "Minnesota")
     for s in json.loads((DATA / "compare.json").read_text())["sources"]:
         add(s["url"], "Sportsbooks vs. prediction markets")
+    for f in sorted((DATA / "states").glob("*.json")):
+        record = json.loads(f.read_text())
+        for s in record["sources"]:
+            add(s["url"], "First read: " + record["state"])
     return {u: sorted(w) for u, w in sorted(uses.items())}
 
 

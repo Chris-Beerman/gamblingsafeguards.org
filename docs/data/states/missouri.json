@@ -1,0 +1,80 @@
+{
+ "code": "MO",
+ "state": "Missouri",
+ "slug": "missouri",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "three state lists, each for one kind of gambling",
+ "lede": "Missouri keeps a lifetime list for casinos, a five-year list for sports betting, and a Lottery program that blocks large prize claims. Each has to be joined separately.",
+ "reach": "Casinos; sports betting; Lottery prize claims",
+ "programs": [
+  {
+   "name": "List of Disassociated Persons",
+   "run_by": "Missouri Gaming Commission",
+   "reaches": "Casino gambling: enrollees agree to stay out of Missouri's riverboat casinos.",
+   "terms": "Lifetime.",
+   "removal": "One chance to petition for removal, after five years. A person who is removed and later listed again stays on for good.",
+   "also": "Casinos must take enrollees off direct marketing lists, refuse check cashing and credit, and deny player programs."
+  },
+  {
+   "name": "List of Self-Excluded Persons",
+   "run_by": "Missouri Gaming Commission",
+   "reaches": "Sports wagering, online and in person.",
+   "terms": "Five years.",
+   "removal": "Automatic after five years. In the last three months an enrollee can ask for another five years, as many times as they like.",
+   "also": "Operators must take enrollees off direct marketing lists and deny player programs."
+  },
+  {
+   "name": "Missouri Lottery Self-Exclusion Program",
+   "run_by": "Missouri Lottery (since August 1, 2013)",
+   "reaches": "Prize claims over $600, the My Lottery players club, and Lottery texts and emails. The page read does not say it stops ticket purchases.",
+   "terms": "Lifetime."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed riverboat casinos, Missouri Gaming Commission",
+   "exclusion": "state",
+   "detail": "List of Disassociated Persons."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Licensed by the Missouri Gaming Commission, online and in person",
+   "exclusion": "separate",
+   "detail": "List of Self-Excluded Persons, a second enrollment. The Commission's page does not say that joining one list adds a person to the other."
+  },
+  {
+   "product": "Missouri Lottery",
+   "standing": "State lottery",
+   "exclusion": "partial",
+   "detail": "Its own program blocks prize claims over $600, the players club and marketing. The page read does not say it stops purchases."
+  },
+  {
+   "product": "Fantasy sports contests",
+   "standing": "Licensed operators under state law",
+   "exclusion": "operator",
+   "detail": "State law requires each licensed operator to keep an online self-exclusion form and to exclude anyone who files it."
+  }
+ ],
+ "unread": [
+  "How a person applies for either Gaming Commission list. The Commission's question-and-answer page could not be opened.",
+  "Whether the casino list reaches fantasy contests or sports betting in any way.",
+  "Charitable bingo and horse racing."
+ ],
+ "sources": [
+  {
+   "label": "Missouri Gaming Commission: about the lists of disassociated and self-excluded persons",
+   "url": "https://www.mgc.dps.mo.gov/DAP/dap_about.html"
+  },
+  {
+   "label": "888betsoff.org: self-exclusion programs",
+   "url": "https://888betsoff.org/getHelp/selfExclusion.jsp",
+   "type": "Published by the Missouri Lottery with the Missouri Alliance to Curb Problem Gambling"
+  },
+  {
+   "label": "Revised Statutes of Missouri 313.920 (fantasy sports contests)",
+   "url": "https://revisor.mo.gov/main/OneSection.aspx?section=313.920"
+  }
+ ]
+}

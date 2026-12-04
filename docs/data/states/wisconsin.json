@@ -1,0 +1,54 @@
+{
+ "code": "WI",
+ "state": "Wisconsin",
+ "slug": "wisconsin",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list; each tribal nation keeps its own",
+ "lede": "No state-run self-exclusion list was found for Wisconsin. Casino gambling is tribal, and exclusion is arranged with each nation. One casino joined a shared tribal program in November 2025.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by 11 tribal nations under compacts with the state",
+   "exclusion": "venue",
+   "detail": "Each nation keeps its own. Potawatomi Casino Hotel announced on November 19, 2025 that it was the first in Wisconsin to join the Tribal-Wide Self-Exclusion Program, run by the Tribal Council for Responsible Gaming with idPair."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Offered at some tribal casinos. A law signed April 9, 2026 allows online betting run by the tribes, once new compacts are agreed",
+   "exclusion": "unread",
+   "detail": "No exclusion terms were found for it in this pass."
+  },
+  {
+   "product": "Wisconsin Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The Division of Gaming's own pages and the compacts, for any exclusion duty they place on the casinos.",
+  "Each nation's published policy, and which of them have joined the tribal-wide program.",
+  "The Wisconsin Lottery's responsible gaming pages.",
+  "Charitable bingo and raffles."
+ ],
+ "sources": [
+  {
+   "label": "Potawatomi Casino Hotel press release, November 19, 2025 (Urban Milwaukee)",
+   "url": "https://urbanmilwaukee.com/pressrelease/potawatomi-casino-hotel-partners-with-idpair-for-new-responsible-gaming-initative/",
+   "type": "Operator's press release"
+  },
+  {
+   "label": "PBS Wisconsin / Associated Press: Evers signs law legalizing tribal-run online sports betting",
+   "url": "https://pbswisconsin.org/news-item/evers-signs-law-legalizing-tribal-run-online-sports-betting-in-wisconsin/",
+   "type": "Reporting"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

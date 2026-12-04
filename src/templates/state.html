@@ -1,0 +1,35 @@
+<div class="wrap">
+<header class="page-head">
+  <p class="breadcrumb"><a href="/states/">State scorecards</a> / {{st_name}}</p>
+  <h1>{{st_h1}}</h1>
+  <p class="lede">{{st_lede}}</p>
+  <dl class="strip">
+    <div><dt>Status</dt><dd>First read, not yet scored</dd></div>
+    <div><dt>State-run self-exclusion lists</dt><dd>{{st_lists}}</dd></div>
+    <div><dt>Read on</dt><dd>{{st_verified}}</dd></div>
+    <div><dt>Data</dt><dd><a href="/data/states/{{st_slug}}.json">Download JSON</a></dd></div>
+  </dl>
+</header>
+
+<div class="body">
+  <div class="note caution"><p><b>First read, not yet checked by the editor.</b> This record was compiled in a single pass on {{st_verified}} from the sources listed at the foot of the page. It has not had the editor’s line-by-line check and it carries no scores. Confirm anything you intend to rely on with the regulator, and send corrections to {{contact}}. <a href="/methodology/#first-reads">What a first read is</a>.</p></div>
+
+  <h2>What a state list reaches</h2>
+  <p class="measure">{{st_coverage_intro}}</p>
+  {{st_coverage}}
+  {{st_legend}}
+
+  {{st_programs}}
+
+  <h2>Outside any state list</h2>
+  <p class="measure">Prediction markets, event contracts inside brokerage apps, sweepstakes casinos, offshore sportsbooks and crypto casinos are not licensed by a state gambling regulator, and {{st_outside}}. What each of those platforms publishes about excluding yourself is in the <a href="/platforms/">platform audit</a>. Which of them can be reached from {{st_name}}, and what the state has done about them, is not recorded in this first read.</p>
+
+  {{st_unread}}
+
+  <h2>Sources</h2>
+  <p class="measure">Read on {{st_verified}}. Statutes, rules and the regulator’s own pages are cited where they could be opened; anything else is named for what it is.</p>
+  {{st_sources}}
+
+  <p class="help"><b>If you are trying to stop.</b> This page is a record, not a helpline. Call 1-800-MY-RESET (1-800-697-3738) from anywhere in the United States, free and open around the clock. In a crisis, call or text 988. The <a href="/platforms/">platform audit</a> covers the apps that no state list reaches.</p>
+</div>
+</div>

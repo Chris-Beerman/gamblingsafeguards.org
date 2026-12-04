@@ -1,0 +1,76 @@
+{
+ "code": "MI",
+ "state": "Michigan",
+ "slug": "michigan",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "two state lists, for the Detroit casinos and for online casino and sports betting",
+ "lede": "The Michigan Gaming Control Board keeps one list for the Detroit casinos, with no end date, and a separate database for online casino gaming and online sports betting that expires by itself.",
+ "reach": "Detroit casinos; online casino and online sports betting",
+ "programs": [
+  {
+   "name": "Disassociated Persons List",
+   "run_by": "Michigan Gaming Control Board",
+   "reaches": "The Detroit casinos. The Board says a licensee's affiliates in other places may also turn the person away.",
+   "enroll": "In person, by appointment, at the Board's Detroit or Lansing office.",
+   "terms": "No end date. Removal can be requested after five years.",
+   "removal": "By application after five years. The Board has up to 60 business days to process it and replies in writing.",
+   "also": "Entering a Detroit casino while listed is criminal trespass, punishable by up to a year and a fine of up to $1,000, and winnings are confiscated."
+  },
+  {
+   "name": "Responsible Gaming Database",
+   "run_by": "Michigan Gaming Control Board",
+   "reaches": "Online casino gaming and online sports betting with every operator the Board regulates.",
+   "enroll": "In person at a Board office, or by a notarised application sent by email or post.",
+   "terms": "One year or five years, chosen separately for casino gaming and for sports betting.",
+   "removal": "Automatic when the term expires."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Detroit casinos",
+   "standing": "Commercial casinos in Detroit, licensed by the Michigan Gaming Control Board",
+   "exclusion": "state",
+   "detail": "Disassociated Persons List."
+  },
+  {
+   "product": "Online casino and online sports betting",
+   "standing": "Licensed by the Board",
+   "exclusion": "separate",
+   "detail": "Responsible Gaming Database, a second enrollment with its own terms."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations; the Board names them as a legal form of gaming it does not regulate",
+   "exclusion": "unread",
+   "detail": "Neither list is said to reach them."
+  },
+  {
+   "product": "Michigan Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Neither list is said to reach it. The Lottery's own pages were not read."
+  },
+  {
+   "product": "Horse racing, fantasy contests and charitable millionaire parties",
+   "standing": "Regulated by the Board",
+   "exclusion": "unread",
+   "detail": "Not named by either list on the pages read."
+  }
+ ],
+ "unread": [
+  "The Michigan Lottery's responsible gaming pages, including online play.",
+  "Each tribal casino's own policy.",
+  "Whether either list reaches horse racing, fantasy contests or millionaire parties."
+ ],
+ "sources": [
+  {
+   "label": "Michigan Gaming Control Board: responsible gaming",
+   "url": "https://www.michigan.gov/mgcb/resources/responsible-gaming"
+  },
+  {
+   "label": "Michigan Gaming Control Board: responsible gaming, frequently asked questions",
+   "url": "https://www.michigan.gov/mgcb/resources/responsible-gaming/frequently-asked-questions"
+  }
+ ]
+}

@@ -3,33 +3,33 @@
   "path": "/states/",
   "title": "State gambling protection scorecards | Gambling Safeguards Observatory",
   "og_title": "State gambling protection scorecards",
-  "description": "How much protection a resident has from gambling harm, one state at a time: what a self-exclusion covers, what it misses, and the sources behind every score. {{n_scored}} state scored, {{n_documented}} documented."
+  "description": "How much protection a resident has from gambling harm, one state at a time: what a self-exclusion covers, what it misses, and the sources behind every record. {{states_tally}}"
 }
 meta-->
 <div class="wrap">
 <header class="page-head">
   <h1>State scorecards</h1>
   <p class="lede">How much protection a resident actually has, one state at a time. Each scorecard follows a single person through every kind of gambling they can reach and asks what a self-exclusion would do about it.</p>
-  <dl class="strip">
-    <div><dt>Scored</dt><dd>{{n_scored}} state</dd></div>
-    <div><dt>Documented, not yet scored</dt><dd>{{n_documented}} state</dd></div>
-    <div><dt>Not yet audited</dt><dd>{{n_queued}} jurisdictions</dd></div>
-    <div><dt>Rubric</dt><dd><a href="/methodology/">Version {{rubric_version}}</a></dd></div>
-  </dl>
+  {{states_strip}}
 </header>
 
 <div class="body">
-  <h2>Published</h2>
+  <h2>Scored or checked</h2>
   {{states_published}}
 
+  <h2 id="first-reads">First reads</h2>
+  <p class="measure">A first read answers one question for a state: is there a state-run self-exclusion list, and which kinds of gambling does it reach? Each was compiled in a single pass from the regulator’s pages, statutes and rules, and <b>has not yet had the editor’s line-by-line check</b>. A first read carries no scores, and where a page could not be opened the record says so. The <a href="/methodology/#first-reads">methodology</a> explains what a first read is and is not. {{first_reads_summary}}</p>
+  {{first_reads_table}}
+  <p class="measure">The same records as files: <a href="/data/state-lists.csv">one row per list</a> and <a href="/data/state-coverage.csv">one row per kind of gambling</a> (CSV).</p>
+
   <h2>Where the audit stands</h2>
-  <p class="measure">Every state and the District of Columbia will be scored on the same rubric for the <a href="/report/2027/">2027 report</a>. A state is published only after its records have been checked against primary sources.</p>
+  <p class="measure">Every state and the District of Columbia will be scored on the same rubric for the <a href="/report/2027/">2027 report</a>. No score is published until the editor has checked the record behind it against its sources.</p>
   {{tile_grid}}
 
   <h2>How a state gets scored</h2>
   <p class="measure">The audit lists every kind of gambling a resident can reach, including kinds the state does not license. Each is scored on five questions about self-exclusion: is there a binding statewide program, are its terms published, does it follow the person from one operator to the next, is it hard to reverse, and does marketing stop. A protection that is not written down where a customer could find it is scored as absent. The <a href="/methodology/">methodology</a> has the full rubric and its limits.</p>
 
-  <h2>Help audit your state</h2>
-  <p class="measure">Regulators, clinicians, researchers and reporters can speed this up. Send the statute, the rule, the regulator’s program page or an operator’s published policy for a state not yet covered, to {{contact}}. Documents are what count; every one used will be cited.</p>
+  <h2>Help check your state</h2>
+  <p class="measure">Regulators, clinicians, researchers and reporters can speed this up. Send the statute, the rule, the regulator’s program page or an operator’s published policy to {{contact}}, above all where a first read is wrong, out of date or marked “not yet read”. Documents are what count; every one used will be cited.</p>
 </div>
 </div>

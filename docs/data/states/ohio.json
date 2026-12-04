@@ -1,0 +1,73 @@
+{
+ "code": "OH",
+ "state": "Ohio",
+ "slug": "ohio",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list, for casinos, racinos and sports betting",
+ "lede": "Ohio's Casino Control Commission and Lottery Commission run a single voluntary exclusion program. One application covers casinos, racetrack video lottery rooms and sports betting. It does not end by itself.",
+ "reach": "Casinos, racinos, sports betting",
+ "programs": [
+  {
+   "name": "Ohio Voluntary Exclusion Program",
+   "run_by": "Ohio Casino Control Commission and Ohio Lottery Commission, as one combined program",
+   "reaches": "All casino facilities, all video lottery terminal facilities at racetracks, sports gaming online and at sports gaming facilities, and the Lottery's own sports gaming product.",
+   "enroll": "Through the program's online portal, or in person at a casino or a video lottery terminal facility.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "Not automatic. After the minimum period the person applies for removal. Leaving a lifetime exclusion takes at least five years in the program, the program's problem gambling education course and an application."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the Ohio Casino Control Commission",
+   "exclusion": "state",
+   "detail": "Ohio Voluntary Exclusion Program."
+  },
+  {
+   "product": "Racinos (video lottery terminals)",
+   "standing": "Run under the Ohio Lottery Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Sports betting, online and in person",
+   "standing": "Licensed by the Ohio Casino Control Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Lottery sports gaming",
+   "standing": "Run under the Ohio Lottery Commission at host businesses",
+   "exclusion": "state",
+   "detail": "Same list, under the Lottery Commission's own exclusion rules."
+  },
+  {
+   "product": "Lottery draw games and scratch-offs",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "The exclusion rules read do not name lottery tickets. The Lottery's own pages were not read."
+  },
+  {
+   "product": "Fantasy contests and charitable bingo",
+   "standing": "Regulated in Ohio",
+   "exclusion": "unread",
+   "detail": "Not named in the exclusion rules read."
+  }
+ ],
+ "unread": [
+  "The Ohio Lottery's pages on ticket and online play.",
+  "Fantasy contests, charitable bingo and electronic bingo.",
+  "Horse race wagering away from the racino floor."
+ ],
+ "sources": [
+  {
+   "label": "Ohio Administrative Code chapter 3772-12 (voluntary exclusion, Casino Control Commission)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3772-12"
+  },
+  {
+   "label": "Ohio Administrative Code chapter 3770:2-8 (voluntary exclusion, Lottery Commission)",
+   "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3770:2-8"
+  }
+ ]
+}

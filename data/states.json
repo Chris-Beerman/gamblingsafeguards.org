@@ -2,6 +2,7 @@
  "statuses": {
   "scored": "Scored",
   "documented": "Documented, not yet scored",
+  "first-read": "First read, not yet checked by the editor",
   "queued": "Not yet audited"
  },
  "states": [

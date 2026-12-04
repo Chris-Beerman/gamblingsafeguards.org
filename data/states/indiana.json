@@ -1,0 +1,80 @@
+{
+ "code": "IN",
+ "state": "Indiana",
+ "slug": "indiana",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "two state lists, one for casinos and one for sports betting apps",
+ "lede": "The Indiana Gaming Commission keeps two lists. One shuts the casinos. The other covers mobile sports betting only. Neither ends by itself when its term is up.",
+ "reach": "Casinos; mobile sports betting",
+ "programs": [
+  {
+   "name": "Voluntary Exclusion Program",
+   "run_by": "Indiana Gaming Commission",
+   "reaches": "All Indiana casinos. The Commission's brochure says it also applies at the Four Winds South Bend tribal casino, under the state's compact with the Pokagon Band of Potawatomi.",
+   "enroll": "Online with an identity check, in person at a casino or the Commission's Indianapolis office, or through a designated problem gambling treatment provider.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "Not automatic. After the term ends the person files a written request for removal with photo ID, and stays excluded until the Commission accepts it in writing.",
+   "also": "The brochure says winnings found on a participant in a casino are forfeited, a participant found there can be arrested for trespass, and participants come off casino and sports wagering marketing lists."
+  },
+  {
+   "name": "Internet Self-Restriction Program",
+   "run_by": "Indiana Gaming Commission, under Indiana Code 4-38",
+   "reaches": "Mobile sports wagering only.",
+   "enroll": "Online, through the Commission's site.",
+   "terms": "One year or five years.",
+   "removal": "Not automatic. The restriction continues past the chosen term until the person asks to be removed, in person, by mail or online, and the Commission confirms in writing.",
+   "also": "Winnings are forfeited, and operators must stop direct marketing to the person."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the Indiana Gaming Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Exclusion Program."
+  },
+  {
+   "product": "Four Winds South Bend",
+   "standing": "Tribal casino of the Pokagon Band of Potawatomi",
+   "exclusion": "state",
+   "detail": "The Commission's brochure says the Voluntary Exclusion Program applies there by compact."
+  },
+  {
+   "product": "Mobile sports betting",
+   "standing": "Licensed by the Indiana Gaming Commission",
+   "exclusion": "separate",
+   "detail": "Internet Self-Restriction Program, a second enrollment. The pages read do not say that a casino exclusion also closes betting apps."
+  },
+  {
+   "product": "Hoosier Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The Hoosier Lottery's responsible gaming pages.",
+  "Horse racing and off-track betting, and whether the casino list reaches sportsbooks at off-track betting sites.",
+  "Charity gaming.",
+  "Whether a person on one list is told about the other when they enroll."
+ ],
+ "sources": [
+  {
+   "label": "Indiana Gaming Commission: Voluntary Exclusion Program",
+   "url": "https://www.in.gov/igc/voluntary-exclusion-program"
+  },
+  {
+   "label": "Indiana Gaming Commission: Voluntary Exclusion Program brochure (PDF)",
+   "url": "https://secure.in.gov/igc/files/compliance/vep-web-brochure.pdf"
+  },
+  {
+   "label": "Indiana Gaming Commission: Internet Self-Restriction Program",
+   "url": "https://www.in.gov/igc/internet-self-restriction-program/"
+  },
+  {
+   "label": "Indiana Gaming Commission: Internet Self-Restriction Program, summary of rules",
+   "url": "https://www.in.gov/igc/internet-self-restriction-program/isrp-program-summary"
+  }
+ ]
+}

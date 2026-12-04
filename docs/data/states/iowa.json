@@ -1,0 +1,83 @@
+{
+ "code": "IA",
+ "state": "Iowa",
+ "slug": "iowa",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for casinos, tracks, sports betting and fantasy, and it is irrevocable",
+ "lede": "One enrollment with the Iowa Racing and Gaming Commission covers every casino, racetrack, sports wagering and fantasy sports operator the Commission licenses. The enrollment form calls both terms final.",
+ "reach": "Casinos, racetracks, sports betting, fantasy sports",
+ "programs": [
+  {
+   "name": "Statewide self-exclusion program",
+   "run_by": "Iowa Racing and Gaming Commission, under Iowa Code 99D.7(23) and 99F.4(22)",
+   "reaches": "All casino, racetrack, sports wagering and fantasy sports operators licensed by the Commission, including any approved later. The enrollment form adds that an operator's corporate policy may extend the exclusion to its properties in other states.",
+   "enroll": "In person at the Commission's Des Moines office, at any state-licensed casino or racetrack, or at an Iowa Gambling Treatment Program agency; or by mail with a notarised form, a recent photo and a copy of ID. No online enrollment is described.",
+   "terms": "Five years or lifetime.",
+   "removal": "The enrollment form calls both terms final and irrevocable. The Commission's revocation page says only a person who self-excluded before July 1, 2017 may revoke. The pages read do not say what happens when a five-year term runs out.",
+   "also": "A person who gambles while excluded forfeits any winnings and may be removed and charged with trespass."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos and racetracks",
+   "standing": "Licensed by the Iowa Racing and Gaming Commission",
+   "exclusion": "state",
+   "detail": "Statewide self-exclusion program."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Licensed by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Fantasy sports",
+   "standing": "Licensed by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Advance deposit wagering on horse races",
+   "standing": "A licence category of the Commission",
+   "exclusion": "unread",
+   "detail": "The enrollment form names licensees under Iowa Code chapters 99D, 99E and 99F. Whether that takes in advance deposit wagering was not confirmed."
+  },
+  {
+   "product": "Iowa Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the Commission's program pages. The Lottery's own pages were not read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the Commission's program pages."
+  }
+ ],
+ "unread": [
+  "The Iowa Lottery's responsible gaming pages.",
+  "Each tribal casino's own policy.",
+  "Social and charitable gambling.",
+  "What the Commission does when a five-year term ends."
+ ],
+ "sources": [
+  {
+   "label": "Iowa Racing and Gaming Commission: Self-Exclusion Program",
+   "url": "https://irgc.iowa.gov/self-exclusion-program"
+  },
+  {
+   "label": "Iowa Racing and Gaming Commission: program overview",
+   "url": "https://irgc.iowa.gov/self-exclusion-program/program-overview"
+  },
+  {
+   "label": "Iowa Racing and Gaming Commission: self-exclusion removal request",
+   "url": "https://irgc.iowa.gov/self-exclusion-revocation"
+  },
+  {
+   "label": "Iowa Racing and Gaming Commission: voluntary self-exclusion mail-in enrollment form (rev. 01/2024)",
+   "url": "https://irgc.iowa.gov/media/34"
+  }
+ ]
+}

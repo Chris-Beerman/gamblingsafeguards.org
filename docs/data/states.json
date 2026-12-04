@@ -2,6 +2,7 @@
  "statuses": {
   "scored": "Scored",
   "documented": "Documented, not yet scored",
+  "first-read": "First read, not yet checked by the editor",
   "queued": "Not yet audited"
  },
  "states": [
@@ -114,14 +115,26 @@
    "name": "Indiana",
    "col": 6,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "indiana",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Two state lists, one for casinos and one for sports betting apps",
+   "lists": 2,
+   "reach": "Casinos; mobile sports betting"
   },
   {
    "code": "IA",
    "name": "Iowa",
    "col": 5,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "iowa",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for casinos, tracks, sports betting and fantasy, and it is irrevocable",
+   "lists": 1,
+   "reach": "Casinos, racetracks, sports betting, fantasy sports"
   },
   {
    "code": "KS",
@@ -135,7 +148,13 @@
    "name": "Kentucky",
    "col": 6,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "kentucky",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "The state compiles the lists, but enrollment runs through each operator",
+   "lists": 2,
+   "reach": "Sports betting operators; racetracks"
   },
   {
    "code": "LA",
@@ -170,7 +189,13 @@
    "name": "Michigan",
    "col": 7,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "michigan",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Two state lists, for the Detroit casinos and for online casino and sports betting",
+   "lists": 2,
+   "reach": "Detroit casinos; online casino and online sports betting"
   },
   {
    "code": "MN",
@@ -195,7 +220,13 @@
    "name": "Missouri",
    "col": 5,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "missouri",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Three state lists, each for one kind of gambling",
+   "lists": 3,
+   "reach": "Casinos; sports betting; Lottery prize claims"
   },
   {
    "code": "MT",
@@ -265,7 +296,13 @@
    "name": "Ohio",
    "col": 7,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "ohio",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list, for casinos, racinos and sports betting",
+   "lists": 1,
+   "reach": "Casinos, racinos, sports betting"
   },
   {
    "code": "OK",
@@ -363,7 +400,13 @@
    "name": "Wisconsin",
    "col": 6,
    "row": 1,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "wisconsin",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list; each tribal nation keeps its own",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "WY",

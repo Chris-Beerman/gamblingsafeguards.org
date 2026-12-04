@@ -14,10 +14,10 @@
     "name": "State protection scorecards",
     "question": "Taken together, how much protection does a resident of each state actually have?",
     "status": "started",
-    "status_label": "{n_scored} state scored, {n_documented} documented",
-    "now": "Illinois is scored. Minnesota's programs are documented and awaiting scores.",
+    "status_label": "{n_scored} state scored, {n_documented} checked, {n_first} first reads",
+    "now": "Illinois is scored. Minnesota is documented and checked. {n_first} more jurisdictions have a first read of their state-run self-exclusion lists, not yet checked by the editor.",
     "href": "/states/",
-    "next": "All 50 states and the District of Columbia, published annually."
+    "next": "Check each first read against its sources, then score all 50 states and the District of Columbia."
   },
   {
     "id": "sportsbooks-vs-prediction-markets",
