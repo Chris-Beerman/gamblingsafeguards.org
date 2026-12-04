@@ -12,14 +12,14 @@
    "name": "Self-exclusion program",
    "run_by": "Washington State Gambling Commission",
    "reaches": "House-banked card rooms statewide. The Commission says tribal casinos are not currently participating and tells people to contact each one. Its rule says the program does not apply to horse racing or the lottery.",
-   "enroll": "By mail, on a form that is notarised or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
-   "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarised removal form and stays enrolled until it is processed. There is no early removal."
+   "enroll": "By mail, on a form that is notarized or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
+   "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarized removal form and stays enrolled until it is processed. There is no early removal."
   },
   {
    "name": "Voluntary Self-Exclusion Program (lottery)",
    "run_by": "Washington's Lottery",
    "reaches": "Prizes over $600, any second-chance drawing prize, and the person's Lottery account, which is locked. The Lottery says it does not block ticket purchases, because retailers and vending machines cannot check the list.",
-   "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarised form and a copy of ID.",
+   "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarized form and a copy of ID.",
    "terms": "One, three or five years.",
    "removal": "No early exit. To extend, the person files a new application at least 30 days before the period ends."
   }

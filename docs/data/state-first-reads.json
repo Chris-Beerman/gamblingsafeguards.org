@@ -101,9 +101,9 @@
      "name": "Casino self-exclusion",
      "run_by": "Arizona Department of Gaming",
      "reaches": "All Arizona tribal casinos, including their restaurants, hotels and concert venues.",
-     "enroll": "By mail, with a notarised form and a current colour photograph; in person by appointment at the Department's Phoenix office; or online using a remote notary.",
+     "enroll": "By mail, with a notarized form and a current color photograph; in person by appointment at the Department's Phoenix office; or online using a remote notary.",
      "terms": "One, five or ten years. The Department calls it irrevocable for the term chosen.",
-     "removal": "The name is removed when the period ends, and no notice is sent. To continue, the person files a new notarised form and photograph.",
+     "removal": "The name is removed when the period ends, and no notice is sent. To continue, the person files a new notarized form and photograph.",
      "also": "An excluded person cannot collect winnings or recover losses, and may be cited or arrested for trespass at the tribal gaming office's discretion."
     },
     {
@@ -811,7 +811,7 @@
      "name": "Statewide self-exclusion program",
      "run_by": "Iowa Racing and Gaming Commission, under Iowa Code 99D.7(23) and 99F.4(22)",
      "reaches": "All casino, racetrack, sports wagering and fantasy sports operators licensed by the Commission, including any approved later. The enrollment form adds that an operator's corporate policy may extend the exclusion to its properties in other states.",
-     "enroll": "In person at the Commission's Des Moines office, at any state-licensed casino or racetrack, or at an Iowa Gambling Treatment Program agency; or by mail with a notarised form, a recent photo and a copy of ID. No online enrollment is described.",
+     "enroll": "In person at the Commission's Des Moines office, at any state-licensed casino or racetrack, or at an Iowa Gambling Treatment Program agency; or by mail with a notarized form, a recent photo and a copy of ID. No online enrollment is described.",
      "terms": "Five years or lifetime.",
      "removal": "The enrollment form calls both terms final and irrevocable. The Commission's revocation page says only a person who self-excluded before July 1, 2017 may revoke. The pages read do not say what happens when a five-year term runs out.",
      "also": "A person who gambles while excluded forfeits any winnings and may be removed and charged with trespass."
@@ -838,7 +838,7 @@
     },
     {
      "product": "Advance deposit wagering on horse races",
-     "standing": "A licence category of the Commission",
+     "standing": "A license category of the Commission",
      "exclusion": "unread",
      "detail": "The enrollment form names licensees under Iowa Code chapters 99D, 99E and 99F. Whether that takes in advance deposit wagering was not confirmed."
     },
@@ -1048,7 +1048,7 @@
      "enroll": "In person at a State Police gaming field office (Baton Rouge, Breaux Bridge, Lake Charles, New Orleans or Bossier City), with photo ID. Staff take a photograph.",
      "terms": "At least five years. It does not end by itself.",
      "removal": "After five years the person may ask in writing for a hearing, with a written recommendation from a qualified mental health professional. The name comes off only if the Board decides there is no longer a basis for the listing.",
-     "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalised $25,000 for wilfully failing to exclude a listed person."
+     "also": "Winnings, chips and credits are withheld and sent to the state, and the person may be arrested. A casino can be penalized $25,000 for willfully failing to exclude a listed person."
     }
    ],
    "coverage": [
@@ -1317,7 +1317,7 @@
      "name": "Responsible Gaming Database",
      "run_by": "Michigan Gaming Control Board",
      "reaches": "Online casino gaming and online sports betting with every operator the Board regulates.",
-     "enroll": "In person at a Board office, or by a notarised application sent by email or post.",
+     "enroll": "In person at a Board office, or by a notarized application sent by email or post.",
      "terms": "One year or five years, chosen separately for casino gaming and for sports betting.",
      "removal": "Automatic when the term expires."
     }
@@ -1912,7 +1912,7 @@
      "name": "Voluntary Self-Exclusion",
      "run_by": "New York State Gaming Commission",
      "reaches": "Commercial casinos, video lottery games, sports wagering, internet and account wagering, on-track and off-track pari-mutuel wagering, interactive fantasy sports, charitable gaming, New York Lottery draw and instant games and Quick Draw, and any gaming that later comes under the Commission.",
-     "enroll": "A form and a recent photograph, handed in at a licensed gaming facility, mailed (notarised) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
+     "enroll": "A form and a recent photograph, handed in at a licensed gaming facility, mailed (notarized) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
      "terms": "One year, three years, five years or lifetime.",
      "removal": "A one-year, three-year or five-year exclusion ends and the person is removed, unless they file a new form within 30 days. The page read does not say how a lifetime exclusion can end.",
      "also": "Winnings are forfeited, and a person found at a licensed facility can be arrested for trespass."
@@ -2189,7 +2189,7 @@
      "product": "Tribal casinos and Remington Park",
      "standing": "Run by tribal nations under compacts; one racetrack casino",
      "exclusion": "shared",
-     "detail": "The Oklahoma Association on Problem Gambling and Gaming, a nonprofit, runs one enrollment that it says is honoured by 17 tribal gaming bodies and Remington Park, with others free to join. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarised mail, or in person in Norman."
+     "detail": "The Oklahoma Association on Problem Gambling and Gaming, a nonprofit, runs one enrollment that it says is honored by 17 tribal gaming bodies and Remington Park, with others free to join. Terms are 1, 3, 5 or 10 years and cannot be changed once chosen. Enrollment is online with a notary session, by notarized mail, or in person in Norman."
     }
    ],
    "unread": [
@@ -2840,14 +2840,14 @@
      "name": "Self-exclusion program",
      "run_by": "Washington State Gambling Commission",
      "reaches": "House-banked card rooms statewide. The Commission says tribal casinos are not currently participating and tells people to contact each one. Its rule says the program does not apply to horse racing or the lottery.",
-     "enroll": "By mail, on a form that is notarised or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
-     "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarised removal form and stays enrolled until it is processed. There is no early removal."
+     "enroll": "By mail, on a form that is notarized or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
+     "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarized removal form and stays enrolled until it is processed. There is no early removal."
     },
     {
      "name": "Voluntary Self-Exclusion Program (lottery)",
      "run_by": "Washington's Lottery",
      "reaches": "Prizes over $600, any second-chance drawing prize, and the person's Lottery account, which is locked. The Lottery says it does not block ticket purchases, because retailers and vending machines cannot check the list.",
-     "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarised form and a copy of ID.",
+     "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarized form and a copy of ID.",
      "terms": "One, three or five years.",
      "removal": "No early exit. To extend, the person files a new application at least 30 days before the period ends."
     }
