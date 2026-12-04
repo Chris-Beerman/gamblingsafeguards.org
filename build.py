@@ -23,7 +23,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 DATA = ROOT / "data"
-TODAY = dt.date.today()
+try:  # the editor's date (US Central), so a late-evening build is not stamped with tomorrow's UTC date
+    from zoneinfo import ZoneInfo
+    TODAY = dt.datetime.now(ZoneInfo("America/Chicago")).date()
+except Exception:  # no time zone data on this machine
+    TODAY = dt.date.today()
 
 SITE_CFG = json.loads((DATA / "site.json").read_text())
 SITE = SITE_CFG["url"]

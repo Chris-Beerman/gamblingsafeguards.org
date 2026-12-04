@@ -41,7 +41,7 @@
    "slug": "arizona",
    "year": 2026,
    "last_verified": "2026-12-03",
-   "headline": "Two state lists: tribal casinos, and sports betting with fantasy",
+   "headline": "Two state lists, for tribal casinos and for sports betting with fantasy",
    "lists": 2,
    "reach": "Tribal casinos; sports betting and fantasy contests"
   },
@@ -403,7 +403,7 @@
    "slug": "new-jersey",
    "year": 2026,
    "last_verified": "2026-12-03",
-   "headline": "One list with two settings: online only, or casinos and online together",
+   "headline": "One list with two settings, online only or casinos and online together",
    "lists": 1,
    "reach": "Casinos, online casino, sports betting"
   },
@@ -624,7 +624,7 @@
    "slug": "washington",
    "year": 2026,
    "last_verified": "2026-12-03",
-   "headline": "Two state programs: card rooms, and Lottery prize claims",
+   "headline": "Two state programs, for card rooms and for Lottery prize claims",
    "lists": 2,
    "reach": "House-banked card rooms; Lottery prize claims"
   },

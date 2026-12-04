@@ -93,7 +93,7 @@
    "slug": "arizona",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "two state lists: tribal casinos, and sports betting with fantasy",
+   "headline": "two state lists, for tribal casinos and for sports betting with fantasy",
    "lede": "Arizona's Department of Gaming offers two self-exclusions: one from every tribal casino in the state, one from sports betting and fantasy contests. Each runs one, five or ten years and cannot be undone during the term.",
    "reach": "Tribal casinos; sports betting and fantasy contests",
    "programs": [
@@ -1787,7 +1787,7 @@
    "slug": "new-jersey",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "one list with two settings: online only, or casinos and online together",
+   "headline": "one list with two settings, online only or casinos and online together",
    "lede": "New Jersey's Division of Gaming Enforcement offers two self-exclusions. One covers online gaming and sports betting. The other adds the casinos, simulcasting and racetrack sportsbooks. Neither ends without a request.",
    "reach": "Casinos, online casino, sports betting",
    "programs": [
@@ -2832,7 +2832,7 @@
    "slug": "washington",
    "status": "first-read",
    "last_verified": "2026-12-03",
-   "headline": "two state programs: card rooms, and Lottery prize claims",
+   "headline": "two state programs, for card rooms and for Lottery prize claims",
    "lede": "Washington's Gambling Commission runs a self-exclusion for house-banked card rooms; tribal casinos may join but had not. The Lottery runs its own program, which blocks larger prizes and player accounts but not ticket purchases.",
    "reach": "House-banked card rooms; Lottery prize claims",
    "programs": [
