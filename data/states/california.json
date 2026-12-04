@@ -1,0 +1,52 @@
+{
+ "code": "CA",
+ "state": "California",
+ "slug": "california",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list, for state-licensed cardrooms only",
+ "lede": "California's Bureau of Gambling Control runs a self-exclusion for licensed gambling establishments, joined online, for one year or for life. The Bureau says it does not include tribal casinos.",
+ "reach": "State-licensed cardrooms",
+ "programs": [
+  {
+   "name": "Self-Exclusion Program",
+   "run_by": "California Department of Justice, Bureau of Gambling Control",
+   "reaches": "Licensed gambling establishments in California. The Bureau's page says a licensed establishment does not include tribal casinos.",
+   "enroll": "An online registration form.",
+   "terms": "One year or lifetime.",
+   "removal": "Irrevocable for the term. The Bureau says it notifies a person before a one-year term runs out. The page read does not say whether the term then ends by itself.",
+   "also": "Unredeemed jackpots and prizes are confiscated and sent to the state's Office of Problem Gambling. A separate self-restriction, for 30 days, 90 days, one year or life, is arranged with each cardroom and kept there."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Cardrooms",
+   "standing": "Licensed by the state",
+   "exclusion": "state",
+   "detail": "Self-Exclusion Program."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "The Bureau says its list does not include them. Each tribe's own policy was not read."
+  },
+  {
+   "product": "California Lottery, and horse race wagering",
+   "standing": "Legal in California",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Each tribal casino's own policy.",
+  "The California Lottery and horse race wagering, including account wagering.",
+  "The regulations behind the program."
+ ],
+ "sources": [
+  {
+   "label": "California Department of Justice, Bureau of Gambling Control: self-exclusion",
+   "url": "https://oag.ca.gov/gambling/exclusion_self"
+  }
+ ]
+}

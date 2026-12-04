@@ -1,0 +1,48 @@
+{
+ "code": "ID",
+ "state": "Idaho",
+ "slug": "idaho",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list found",
+ "lede": "No state-run self-exclusion list was found for Idaho. A university survey lists it among the states where self-exclusion exists only property by property. No Idaho state page was read in this pass.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations under compacts with the state",
+   "exclusion": "venue",
+   "detail": "A university survey lists Idaho among the states where self-exclusion is available only at individual properties. No tribe's own terms were read."
+  },
+  {
+   "product": "Idaho Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  },
+  {
+   "product": "Horse race wagering",
+   "standing": "Legal in Idaho",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "Any Idaho state page: none was read in this pass, and this record rests on two secondary sources.",
+  "Each tribal casino's own policy.",
+  "The Idaho Lottery's responsible gaming pages."
+ ],
+ "sources": [
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

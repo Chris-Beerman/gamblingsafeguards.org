@@ -1,0 +1,66 @@
+{
+ "code": "SD",
+ "state": "South Dakota",
+ "slug": "south-dakota",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "each Deadwood casino keeps its own plan; a state takeover has been proposed",
+ "lede": "South Dakota's gaming rules require each licensee to have its own self-exclusion plan. The Commission on Gaming has proposed taking over the plan from the casinos. Whether that change is in force was not confirmed.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Deadwood casinos",
+   "standing": "Licensed by the South Dakota Commission on Gaming",
+   "exclusion": "operator",
+   "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan for anyone who asks."
+  },
+  {
+   "product": "Sports betting in Deadwood",
+   "standing": "Licensed by the Commission",
+   "exclusion": "operator",
+   "detail": "The sports wagering rules carry their own self-exclusion plan requirement."
+  },
+  {
+   "product": "Video lottery terminals and lottery tickets",
+   "standing": "Run by the South Dakota Lottery",
+   "exclusion": "none",
+   "detail": "The Lottery's responsible play page describes no self-exclusion."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "Whether the Commission's proposal to take over administration of the self-exclusion plan from the casinos, set for hearing on December 16, 2025, has been adopted and is in force. The state rules page lists later dates in May and June 2026 without saying what they are.",
+  "Each casino's own plan.",
+  "Tribal casinos, and advance deposit wagering."
+ ],
+ "sources": [
+  {
+   "label": "South Dakota Commission on Gaming: administrative rules effective August 9, 2022 (PDF; 20:18:12.01:26, self-exclusion plan)",
+   "url": "https://dor.sd.gov/media/bozj5sy4/updated-rules-8-9-22.pdf"
+  },
+  {
+   "label": "South Dakota rules: Commission on Gaming amendment on the self-exclusion plan",
+   "url": "https://rules.sd.gov/detail.aspx?Id=927"
+  },
+  {
+   "label": "South Dakota Commission on Gaming",
+   "url": "https://dor.sd.gov/businesses/gaming/sd-commission-on-gaming/"
+  },
+  {
+   "label": "South Dakota Lottery: responsible play",
+   "url": "https://lottery.sd.gov/responsible-play/"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ],
+ "coverage_intro": "No state-run self-exclusion list was found in force for South Dakota. The rules read put the duty on each licensee. The table records what was found."
+}

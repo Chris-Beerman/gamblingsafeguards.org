@@ -1,0 +1,72 @@
+{
+ "code": "WA",
+ "state": "Washington",
+ "slug": "washington",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "two state programs: card rooms, and Lottery prize claims",
+ "lede": "Washington's Gambling Commission runs a self-exclusion for house-banked card rooms; tribal casinos may join but had not. The Lottery runs its own program, which blocks larger prizes and player accounts but not ticket purchases.",
+ "reach": "House-banked card rooms; Lottery prize claims",
+ "programs": [
+  {
+   "name": "Self-exclusion program",
+   "run_by": "Washington State Gambling Commission",
+   "reaches": "House-banked card rooms statewide. The Commission says tribal casinos are not currently participating and tells people to contact each one. Its rule says the program does not apply to horse racing or the lottery.",
+   "enroll": "By mail, on a form that is notarised or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
+   "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarised removal form and stays enrolled until it is processed. There is no early removal."
+  },
+  {
+   "name": "Voluntary Self-Exclusion Program (lottery)",
+   "run_by": "Washington's Lottery",
+   "reaches": "Prizes over $600, any second-chance drawing prize, and the person's Lottery account, which is locked. The Lottery says it does not block ticket purchases, because retailers and vending machines cannot check the list.",
+   "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarised form and a copy of ID.",
+   "terms": "One, three or five years.",
+   "removal": "No early exit. To extend, the person files a new application at least 30 days before the period ends."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "House-banked card rooms",
+   "standing": "Licensed by the Washington State Gambling Commission",
+   "exclusion": "state",
+   "detail": "Self-exclusion program."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations under compacts",
+   "exclusion": "venue",
+   "detail": "The Commission says tribal casinos are not currently participating in its program."
+  },
+  {
+   "product": "Washington's Lottery",
+   "standing": "State lottery",
+   "exclusion": "partial",
+   "detail": "Its own program blocks prizes over $600 and the player account, not purchases."
+  },
+  {
+   "product": "Horse racing",
+   "standing": "Legal in Washington",
+   "exclusion": "unread",
+   "detail": "The Commission's rule says its program does not apply to horse racing."
+  }
+ ],
+ "unread": [
+  "The lengths the Gambling Commission offers, which its page as read does not state.",
+  "Each tribal casino's own policy, including for sports betting at the casinos.",
+  "Horse race wagering."
+ ],
+ "sources": [
+  {
+   "label": "Washington State Gambling Commission: self-exclusion",
+   "url": "https://wsgc.wa.gov/node/247"
+  },
+  {
+   "label": "WAC chapter 230-23, self-exclusion (PDF)",
+   "url": "https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/pdf/WAC%20230%20-%2023%20%20CHAPTER/WAC%20230%20-%2023%20%20COMBINEDCHAPTER.pdf"
+  },
+  {
+   "label": "Washington's Lottery: Voluntary Self-Exclusion Program",
+   "url": "https://www.walottery.com/responsibility/SelfExclusion.aspx"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "code": "NE",
+ "state": "Nebraska",
+ "slug": "nebraska",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for the racetrack casinos, which can now be joined online",
+ "lede": "Nebraska's Racing and Gaming Commission keeps a self-exclusion list for every gaming establishment it licenses. Since December 2025 applications can be made online through a national program. Leaving takes a petition and an exit session.",
+ "reach": "Licensed racetrack casinos",
+ "programs": [
+  {
+   "name": "Voluntary Self-Exclusion Program",
+   "run_by": "Nebraska Racing and Gaming Commission",
+   "reaches": "All gaming establishments licensed by the Commission. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
+   "enroll": "On the Commission's enrollment form, or electronically through the National Voluntary Self-Exclusion Program, which the Commission adopted in December 2025.",
+   "terms": "One year, three years, five years or lifetime.",
+   "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run, with an exit session conducted by an approved agent. The Commission then has five business days to act.",
+   "also": "A listed person cannot collect winnings. Casinos suspend credit and withhold complimentary services."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Racetrack casinos, and betting at licensed racetrack enclosures",
+   "standing": "Licensed by the Nebraska Racing and Gaming Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Self-Exclusion Program."
+  },
+  {
+   "product": "Nebraska Lottery and keno",
+   "standing": "State lottery; keno run locally",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "The Nebraska Lottery, keno parlors and tribal casinos.",
+  "Which other states' operators a National Voluntary Self-Exclusion Program enrollment reaches.",
+  "The Commission's rules (Title 296, chapter 14), read in full."
+ ],
+ "sources": [
+  {
+   "label": "Nebraska Racing and Gaming Commission: Nebraska Voluntary Self-Exclusion Program",
+   "url": "https://nrgc.nebraska.gov/node/37"
+  },
+  {
+   "label": "Nebraska Racing and Gaming Commission: voluntary self-exclusion policy and procedures, 2025 (PDF)",
+   "url": "https://nrgc.nebraska.gov/index.php/sites/default/files/2025-08/VSE%20Policy%20and%20Procedures%202025.pdf"
+  },
+  {
+   "label": "Nebraska Racing and Gaming Commission: enrollment form (PDF)",
+   "url": "https://nrgc.nebraska.gov/sites/default/files/2024-09/VSE_NE_App_-_Fillable_PDF.pdf"
+  },
+  {
+   "label": "Nebraska Racing and Gaming Commission: petition for removal (PDF)",
+   "url": "https://racingcommission.nebraska.gov/download_file/force/559/224"
+  },
+  {
+   "label": "Neb. Rev. Stat. 9-1118, list of self-excluded persons",
+   "url": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=9-1118"
+  },
+  {
+   "label": "Nebraska Racing and Gaming Commission and idPair press release, December 22, 2025 (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20251222992125/en",
+   "type": "Press release"
+  }
+ ]
+}

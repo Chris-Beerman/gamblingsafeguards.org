@@ -1,0 +1,66 @@
+{
+ "code": "MT",
+ "state": "Montana",
+ "slug": "montana",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list, for the Lottery's sports betting; none found for video gambling machines",
+ "lede": "The Montana Lottery runs a self-exclusion for the sports betting it offers. Nothing was found for the more than 16,000 video gambling machines the state's Gambling Control Division counts in bars and casinos.",
+ "reach": "The Lottery's sports betting",
+ "programs": [
+  {
+   "name": "Sports wagering self-exclusion program",
+   "run_by": "Montana State Lottery (ARM 2.63.1304)",
+   "reaches": "Sports wagering offered by the Lottery.",
+   "enroll": "By application, following the procedure on the Lottery's website.",
+   "removal": "On request, by the procedure on the Lottery's website. The rule read does not give term lengths.",
+   "also": "A participant cannot collect winnings or recover losses, and forfeits reward points."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Sports betting",
+   "standing": "Offered by the Montana Lottery",
+   "exclusion": "state",
+   "detail": "Sports wagering self-exclusion program."
+  },
+  {
+   "product": "Video gambling machines",
+   "standing": "More than 16,000 machines at more than 1,400 licensed locations, under the Department of Justice's Gambling Control Division",
+   "exclusion": "none",
+   "detail": "No self-exclusion was found for them in the pages read."
+  },
+  {
+   "product": "Lottery tickets",
+   "standing": "Montana Lottery",
+   "exclusion": "unread",
+   "detail": "The rule read covers sports wagering only."
+  },
+  {
+   "product": "Tribal casinos and horse race wagering",
+   "standing": "Legal in Montana",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The Gambling Control Division's statutes and rules, for any exclusion duty on machine locations.",
+  "The Lottery's own enrollment page and the lengths it offers.",
+  "Tribal casinos and horse race wagering."
+ ],
+ "sources": [
+  {
+   "label": "ARM 2.63.1304, self-exclusion program (Justia copy, current through March 22, 2024)",
+   "url": "https://regulations.justia.com/states/montana/department-2/chapter-2-63/subchapter-2-63-13/rule-2-63-1304"
+  },
+  {
+   "label": "Montana Department of Justice, Gambling Control Division: statistics and reports",
+   "url": "https://www.dojmt.gov/gaming/statistics-reports"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

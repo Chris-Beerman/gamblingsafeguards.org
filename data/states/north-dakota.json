@@ -1,0 +1,56 @@
+{
+ "code": "ND",
+ "state": "North Dakota",
+ "slug": "north-dakota",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list found",
+ "lede": "No state-run self-exclusion list was found for North Dakota. The Attorney General's Gaming Division regulates charitable gaming and inspects the five tribal casinos, and its pages describe no exclusion program.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Charitable gaming, including electronic pull-tabs",
+   "standing": "Regulated by the Attorney General's Gaming Division",
+   "exclusion": "none",
+   "detail": "No self-exclusion found on the Division's pages read. A university survey lists North Dakota among the states with none outside individual properties."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Five casinos under tribal-state compacts, which the Gaming Division enforces",
+   "exclusion": "venue",
+   "detail": "The same survey says self-exclusion is available only at individual properties. No tribe's own terms were read."
+  },
+  {
+   "product": "North Dakota Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "The tribal-state compacts, for any exclusion duty.",
+  "Each tribal casino's own policy.",
+  "The North Dakota Lottery's responsible gaming pages."
+ ],
+ "sources": [
+  {
+   "label": "North Dakota Attorney General: Gaming Division",
+   "url": "https://attorneygeneral.nd.gov/gaming"
+  },
+  {
+   "label": "North Dakota Attorney General: charitable gaming",
+   "url": "https://attorneygeneral.nd.gov/licensing-and-charitable-gaming/"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

@@ -45,6 +45,124 @@
    ]
   },
   {
+   "code": "AK",
+   "state": "Alaska",
+   "slug": "alaska",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list; charitable gaming is the only legal gambling found",
+   "lede": "Alaska's Department of Revenue says most gambling is illegal in the state. Charitable gaming, mainly pull-tabs, bingo and raffles, is the exception. No self-exclusion of any kind was found for it.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Charitable gaming (pull-tabs, bingo, raffles)",
+     "standing": "Legal under the Charitable Gaming Act, overseen by the Department of Revenue's Tax Division",
+     "exclusion": "none",
+     "detail": "No self-exclusion found. A university survey lists Alaska among the states with no voluntary self-exclusion outside individual properties."
+    }
+   ],
+   "unread": [
+    "The charitable gaming statutes and regulations (AS 05.15 and 15 AAC 160), read in full.",
+    "Tribal bingo halls."
+   ],
+   "sources": [
+    {
+     "label": "Alaska Department of Revenue, Tax Division: overview of charitable gaming (PDF)",
+     "url": "https://dor.alaska.gov/docs/taxdivisionlibraries/tax-type-docs/charitable-gaming/gaming-publications/2021_05-overview-of-charitable-gaming.pdf"
+    },
+    {
+     "label": "Alaska Department of Commerce, Community and Economic Development: gaming",
+     "url": "https://www.commerce.alaska.gov/web/dcra/LocalGovernmentResourceDesk/FinancialManagement/Gaming"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "AZ",
+   "state": "Arizona",
+   "slug": "arizona",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "two state lists: tribal casinos, and sports betting with fantasy",
+   "lede": "Arizona's Department of Gaming offers two self-exclusions: one from every tribal casino in the state, one from sports betting and fantasy contests. Each runs one, five or ten years and cannot be undone during the term.",
+   "reach": "Tribal casinos; sports betting and fantasy contests",
+   "programs": [
+    {
+     "name": "Casino self-exclusion",
+     "run_by": "Arizona Department of Gaming",
+     "reaches": "All Arizona tribal casinos, including their restaurants, hotels and concert venues.",
+     "enroll": "By mail, with a notarised form and a current colour photograph; in person by appointment at the Department's Phoenix office; or online using a remote notary.",
+     "terms": "One, five or ten years. The Department calls it irrevocable for the term chosen.",
+     "removal": "The name is removed when the period ends, and no notice is sent. To continue, the person files a new notarised form and photograph.",
+     "also": "An excluded person cannot collect winnings or recover losses, and may be cited or arrested for trespass at the tribal gaming office's discretion."
+    },
+    {
+     "name": "Event wagering and fantasy sports self-exclusion",
+     "run_by": "Arizona Department of Gaming",
+     "reaches": "Placing wagers or buying fantasy contest entries at licensed facilities and on licensed internet or mobile platforms.",
+     "enroll": "The same three routes, on its own form.",
+     "terms": "One, five or ten years, irrevocable for the term chosen.",
+     "removal": "The same: the name is removed when the period ends.",
+     "also": "State law requires operators to check the Department's list before opening an account, close the accounts of people on it and take them off mailing lists."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations under compacts with the state",
+     "exclusion": "state",
+     "detail": "Casino self-exclusion."
+    },
+    {
+     "product": "Sports betting, online and in person",
+     "standing": "Licensed by the Arizona Department of Gaming",
+     "exclusion": "separate",
+     "detail": "Event wagering and fantasy sports self-exclusion, a separate choice from the casino list."
+    },
+    {
+     "product": "Fantasy contests",
+     "standing": "Licensed by the Department",
+     "exclusion": "separate",
+     "detail": "The same event wagering and fantasy list."
+    },
+    {
+     "product": "Arizona Lottery, and horse race wagering",
+     "standing": "Legal in Arizona",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "News reports in 2026 of a one-time six-month term and a single combined application. The Department's own page, as read, still lists one, five and ten years on separate forms.",
+    "The Arizona Lottery, and horse race and off-track wagering.",
+    "The tribal-state compact terms that carry the casino list."
+   ],
+   "sources": [
+    {
+     "label": "Arizona Department of Gaming: self-exclusion",
+     "url": "https://gaming.az.gov/node/2101"
+    },
+    {
+     "label": "Arizona Department of Gaming, Division of Problem Gambling: self-exclusion forms",
+     "url": "https://problemgambling.az.gov/self-exclusion"
+    },
+    {
+     "label": "A.R.S. 5-1320, problem gambling; self-exclusion list (event wagering)",
+     "url": "https://azleg.gov/ars/5/01320.htm"
+    }
+   ]
+  },
+  {
    "code": "AR",
    "state": "Arkansas",
    "slug": "arkansas",
@@ -100,6 +218,119 @@
      "label": "Cope Compass: directory of state self-exclusion programs",
      "url": "https://copecompass.com/self-exclusion/",
      "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "CA",
+   "state": "California",
+   "slug": "california",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list, for state-licensed cardrooms only",
+   "lede": "California's Bureau of Gambling Control runs a self-exclusion for licensed gambling establishments, joined online, for one year or for life. The Bureau says it does not include tribal casinos.",
+   "reach": "State-licensed cardrooms",
+   "programs": [
+    {
+     "name": "Self-Exclusion Program",
+     "run_by": "California Department of Justice, Bureau of Gambling Control",
+     "reaches": "Licensed gambling establishments in California. The Bureau's page says a licensed establishment does not include tribal casinos.",
+     "enroll": "An online registration form.",
+     "terms": "One year or lifetime.",
+     "removal": "Irrevocable for the term. The Bureau says it notifies a person before a one-year term runs out. The page read does not say whether the term then ends by itself.",
+     "also": "Unredeemed jackpots and prizes are confiscated and sent to the state's Office of Problem Gambling. A separate self-restriction, for 30 days, 90 days, one year or life, is arranged with each cardroom and kept there."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Cardrooms",
+     "standing": "Licensed by the state",
+     "exclusion": "state",
+     "detail": "Self-Exclusion Program."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "The Bureau says its list does not include them. Each tribe's own policy was not read."
+    },
+    {
+     "product": "California Lottery, and horse race wagering",
+     "standing": "Legal in California",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Each tribal casino's own policy.",
+    "The California Lottery and horse race wagering, including account wagering.",
+    "The regulations behind the program."
+   ],
+   "sources": [
+    {
+     "label": "California Department of Justice, Bureau of Gambling Control: self-exclusion",
+     "url": "https://oag.ca.gov/gambling/exclusion_self"
+    }
+   ]
+  },
+  {
+   "code": "CO",
+   "state": "Colorado",
+   "slug": "colorado",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for casinos and sports betting, and it does not end by itself",
+   "lede": "Colorado's Division of Gaming keeps one self-exclusion list for casinos and for sportsbooks, in person and online. It can be joined online for one, three or five years, and it continues until the Division's Director approves removal.",
+   "reach": "Casinos, sports betting",
+   "programs": [
+    {
+     "name": "Self-exclusion list",
+     "run_by": "Colorado Division of Gaming",
+     "reaches": "Casinos, on-site sportsbooks and online sportsbooks.",
+     "enroll": "An online form; a form sent by email or post or handed in; or in person at the Division's office in Lakewood.",
+     "terms": "One year at least, three years or five years.",
+     "removal": "Not automatic. The exclusion continues after the term until the person asks to be removed and the Director approves. A person who wants out before the term ends may petition the Director.",
+     "also": "An excluded person cannot collect winnings or redeem points, bonuses or comps. The sports betting rules have a section on direct marketing to people on the list."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Licensed by the Colorado Division of Gaming",
+     "exclusion": "state",
+     "detail": "Self-exclusion list."
+    },
+    {
+     "product": "Sports betting, online and in person",
+     "standing": "Licensed by the Division",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Colorado Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    },
+    {
+     "product": "Tribal casinos, race wagering, bingo and fantasy contests",
+     "standing": "Legal in Colorado",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "The Colorado Lottery, tribal casinos, race wagering, bingo and fantasy contests.",
+    "The casino rules that sit beside the sports betting rule read here."
+   ],
+   "sources": [
+    {
+     "label": "Colorado Division of Gaming: self-exclusion",
+     "url": "https://betsmart.colorado.gov/self-exclusion"
+    },
+    {
+     "label": "Colorado sports betting Rule 9, responsible gaming (PDF, amended January 14, 2026)",
+     "url": "https://sbg.colorado.gov/sites/sbg/files/documents/SBRule-9-011426.pdf"
     }
    ]
   },
@@ -408,6 +639,85 @@
    ]
   },
   {
+   "code": "HI",
+   "state": "Hawaii",
+   "slug": "hawaii",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no legal gambling, so no state list",
+   "lede": "Hawaii licenses no gambling. Its penal code makes taking part in gambling a misdemeanor, with a defense for social games, so there is no regulator, no licensed operator and no state-run self-exclusion list.",
+   "reach": "",
+   "programs": [],
+   "coverage": [],
+   "unread": [
+    "What reaches Hawaii residents online, which is the subject of the platform audit and not of this record."
+   ],
+   "sources": [
+    {
+     "label": "Hawaii Revised Statutes 712-1223, gambling",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1223.htm"
+    },
+    {
+     "label": "Hawaii Revised Statutes 712-1231, social gambling",
+     "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1231.htm"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ],
+   "coverage_intro": "Hawaii licenses no gambling of any kind, so there is nothing for a state list to reach. Section 712-1223 of the Hawaii Revised Statutes makes knowingly taking part in gambling a misdemeanor, and section 712-1231 allows a defense for social gambling."
+  },
+  {
+   "code": "ID",
+   "state": "Idaho",
+   "slug": "idaho",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list found",
+   "lede": "No state-run self-exclusion list was found for Idaho. A university survey lists it among the states where self-exclusion exists only property by property. No Idaho state page was read in this pass.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations under compacts with the state",
+     "exclusion": "venue",
+     "detail": "A university survey lists Idaho among the states where self-exclusion is available only at individual properties. No tribe's own terms were read."
+    },
+    {
+     "product": "Idaho Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    },
+    {
+     "product": "Horse race wagering",
+     "standing": "Legal in Idaho",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "Any Idaho state page: none was read in this pass, and this record rests on two secondary sources.",
+    "Each tribal casino's own policy.",
+    "The Idaho Lottery's responsible gaming pages."
+   ],
+   "sources": [
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
    "code": "IN",
    "state": "Indiana",
    "slug": "indiana",
@@ -571,6 +881,75 @@
    ]
   },
   {
+   "code": "KS",
+   "state": "Kansas",
+   "slug": "kansas",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "two state lists, one for casinos and one for sports betting",
+   "lede": "The Kansas Racing and Gaming Commission runs a casino exclusion, joined in person for two years or for life, and a separate sports wagering exclusion. Leaving the two-year casino term takes an assessment and coursework.",
+   "reach": "State-owned casinos; sports betting",
+   "programs": [
+    {
+     "name": "Voluntary Exclusion Program",
+     "run_by": "Kansas Racing and Gaming Commission",
+     "reaches": "Kansas casinos. Enrollment is offered at the four state-owned casinos.",
+     "enroll": "In person at any of the four state-owned casinos, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
+     "terms": "Two years or lifetime.",
+     "removal": "Not automatic. After two years the person applies, completes a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
+     "also": "A person found in a casino can be arrested for trespass and forfeits chips and winnings. Casinos must take the person off marketing lists and refuse check cashing and player programs."
+    },
+    {
+     "name": "Sports Wagering Exclusion Program",
+     "run_by": "Kansas Racing and Gaming Commission",
+     "reaches": "Sports wagering in Kansas: active accounts are disabled and new ones barred.",
+     "enroll": "By emailing the Commission for a secure upload link, then uploading the exclusion form and a photograph of government ID.",
+     "removal": "The person must complete the period and is not removed early. The page read does not give the lengths or say how the period ends."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "State-owned casinos",
+     "standing": "Four casinos regulated by the Kansas Racing and Gaming Commission",
+     "exclusion": "state",
+     "detail": "Voluntary Exclusion Program."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Regulated by the Commission",
+     "exclusion": "separate",
+     "detail": "Sports Wagering Exclusion Program. The pages read do not say that joining one program joins the other."
+    },
+    {
+     "product": "Kansas Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "The lengths offered for the sports wagering exclusion.",
+    "The Kansas Lottery, and each tribal casino's own policy.",
+    "Whether one program informs the other."
+   ],
+   "sources": [
+    {
+     "label": "Kansas Racing and Gaming Commission: Voluntary Exclusion Program",
+     "url": "https://krgc.kansas.gov/problem-gambling/voluntary-exclusion-program/"
+    },
+    {
+     "label": "Kansas Racing and Gaming Commission: Sports Wagering Exclusion Program",
+     "url": "https://krgc.kansas.gov/problem-gambling/sports-wagering-exclusion-program/"
+    }
+   ]
+  },
+  {
    "code": "KY",
    "state": "Kentucky",
    "slug": "kentucky",
@@ -730,7 +1109,7 @@
      "reaches": "Whichever of these the person selects: casinos, slot facilities, advance deposit wagering, fantasy contests and sports wagering.",
      "enroll": "In person at a Board office, at a licensed casino or slot facility, or at an office of the state's problem gambling services provider; by a virtual meeting requested through the Gambling Control Unit; or through an internet wagering operator's platform. Photo ID is required.",
      "terms": "One year, three years, five years or lifetime.",
-     "removal": "A fixed term ends automatically, on the last day of the month it began in. A lifetime exclusion can be lifted only by petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
+     "removal": "A fixed term ends automatically; the rule sets the end at the last day of the month of the original exclusion. A lifetime exclusion can be lifted only by petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
      "also": "Operators must keep excluded people off the gaming floor and digital platforms, close their player cards or accounts and stop comps and promotions. Winnings are intercepted and forfeited."
     }
    ],
@@ -1140,6 +1519,202 @@
    ]
   },
   {
+   "code": "MT",
+   "state": "Montana",
+   "slug": "montana",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list, for the Lottery's sports betting; none found for video gambling machines",
+   "lede": "The Montana Lottery runs a self-exclusion for the sports betting it offers. Nothing was found for the more than 16,000 video gambling machines the state's Gambling Control Division counts in bars and casinos.",
+   "reach": "The Lottery's sports betting",
+   "programs": [
+    {
+     "name": "Sports wagering self-exclusion program",
+     "run_by": "Montana State Lottery (ARM 2.63.1304)",
+     "reaches": "Sports wagering offered by the Lottery.",
+     "enroll": "By application, following the procedure on the Lottery's website.",
+     "removal": "On request, by the procedure on the Lottery's website. The rule read does not give term lengths.",
+     "also": "A participant cannot collect winnings or recover losses, and forfeits reward points."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Sports betting",
+     "standing": "Offered by the Montana Lottery",
+     "exclusion": "state",
+     "detail": "Sports wagering self-exclusion program."
+    },
+    {
+     "product": "Video gambling machines",
+     "standing": "More than 16,000 machines at more than 1,400 licensed locations, under the Department of Justice's Gambling Control Division",
+     "exclusion": "none",
+     "detail": "No self-exclusion was found for them in the pages read."
+    },
+    {
+     "product": "Lottery tickets",
+     "standing": "Montana Lottery",
+     "exclusion": "unread",
+     "detail": "The rule read covers sports wagering only."
+    },
+    {
+     "product": "Tribal casinos and horse race wagering",
+     "standing": "Legal in Montana",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "The Gambling Control Division's statutes and rules, for any exclusion duty on machine locations.",
+    "The Lottery's own enrollment page and the lengths it offers.",
+    "Tribal casinos and horse race wagering."
+   ],
+   "sources": [
+    {
+     "label": "ARM 2.63.1304, self-exclusion program (Justia copy, current through March 22, 2024)",
+     "url": "https://regulations.justia.com/states/montana/department-2/chapter-2-63/subchapter-2-63-13/rule-2-63-1304"
+    },
+    {
+     "label": "Montana Department of Justice, Gambling Control Division: statistics and reports",
+     "url": "https://www.dojmt.gov/gaming/statistics-reports"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "NE",
+   "state": "Nebraska",
+   "slug": "nebraska",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for the racetrack casinos, which can now be joined online",
+   "lede": "Nebraska's Racing and Gaming Commission keeps a self-exclusion list for every gaming establishment it licenses. Since December 2025 applications can be made online through a national program. Leaving takes a petition and an exit session.",
+   "reach": "Licensed racetrack casinos",
+   "programs": [
+    {
+     "name": "Voluntary Self-Exclusion Program",
+     "run_by": "Nebraska Racing and Gaming Commission",
+     "reaches": "All gaming establishments licensed by the Commission. By statute a listed person may not enter a licensed racetrack enclosure or place a wager there. The enrollment form extends the agreement to the licensees' affiliates in and outside Nebraska.",
+     "enroll": "On the Commission's enrollment form, or electronically through the National Voluntary Self-Exclusion Program, which the Commission adopted in December 2025.",
+     "terms": "One year, three years, five years or lifetime.",
+     "removal": "Not automatic. A petition for removal can be filed only after the chosen period has run, with an exit session conducted by an approved agent. The Commission then has five business days to act.",
+     "also": "A listed person cannot collect winnings. Casinos suspend credit and withhold complimentary services."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Racetrack casinos, and betting at licensed racetrack enclosures",
+     "standing": "Licensed by the Nebraska Racing and Gaming Commission",
+     "exclusion": "state",
+     "detail": "Voluntary Self-Exclusion Program."
+    },
+    {
+     "product": "Nebraska Lottery and keno",
+     "standing": "State lottery; keno run locally",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "The Nebraska Lottery, keno parlors and tribal casinos.",
+    "Which other states' operators a National Voluntary Self-Exclusion Program enrollment reaches.",
+    "The Commission's rules (Title 296, chapter 14), read in full."
+   ],
+   "sources": [
+    {
+     "label": "Nebraska Racing and Gaming Commission: Nebraska Voluntary Self-Exclusion Program",
+     "url": "https://nrgc.nebraska.gov/node/37"
+    },
+    {
+     "label": "Nebraska Racing and Gaming Commission: voluntary self-exclusion policy and procedures, 2025 (PDF)",
+     "url": "https://nrgc.nebraska.gov/index.php/sites/default/files/2025-08/VSE%20Policy%20and%20Procedures%202025.pdf"
+    },
+    {
+     "label": "Nebraska Racing and Gaming Commission: enrollment form (PDF)",
+     "url": "https://nrgc.nebraska.gov/sites/default/files/2024-09/VSE_NE_App_-_Fillable_PDF.pdf"
+    },
+    {
+     "label": "Nebraska Racing and Gaming Commission: petition for removal (PDF)",
+     "url": "https://racingcommission.nebraska.gov/download_file/force/559/224"
+    },
+    {
+     "label": "Neb. Rev. Stat. 9-1118, list of self-excluded persons",
+     "url": "https://www.nebraskalegislature.gov/laws/statutes.php?statute=9-1118"
+    },
+    {
+     "label": "Nebraska Racing and Gaming Commission and idPair press release, December 22, 2025 (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20251222992125/en",
+     "type": "Press release"
+    }
+   ]
+  },
+  {
+   "code": "NV",
+   "state": "Nevada",
+   "slug": "nevada",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state list; the rule asks casinos to let patrons limit credit and mail",
+   "lede": "Nevada keeps no state self-exclusion list. Its regulation tells each licensee to post help information, train staff, and let patrons bar themselves from credit, check cashing and direct mail. It does not make a casino turn anyone away.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Casinos and other licensed gaming",
+     "standing": "Licensed by the Nevada Gaming Commission",
+     "exclusion": "operator",
+     "detail": "Regulation 5.170 requires licensees that grant credit, cash checks or send direct mail to let a patron bar themselves from those services. It creates no state list and does not require a licensee to stop a self-excluded person from entering or gambling."
+    },
+    {
+     "product": "Online and mobile gaming and betting accounts",
+     "standing": "Licensed by the Commission",
+     "exclusion": "unread",
+     "detail": "The interactive gaming regulation (5A) was not read."
+    },
+    {
+     "product": "Slot machines in bars, stores and other restricted locations",
+     "standing": "Licensed by the Commission",
+     "exclusion": "unread",
+     "detail": "Whether Regulation 5.170 reaches every class of licensee was not read."
+    }
+   ],
+   "unread": [
+    "Regulation 5A on interactive gaming, and the rules for mobile sports betting accounts.",
+    "Which classes of licensee Regulation 5.170 applies to.",
+    "What individual casino companies offer on their own."
+   ],
+   "sources": [
+    {
+     "label": "Nevada Gaming Commission Regulation 5, operation of gaming establishments (PDF; 5.170, programs to address problem gambling)",
+     "url": "https://www.gaming.nv.gov/siteassets/content/regs/regulation-5-as-of-09-26.pdf"
+    },
+    {
+     "label": "Nevada Gaming Control Board: problem gambling",
+     "url": "https://www.gaming.nv.gov/about-us/problem-gambling/"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ],
+   "coverage_intro": "No state-run self-exclusion list was found for Nevada. The Gaming Commission's Regulation 5.170 places its duties on each licensee instead. The table records what was found."
+  },
+  {
    "code": "NH",
    "state": "New Hampshire",
    "slug": "new-hampshire",
@@ -1266,6 +1841,60 @@
     {
      "label": "New Jersey Division of Gaming Enforcement: self-exclusion portal",
      "url": "https://www.njportal.com/dge/selfexclusion"
+    }
+   ]
+  },
+  {
+   "code": "NM",
+   "state": "New Mexico",
+   "slug": "new-mexico",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "a state list joined in person in Albuquerque; the page read does not say what it covers",
+   "lede": "New Mexico's Gaming Control Board takes self-exclusion requests in person, by appointment, in Albuquerque, for a minimum of one year. The page read does not list the venues covered. It says tribes may exclude the person at their discretion.",
+   "reach": "Not stated on the page read",
+   "programs": [
+    {
+     "name": "Self-exclusion",
+     "run_by": "New Mexico Gaming Control Board",
+     "enroll": "In person at the Board's Albuquerque office, at a meeting booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
+     "terms": "At least one year. Longer terms are not described on the page read."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Gaming licensed by the Board",
+     "standing": "Regulated by the New Mexico Gaming Control Board",
+     "exclusion": "unread",
+     "detail": "The page read is the Board's appointment page. It does not list the venues the exclusion covers."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "venue",
+     "detail": "The Board's page says a tribal casino may, at the tribe's discretion, exclude a person who has self-excluded with the Board."
+    },
+    {
+     "product": "New Mexico Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Which venues the Board's exclusion binds, the terms offered and how it ends.",
+    "Each tribal casino's own policy.",
+    "The New Mexico Lottery."
+   ],
+   "sources": [
+    {
+     "label": "New Mexico Gaming Control Board: schedule a meeting for self-exclusion",
+     "url": "https://www.gcb.nm.gov/schedule-meeting-for-self-exclusion/"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
     }
    ]
   },
@@ -1403,6 +2032,62 @@
    ]
   },
   {
+   "code": "ND",
+   "state": "North Dakota",
+   "slug": "north-dakota",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list found",
+   "lede": "No state-run self-exclusion list was found for North Dakota. The Attorney General's Gaming Division regulates charitable gaming and inspects the five tribal casinos, and its pages describe no exclusion program.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Charitable gaming, including electronic pull-tabs",
+     "standing": "Regulated by the Attorney General's Gaming Division",
+     "exclusion": "none",
+     "detail": "No self-exclusion found on the Division's pages read. A university survey lists North Dakota among the states with none outside individual properties."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Five casinos under tribal-state compacts, which the Gaming Division enforces",
+     "exclusion": "venue",
+     "detail": "The same survey says self-exclusion is available only at individual properties. No tribe's own terms were read."
+    },
+    {
+     "product": "North Dakota Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "The tribal-state compacts, for any exclusion duty.",
+    "Each tribal casino's own policy.",
+    "The North Dakota Lottery's responsible gaming pages."
+   ],
+   "sources": [
+    {
+     "label": "North Dakota Attorney General: Gaming Division",
+     "url": "https://attorneygeneral.nd.gov/gaming"
+    },
+    {
+     "label": "North Dakota Attorney General: charitable gaming",
+     "url": "https://attorneygeneral.nd.gov/licensing-and-charitable-gaming/"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
    "code": "OH",
    "state": "Ohio",
    "slug": "ohio",
@@ -1521,6 +2206,59 @@
      "label": "Oklahoma Association on Problem Gambling and Gaming: self-exclusion",
      "url": "https://www.oapgg.org/self-exclusion",
      "type": "Nonprofit that runs the shared casino program"
+    }
+   ]
+  },
+  {
+   "code": "OR",
+   "state": "Oregon",
+   "slug": "oregon",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no state-run list found; the Lottery's page describes limits, not exclusion",
+   "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in its sports betting app and to a helpline, and describes no way to exclude yourself.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Sports betting in the Lottery's app",
+     "standing": "Offered through the Oregon Lottery",
+     "exclusion": "operator",
+     "detail": "The Lottery's page says the app has tools for setting limits. It describes no self-exclusion."
+    },
+    {
+     "product": "Video lottery terminals in bars and restaurants",
+     "standing": "Run by the Oregon Lottery",
+     "exclusion": "none",
+     "detail": "No self-exclusion is described on the Lottery's responsible gaming page."
+    },
+    {
+     "product": "Lottery tickets",
+     "standing": "Oregon Lottery",
+     "exclusion": "none",
+     "detail": "No self-exclusion is described on the Lottery's responsible gaming page."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "What the sports betting app itself offers inside the account.",
+    "Each tribal casino's own policy.",
+    "The Lottery's administrative rules."
+   ],
+   "sources": [
+    {
+     "label": "Oregon Lottery: responsible gaming",
+     "url": "https://www.oregonlottery.org/about/responsible-gaming/"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
     }
    ]
   },
@@ -1742,6 +2480,72 @@
    ]
   },
   {
+   "code": "SD",
+   "state": "South Dakota",
+   "slug": "south-dakota",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "each Deadwood casino keeps its own plan; a state takeover has been proposed",
+   "lede": "South Dakota's gaming rules require each licensee to have its own self-exclusion plan. The Commission on Gaming has proposed taking over the plan from the casinos. Whether that change is in force was not confirmed.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Deadwood casinos",
+     "standing": "Licensed by the South Dakota Commission on Gaming",
+     "exclusion": "operator",
+     "detail": "A Commission rule requires each licensee conducting gaming to develop a self-exclusion plan for anyone who asks."
+    },
+    {
+     "product": "Sports betting in Deadwood",
+     "standing": "Licensed by the Commission",
+     "exclusion": "operator",
+     "detail": "The sports wagering rules carry their own self-exclusion plan requirement."
+    },
+    {
+     "product": "Video lottery terminals and lottery tickets",
+     "standing": "Run by the South Dakota Lottery",
+     "exclusion": "none",
+     "detail": "The Lottery's responsible play page describes no self-exclusion."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    }
+   ],
+   "unread": [
+    "Whether the Commission's proposal to take over administration of the self-exclusion plan from the casinos, set for hearing on December 16, 2025, has been adopted and is in force. The state rules page lists later dates in May and June 2026 without saying what they are.",
+    "Each casino's own plan.",
+    "Tribal casinos, and advance deposit wagering."
+   ],
+   "sources": [
+    {
+     "label": "South Dakota Commission on Gaming: administrative rules effective August 9, 2022 (PDF; 20:18:12.01:26, self-exclusion plan)",
+     "url": "https://dor.sd.gov/media/bozj5sy4/updated-rules-8-9-22.pdf"
+    },
+    {
+     "label": "South Dakota rules: Commission on Gaming amendment on the self-exclusion plan",
+     "url": "https://rules.sd.gov/detail.aspx?Id=927"
+    },
+    {
+     "label": "South Dakota Commission on Gaming",
+     "url": "https://dor.sd.gov/businesses/gaming/sd-commission-on-gaming/"
+    },
+    {
+     "label": "South Dakota Lottery: responsible play",
+     "url": "https://lottery.sd.gov/responsible-play/"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ],
+   "coverage_intro": "No state-run self-exclusion list was found in force for South Dakota. The rules read put the duty on each licensee. The table records what was found."
+  },
+  {
    "code": "TN",
    "state": "Tennessee",
    "slug": "tennessee",
@@ -1858,6 +2662,38 @@
      "type": "Secondary directory, used as a cross-check"
     }
    ]
+  },
+  {
+   "code": "UT",
+   "state": "Utah",
+   "slug": "utah",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "no legal gambling, so no state list",
+   "lede": "Utah licenses no gambling. Its constitution bars the Legislature from authorizing any game of chance or lottery, so there is no regulator, no licensed operator and no state-run self-exclusion list.",
+   "reach": "",
+   "programs": [],
+   "coverage": [],
+   "unread": [
+    "What reaches Utah residents online, which is the subject of the platform audit and not of this record."
+   ],
+   "sources": [
+    {
+     "label": "Utah Constitution, Article VI, Section 27",
+     "url": "https://le.utah.gov/xcode/ArticleVI/UC_AVI_S27_1800010118000101.html"
+    },
+    {
+     "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+     "url": "https://gamblingresearch.ecu.edu/?p=113",
+     "type": "Academic survey, used as a cross-check"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ],
+   "coverage_intro": "Utah licenses no gambling of any kind, so there is nothing for a state list to reach. Article VI, Section 27 of the Utah Constitution says the Legislature shall not authorize any game of chance, lottery or gift enterprise."
   },
   {
    "code": "VT",
@@ -1991,6 +2827,78 @@
    ]
   },
   {
+   "code": "WA",
+   "state": "Washington",
+   "slug": "washington",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "two state programs: card rooms, and Lottery prize claims",
+   "lede": "Washington's Gambling Commission runs a self-exclusion for house-banked card rooms; tribal casinos may join but had not. The Lottery runs its own program, which blocks larger prizes and player accounts but not ticket purchases.",
+   "reach": "House-banked card rooms; Lottery prize claims",
+   "programs": [
+    {
+     "name": "Self-exclusion program",
+     "run_by": "Washington State Gambling Commission",
+     "reaches": "House-banked card rooms statewide. The Commission says tribal casinos are not currently participating and tells people to contact each one. Its rule says the program does not apply to horse racing or the lottery.",
+     "enroll": "By mail, on a form that is notarised or signed by a certified gambling counselor, with a passport-style photograph and a copy of ID; in person by appointment at the Commission's Lacey headquarters; or at any licensed house-banked card room.",
+     "removal": "Not automatic. The Commission sends notice 45 days before the period expires. The person must then send a notarised removal form and stays enrolled until it is processed. There is no early removal."
+    },
+    {
+     "name": "Voluntary Self-Exclusion Program (lottery)",
+     "run_by": "Washington's Lottery",
+     "reaches": "Prizes over $600, any second-chance drawing prize, and the person's Lottery account, which is locked. The Lottery says it does not block ticket purchases, because retailers and vending machines cannot check the list.",
+     "enroll": "In person at a Lottery office with proof of identity, or by mail with a notarised form and a copy of ID.",
+     "terms": "One, three or five years.",
+     "removal": "No early exit. To extend, the person files a new application at least 30 days before the period ends."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "House-banked card rooms",
+     "standing": "Licensed by the Washington State Gambling Commission",
+     "exclusion": "state",
+     "detail": "Self-exclusion program."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations under compacts",
+     "exclusion": "venue",
+     "detail": "The Commission says tribal casinos are not currently participating in its program."
+    },
+    {
+     "product": "Washington's Lottery",
+     "standing": "State lottery",
+     "exclusion": "partial",
+     "detail": "Its own program blocks prizes over $600 and the player account, not purchases."
+    },
+    {
+     "product": "Horse racing",
+     "standing": "Legal in Washington",
+     "exclusion": "unread",
+     "detail": "The Commission's rule says its program does not apply to horse racing."
+    }
+   ],
+   "unread": [
+    "The lengths the Gambling Commission offers, which its page as read does not state.",
+    "Each tribal casino's own policy, including for sports betting at the casinos.",
+    "Horse race wagering."
+   ],
+   "sources": [
+    {
+     "label": "Washington State Gambling Commission: self-exclusion",
+     "url": "https://wsgc.wa.gov/node/247"
+    },
+    {
+     "label": "WAC chapter 230-23, self-exclusion (PDF)",
+     "url": "https://lawfilesext.leg.wa.gov/Law/WACArchive/2024/pdf/WAC%20230%20-%2023%20%20CHAPTER/WAC%20230%20-%2023%20%20COMBINEDCHAPTER.pdf"
+    },
+    {
+     "label": "Washington's Lottery: Voluntary Self-Exclusion Program",
+     "url": "https://www.walottery.com/responsibility/SelfExclusion.aspx"
+    }
+   ]
+  },
+  {
    "code": "WV",
    "state": "West Virginia",
    "slug": "west-virginia",
@@ -2105,6 +3013,71 @@
      "label": "PBS Wisconsin / Associated Press: Evers signs law legalizing tribal-run online sports betting",
      "url": "https://pbswisconsin.org/news-item/evers-signs-law-legalizing-tribal-run-online-sports-betting-in-wisconsin/",
      "type": "Reporting"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "WY",
+   "state": "Wyoming",
+   "slug": "wyoming",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list, joined through a national program",
+   "lede": "The Wyoming Gaming Commission's self-exclusion covers sports betting and other gambling it regulates. Enrollment runs through the National Voluntary Self-Exclusion Program. The page read gives no terms.",
+   "reach": "Sports betting and other Commission-regulated gambling",
+   "programs": [
+    {
+     "name": "Self-Exclusion Program",
+     "run_by": "Wyoming Gaming Commission",
+     "reaches": "Sports wagering and, in the Commission's words, other types of gambling regulated by the Commission and its permittees. The page does not name them.",
+     "enroll": "Through the National Voluntary Self-Exclusion Program, which the Commission's page links to."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Online sports betting",
+     "standing": "Regulated by the Wyoming Gaming Commission",
+     "exclusion": "state",
+     "detail": "Self-Exclusion Program."
+    },
+    {
+     "product": "Other gambling the Commission regulates",
+     "standing": "Regulated by the Commission",
+     "exclusion": "state",
+     "detail": "Covered in the Commission's words, without being named on the page read."
+    },
+    {
+     "product": "Wyoming Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "The lengths offered and how an exclusion ends.",
+    "Which kinds of gambling, beyond sports betting, the program reaches in practice.",
+    "The Wyoming Lottery and tribal casinos."
+   ],
+   "sources": [
+    {
+     "label": "Wyoming Gaming Commission: self-exclusion",
+     "url": "https://gaming.wyo.gov/resources/responsible-gaming/self-exclusion"
+    },
+    {
+     "label": "National Voluntary Self-Exclusion Program",
+     "url": "https://nvsep.org/",
+     "type": "Multi-state program the Commission links to"
     },
     {
      "label": "Cope Compass: directory of state self-exclusion programs",

@@ -1,0 +1,43 @@
+{
+ "code": "AK",
+ "state": "Alaska",
+ "slug": "alaska",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list; charitable gaming is the only legal gambling found",
+ "lede": "Alaska's Department of Revenue says most gambling is illegal in the state. Charitable gaming, mainly pull-tabs, bingo and raffles, is the exception. No self-exclusion of any kind was found for it.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Charitable gaming (pull-tabs, bingo, raffles)",
+   "standing": "Legal under the Charitable Gaming Act, overseen by the Department of Revenue's Tax Division",
+   "exclusion": "none",
+   "detail": "No self-exclusion found. A university survey lists Alaska among the states with no voluntary self-exclusion outside individual properties."
+  }
+ ],
+ "unread": [
+  "The charitable gaming statutes and regulations (AS 05.15 and 15 AAC 160), read in full.",
+  "Tribal bingo halls."
+ ],
+ "sources": [
+  {
+   "label": "Alaska Department of Revenue, Tax Division: overview of charitable gaming (PDF)",
+   "url": "https://dor.alaska.gov/docs/taxdivisionlibraries/tax-type-docs/charitable-gaming/gaming-publications/2021_05-overview-of-charitable-gaming.pdf"
+  },
+  {
+   "label": "Alaska Department of Commerce, Community and Economic Development: gaming",
+   "url": "https://www.commerce.alaska.gov/web/dcra/LocalGovernmentResourceDesk/FinancialManagement/Gaming"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

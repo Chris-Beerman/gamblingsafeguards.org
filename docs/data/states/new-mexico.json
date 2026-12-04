@@ -1,0 +1,54 @@
+{
+ "code": "NM",
+ "state": "New Mexico",
+ "slug": "new-mexico",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "a state list joined in person in Albuquerque; the page read does not say what it covers",
+ "lede": "New Mexico's Gaming Control Board takes self-exclusion requests in person, by appointment, in Albuquerque, for a minimum of one year. The page read does not list the venues covered. It says tribes may exclude the person at their discretion.",
+ "reach": "Not stated on the page read",
+ "programs": [
+  {
+   "name": "Self-exclusion",
+   "run_by": "New Mexico Gaming Control Board",
+   "enroll": "In person at the Board's Albuquerque office, at a meeting booked through its online calendar. Before booking, the person must affirm that they identify as a compulsive gambler and are not already enrolled.",
+   "terms": "At least one year. Longer terms are not described on the page read."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Gaming licensed by the Board",
+   "standing": "Regulated by the New Mexico Gaming Control Board",
+   "exclusion": "unread",
+   "detail": "The page read is the Board's appointment page. It does not list the venues the exclusion covers."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "venue",
+   "detail": "The Board's page says a tribal casino may, at the tribe's discretion, exclude a person who has self-excluded with the Board."
+  },
+  {
+   "product": "New Mexico Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Which venues the Board's exclusion binds, the terms offered and how it ends.",
+  "Each tribal casino's own policy.",
+  "The New Mexico Lottery."
+ ],
+ "sources": [
+  {
+   "label": "New Mexico Gaming Control Board: schedule a meeting for self-exclusion",
+   "url": "https://www.gcb.nm.gov/schedule-meeting-for-self-exclusion/"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

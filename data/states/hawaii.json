@@ -1,0 +1,31 @@
+{
+ "code": "HI",
+ "state": "Hawaii",
+ "slug": "hawaii",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no legal gambling, so no state list",
+ "lede": "Hawaii licenses no gambling. Its penal code makes taking part in gambling a misdemeanor, with a defense for social games, so there is no regulator, no licensed operator and no state-run self-exclusion list.",
+ "reach": "",
+ "programs": [],
+ "coverage": [],
+ "unread": [
+  "What reaches Hawaii residents online, which is the subject of the platform audit and not of this record."
+ ],
+ "sources": [
+  {
+   "label": "Hawaii Revised Statutes 712-1223, gambling",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1223.htm"
+  },
+  {
+   "label": "Hawaii Revised Statutes 712-1231, social gambling",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1231.htm"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ],
+ "coverage_intro": "Hawaii licenses no gambling of any kind, so there is nothing for a state list to reach. Section 712-1223 of the Hawaii Revised Statutes makes knowingly taking part in gambling a misdemeanor, and section 712-1231 allows a defense for social gambling."
+}

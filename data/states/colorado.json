@@ -1,0 +1,61 @@
+{
+ "code": "CO",
+ "state": "Colorado",
+ "slug": "colorado",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for casinos and sports betting, and it does not end by itself",
+ "lede": "Colorado's Division of Gaming keeps one self-exclusion list for casinos and for sportsbooks, in person and online. It can be joined online for one, three or five years, and it continues until the Division's Director approves removal.",
+ "reach": "Casinos, sports betting",
+ "programs": [
+  {
+   "name": "Self-exclusion list",
+   "run_by": "Colorado Division of Gaming",
+   "reaches": "Casinos, on-site sportsbooks and online sportsbooks.",
+   "enroll": "An online form; a form sent by email or post or handed in; or in person at the Division's office in Lakewood.",
+   "terms": "One year at least, three years or five years.",
+   "removal": "Not automatic. The exclusion continues after the term until the person asks to be removed and the Director approves. A person who wants out before the term ends may petition the Director.",
+   "also": "An excluded person cannot collect winnings or redeem points, bonuses or comps. The sports betting rules have a section on direct marketing to people on the list."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the Colorado Division of Gaming",
+   "exclusion": "state",
+   "detail": "Self-exclusion list."
+  },
+  {
+   "product": "Sports betting, online and in person",
+   "standing": "Licensed by the Division",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Colorado Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  },
+  {
+   "product": "Tribal casinos, race wagering, bingo and fantasy contests",
+   "standing": "Legal in Colorado",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "The Colorado Lottery, tribal casinos, race wagering, bingo and fantasy contests.",
+  "The casino rules that sit beside the sports betting rule read here."
+ ],
+ "sources": [
+  {
+   "label": "Colorado Division of Gaming: self-exclusion",
+   "url": "https://betsmart.colorado.gov/self-exclusion"
+  },
+  {
+   "label": "Colorado sports betting Rule 9, responsible gaming (PDF, amended January 14, 2026)",
+   "url": "https://sbg.colorado.gov/sites/sbg/files/documents/SBRule-9-011426.pdf"
+  }
+ ]
+}

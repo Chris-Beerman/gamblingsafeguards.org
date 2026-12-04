@@ -1,0 +1,32 @@
+{
+ "code": "UT",
+ "state": "Utah",
+ "slug": "utah",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no legal gambling, so no state list",
+ "lede": "Utah licenses no gambling. Its constitution bars the Legislature from authorizing any game of chance or lottery, so there is no regulator, no licensed operator and no state-run self-exclusion list.",
+ "reach": "",
+ "programs": [],
+ "coverage": [],
+ "unread": [
+  "What reaches Utah residents online, which is the subject of the platform audit and not of this record."
+ ],
+ "sources": [
+  {
+   "label": "Utah Constitution, Article VI, Section 27",
+   "url": "https://le.utah.gov/xcode/ArticleVI/UC_AVI_S27_1800010118000101.html"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ],
+ "coverage_intro": "Utah licenses no gambling of any kind, so there is nothing for a state list to reach. Article VI, Section 27 of the Utah Constitution says the Legislature shall not authorize any game of chance, lottery or gift enterprise."
+}

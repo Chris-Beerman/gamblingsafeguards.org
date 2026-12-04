@@ -24,14 +24,26 @@
    "name": "Alaska",
    "col": 0,
    "row": 0,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "alaska",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list; charitable gaming is the only legal gambling found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "AZ",
    "name": "Arizona",
    "col": 2,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "arizona",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Two state lists: tribal casinos, and sports betting with fantasy",
+   "lists": 2,
+   "reach": "Tribal casinos; sports betting and fantasy contests"
   },
   {
    "code": "AR",
@@ -51,14 +63,26 @@
    "name": "California",
    "col": 1,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "california",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list, for state-licensed cardrooms only",
+   "lists": 1,
+   "reach": "State-licensed cardrooms"
   },
   {
    "code": "CO",
    "name": "Colorado",
    "col": 3,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "colorado",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for casinos and sports betting, and it does not end by itself",
+   "lists": 1,
+   "reach": "Casinos, sports betting"
   },
   {
    "code": "CT",
@@ -130,14 +154,26 @@
    "name": "Hawaii",
    "col": 0,
    "row": 7,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "hawaii",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No legal gambling, so no state list",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "ID",
    "name": "Idaho",
    "col": 2,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "idaho",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "IL",
@@ -183,7 +219,13 @@
    "name": "Kansas",
    "col": 4,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "kansas",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Two state lists, one for casinos and one for sports betting",
+   "lists": 2,
+   "reach": "State-owned casinos; sports betting"
   },
   {
    "code": "KY",
@@ -305,21 +347,39 @@
    "name": "Montana",
    "col": 3,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "montana",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list, for the Lottery's sports betting; none found for video gambling machines",
+   "lists": 1,
+   "reach": "The Lottery's sports betting"
   },
   {
    "code": "NE",
    "name": "Nebraska",
    "col": 4,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "nebraska",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for the racetrack casinos, which can now be joined online",
+   "lists": 1,
+   "reach": "Licensed racetrack casinos"
   },
   {
    "code": "NV",
    "name": "Nevada",
    "col": 2,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "nevada",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state list; the rule asks casinos to let patrons limit credit and mail",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "NH",
@@ -352,7 +412,13 @@
    "name": "New Mexico",
    "col": 3,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "new-mexico",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "A state list joined in person in Albuquerque; the page read does not say what it covers",
+   "lists": 1,
+   "reach": "Not stated on the page read"
   },
   {
    "code": "NY",
@@ -385,7 +451,13 @@
    "name": "North Dakota",
    "col": 4,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "north-dakota",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list found",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "OH",
@@ -418,7 +490,13 @@
    "name": "Oregon",
    "col": 1,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "oregon",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No state-run list found; the Lottery's page describes limits, not exclusion",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "PA",
@@ -464,7 +542,13 @@
    "name": "South Dakota",
    "col": 4,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "south-dakota",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Each Deadwood casino keeps its own plan; a state takeover has been proposed",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "TN",
@@ -497,7 +581,13 @@
    "name": "Utah",
    "col": 2,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "utah",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "No legal gambling, so no state list",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "VT",
@@ -530,7 +620,13 @@
    "name": "Washington",
    "col": 1,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "washington",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Two state programs: card rooms, and Lottery prize claims",
+   "lists": 2,
+   "reach": "House-banked card rooms; Lottery prize claims"
   },
   {
    "code": "WV",
@@ -563,7 +659,13 @@
    "name": "Wyoming",
    "col": 3,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "wyoming",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list, joined through a national program",
+   "lists": 1,
+   "reach": "Sports betting and other Commission-regulated gambling"
   }
  ]
 }

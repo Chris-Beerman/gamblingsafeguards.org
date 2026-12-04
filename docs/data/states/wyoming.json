@@ -1,0 +1,65 @@
+{
+ "code": "WY",
+ "state": "Wyoming",
+ "slug": "wyoming",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list, joined through a national program",
+ "lede": "The Wyoming Gaming Commission's self-exclusion covers sports betting and other gambling it regulates. Enrollment runs through the National Voluntary Self-Exclusion Program. The page read gives no terms.",
+ "reach": "Sports betting and other Commission-regulated gambling",
+ "programs": [
+  {
+   "name": "Self-Exclusion Program",
+   "run_by": "Wyoming Gaming Commission",
+   "reaches": "Sports wagering and, in the Commission's words, other types of gambling regulated by the Commission and its permittees. The page does not name them.",
+   "enroll": "Through the National Voluntary Self-Exclusion Program, which the Commission's page links to."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Online sports betting",
+   "standing": "Regulated by the Wyoming Gaming Commission",
+   "exclusion": "state",
+   "detail": "Self-Exclusion Program."
+  },
+  {
+   "product": "Other gambling the Commission regulates",
+   "standing": "Regulated by the Commission",
+   "exclusion": "state",
+   "detail": "Covered in the Commission's words, without being named on the page read."
+  },
+  {
+   "product": "Wyoming Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "The lengths offered and how an exclusion ends.",
+  "Which kinds of gambling, beyond sports betting, the program reaches in practice.",
+  "The Wyoming Lottery and tribal casinos."
+ ],
+ "sources": [
+  {
+   "label": "Wyoming Gaming Commission: self-exclusion",
+   "url": "https://gaming.wyo.gov/resources/responsible-gaming/self-exclusion"
+  },
+  {
+   "label": "National Voluntary Self-Exclusion Program",
+   "url": "https://nvsep.org/",
+   "type": "Multi-state program the Commission links to"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

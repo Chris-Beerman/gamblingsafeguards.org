@@ -1,0 +1,69 @@
+{
+ "code": "KS",
+ "state": "Kansas",
+ "slug": "kansas",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "two state lists, one for casinos and one for sports betting",
+ "lede": "The Kansas Racing and Gaming Commission runs a casino exclusion, joined in person for two years or for life, and a separate sports wagering exclusion. Leaving the two-year casino term takes an assessment and coursework.",
+ "reach": "State-owned casinos; sports betting",
+ "programs": [
+  {
+   "name": "Voluntary Exclusion Program",
+   "run_by": "Kansas Racing and Gaming Commission",
+   "reaches": "Kansas casinos. Enrollment is offered at the four state-owned casinos.",
+   "enroll": "In person at any of the four state-owned casinos, by asking for a Commission agent, or at the Commission's Topeka office by appointment.",
+   "terms": "Two years or lifetime.",
+   "removal": "Not automatic. After two years the person applies, completes a problem gambling assessment and healthy-lifestyle courses, and the Commission decides. The page read does not say whether a lifetime ban can end.",
+   "also": "A person found in a casino can be arrested for trespass and forfeits chips and winnings. Casinos must take the person off marketing lists and refuse check cashing and player programs."
+  },
+  {
+   "name": "Sports Wagering Exclusion Program",
+   "run_by": "Kansas Racing and Gaming Commission",
+   "reaches": "Sports wagering in Kansas: active accounts are disabled and new ones barred.",
+   "enroll": "By emailing the Commission for a secure upload link, then uploading the exclusion form and a photograph of government ID.",
+   "removal": "The person must complete the period and is not removed early. The page read does not give the lengths or say how the period ends."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "State-owned casinos",
+   "standing": "Four casinos regulated by the Kansas Racing and Gaming Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Exclusion Program."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Regulated by the Commission",
+   "exclusion": "separate",
+   "detail": "Sports Wagering Exclusion Program. The pages read do not say that joining one program joins the other."
+  },
+  {
+   "product": "Kansas Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "The lengths offered for the sports wagering exclusion.",
+  "The Kansas Lottery, and each tribal casino's own policy.",
+  "Whether one program informs the other."
+ ],
+ "sources": [
+  {
+   "label": "Kansas Racing and Gaming Commission: Voluntary Exclusion Program",
+   "url": "https://krgc.kansas.gov/problem-gambling/voluntary-exclusion-program/"
+  },
+  {
+   "label": "Kansas Racing and Gaming Commission: Sports Wagering Exclusion Program",
+   "url": "https://krgc.kansas.gov/problem-gambling/sports-wagering-exclusion-program/"
+  }
+ ]
+}

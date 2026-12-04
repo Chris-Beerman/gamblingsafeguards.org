@@ -1,0 +1,53 @@
+{
+ "code": "OR",
+ "state": "Oregon",
+ "slug": "oregon",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state-run list found; the Lottery's page describes limits, not exclusion",
+ "lede": "No state-run self-exclusion list was found for Oregon. The Lottery's responsible gaming page points to limit-setting tools in its sports betting app and to a helpline, and describes no way to exclude yourself.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Sports betting in the Lottery's app",
+   "standing": "Offered through the Oregon Lottery",
+   "exclusion": "operator",
+   "detail": "The Lottery's page says the app has tools for setting limits. It describes no self-exclusion."
+  },
+  {
+   "product": "Video lottery terminals in bars and restaurants",
+   "standing": "Run by the Oregon Lottery",
+   "exclusion": "none",
+   "detail": "No self-exclusion is described on the Lottery's responsible gaming page."
+  },
+  {
+   "product": "Lottery tickets",
+   "standing": "Oregon Lottery",
+   "exclusion": "none",
+   "detail": "No self-exclusion is described on the Lottery's responsible gaming page."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  }
+ ],
+ "unread": [
+  "What the sports betting app itself offers inside the account.",
+  "Each tribal casino's own policy.",
+  "The Lottery's administrative rules."
+ ],
+ "sources": [
+  {
+   "label": "Oregon Lottery: responsible gaming",
+   "url": "https://www.oregonlottery.org/about/responsible-gaming/"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}

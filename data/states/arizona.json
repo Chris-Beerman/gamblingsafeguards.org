@@ -1,0 +1,75 @@
+{
+ "code": "AZ",
+ "state": "Arizona",
+ "slug": "arizona",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "two state lists: tribal casinos, and sports betting with fantasy",
+ "lede": "Arizona's Department of Gaming offers two self-exclusions: one from every tribal casino in the state, one from sports betting and fantasy contests. Each runs one, five or ten years and cannot be undone during the term.",
+ "reach": "Tribal casinos; sports betting and fantasy contests",
+ "programs": [
+  {
+   "name": "Casino self-exclusion",
+   "run_by": "Arizona Department of Gaming",
+   "reaches": "All Arizona tribal casinos, including their restaurants, hotels and concert venues.",
+   "enroll": "By mail, with a notarised form and a current colour photograph; in person by appointment at the Department's Phoenix office; or online using a remote notary.",
+   "terms": "One, five or ten years. The Department calls it irrevocable for the term chosen.",
+   "removal": "The name is removed when the period ends, and no notice is sent. To continue, the person files a new notarised form and photograph.",
+   "also": "An excluded person cannot collect winnings or recover losses, and may be cited or arrested for trespass at the tribal gaming office's discretion."
+  },
+  {
+   "name": "Event wagering and fantasy sports self-exclusion",
+   "run_by": "Arizona Department of Gaming",
+   "reaches": "Placing wagers or buying fantasy contest entries at licensed facilities and on licensed internet or mobile platforms.",
+   "enroll": "The same three routes, on its own form.",
+   "terms": "One, five or ten years, irrevocable for the term chosen.",
+   "removal": "The same: the name is removed when the period ends.",
+   "also": "State law requires operators to check the Department's list before opening an account, close the accounts of people on it and take them off mailing lists."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations under compacts with the state",
+   "exclusion": "state",
+   "detail": "Casino self-exclusion."
+  },
+  {
+   "product": "Sports betting, online and in person",
+   "standing": "Licensed by the Arizona Department of Gaming",
+   "exclusion": "separate",
+   "detail": "Event wagering and fantasy sports self-exclusion, a separate choice from the casino list."
+  },
+  {
+   "product": "Fantasy contests",
+   "standing": "Licensed by the Department",
+   "exclusion": "separate",
+   "detail": "The same event wagering and fantasy list."
+  },
+  {
+   "product": "Arizona Lottery, and horse race wagering",
+   "standing": "Legal in Arizona",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "News reports in 2026 of a one-time six-month term and a single combined application. The Department's own page, as read, still lists one, five and ten years on separate forms.",
+  "The Arizona Lottery, and horse race and off-track wagering.",
+  "The tribal-state compact terms that carry the casino list."
+ ],
+ "sources": [
+  {
+   "label": "Arizona Department of Gaming: self-exclusion",
+   "url": "https://gaming.az.gov/node/2101"
+  },
+  {
+   "label": "Arizona Department of Gaming, Division of Problem Gambling: self-exclusion forms",
+   "url": "https://problemgambling.az.gov/self-exclusion"
+  },
+  {
+   "label": "A.R.S. 5-1320, problem gambling; self-exclusion list (event wagering)",
+   "url": "https://azleg.gov/ars/5/01320.htm"
+  }
+ ]
+}

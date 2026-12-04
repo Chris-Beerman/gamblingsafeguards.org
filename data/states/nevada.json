@@ -1,0 +1,57 @@
+{
+ "code": "NV",
+ "state": "Nevada",
+ "slug": "nevada",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "no state list; the rule asks casinos to let patrons limit credit and mail",
+ "lede": "Nevada keeps no state self-exclusion list. Its regulation tells each licensee to post help information, train staff, and let patrons bar themselves from credit, check cashing and direct mail. It does not make a casino turn anyone away.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Casinos and other licensed gaming",
+   "standing": "Licensed by the Nevada Gaming Commission",
+   "exclusion": "operator",
+   "detail": "Regulation 5.170 requires licensees that grant credit, cash checks or send direct mail to let a patron bar themselves from those services. It creates no state list and does not require a licensee to stop a self-excluded person from entering or gambling."
+  },
+  {
+   "product": "Online and mobile gaming and betting accounts",
+   "standing": "Licensed by the Commission",
+   "exclusion": "unread",
+   "detail": "The interactive gaming regulation (5A) was not read."
+  },
+  {
+   "product": "Slot machines in bars, stores and other restricted locations",
+   "standing": "Licensed by the Commission",
+   "exclusion": "unread",
+   "detail": "Whether Regulation 5.170 reaches every class of licensee was not read."
+  }
+ ],
+ "unread": [
+  "Regulation 5A on interactive gaming, and the rules for mobile sports betting accounts.",
+  "Which classes of licensee Regulation 5.170 applies to.",
+  "What individual casino companies offer on their own."
+ ],
+ "sources": [
+  {
+   "label": "Nevada Gaming Commission Regulation 5, operation of gaming establishments (PDF; 5.170, programs to address problem gambling)",
+   "url": "https://www.gaming.nv.gov/siteassets/content/regs/regulation-5-as-of-09-26.pdf"
+  },
+  {
+   "label": "Nevada Gaming Control Board: problem gambling",
+   "url": "https://www.gaming.nv.gov/about-us/problem-gambling/"
+  },
+  {
+   "label": "East Carolina University, Gambling Research and Policy Initiative: voluntary self-exclusion by legality",
+   "url": "https://gamblingresearch.ecu.edu/?p=113",
+   "type": "Academic survey, used as a cross-check"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ],
+ "coverage_intro": "No state-run self-exclusion list was found for Nevada. The Gaming Commission's Regulation 5.170 places its duties on each licensee instead. The table records what was found."
+}
