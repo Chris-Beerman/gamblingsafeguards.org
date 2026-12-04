@@ -1,0 +1,67 @@
+{
+ "code": "ME",
+ "state": "Maine",
+ "slug": "maine",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list with a choice of what to block",
+ "lede": "Maine's Gambling Control Board keeps one self-exclusion list. The person chooses which of casinos, slot facilities, sports betting, advance deposit wagering and fantasy contests it applies to. Fixed terms end by themselves.",
+ "reach": "Casinos, slot facilities, sports betting, advance deposit wagering, fantasy contests",
+ "programs": [
+  {
+   "name": "Self-exclusion list",
+   "run_by": "Maine Gambling Control Board, Department of Public Safety (rule Chapter 13, last amended effective October 4, 2025)",
+   "reaches": "Whichever of these the person selects: casinos, slot facilities, advance deposit wagering, fantasy contests and sports wagering.",
+   "enroll": "In person at a Board office, at a licensed casino or slot facility, or at an office of the state's problem gambling services provider; by a virtual meeting requested through the Gambling Control Unit; or through an internet wagering operator's platform. Photo ID is required.",
+   "terms": "One year, three years, five years or lifetime.",
+   "removal": "A fixed term ends automatically, on the last day of the month it began in. A lifetime exclusion can be lifted only by petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
+   "also": "Operators must keep excluded people off the gaming floor and digital platforms, close their player cards or accounts and stop comps and promotions. Winnings are intercepted and forfeited."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos and slot facilities",
+   "standing": "Licensed by the Gambling Control Board",
+   "exclusion": "state",
+   "detail": "Self-exclusion list, if the person selects them."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Licensed in Maine",
+   "exclusion": "state",
+   "detail": "Same list, if selected."
+  },
+  {
+   "product": "Advance deposit wagering and fantasy contests",
+   "standing": "Licensed in Maine",
+   "exclusion": "state",
+   "detail": "Same list, if selected."
+  },
+  {
+   "product": "Maine Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named in the rule read."
+  }
+ ],
+ "unread": [
+  "The Maine Lottery's responsible gaming pages.",
+  "Any internet casino gaming, which the rule read does not name.",
+  "How the single rule squares with the page of the state's contractor, which describes separate casino and sports wagering lists."
+ ],
+ "sources": [
+  {
+   "label": "Maine Gambling Control Board rules, Chapter 13: Exclusion (PDF, effective October 4, 2025)",
+   "url": "https://www.maine.gov/dps/sites/maine.gov.dps/files/inline-files/Chapter%2013%20Universal%20Exclusion%2010.4.25.pdf"
+  },
+  {
+   "label": "State of Maine: self-exclusion",
+   "url": "https://maine.gov/selfexclusion"
+  },
+  {
+   "label": "ADEPT Maine: problem gambling services",
+   "url": "https://adeptme.org/problem-gambling/",
+   "type": "Nonprofit under contract to the Maine CDC"
+  }
+ ]
+}

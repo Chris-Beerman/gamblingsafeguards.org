@@ -1,0 +1,63 @@
+{
+ "code": "NJ",
+ "state": "New Jersey",
+ "slug": "new-jersey",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list with two settings: online only, or casinos and online together",
+ "lede": "New Jersey's Division of Gaming Enforcement offers two self-exclusions. One covers online gaming and sports betting. The other adds the casinos, simulcasting and racetrack sportsbooks. Neither ends without a request.",
+ "reach": "Casinos, online casino, sports betting",
+ "programs": [
+  {
+   "name": "Voluntary Self-Exclusion",
+   "run_by": "New Jersey Division of Gaming Enforcement",
+   "reaches": "Two options. Internet gaming and sports wagering covers online gaming and sports betting. Property covers casino and simulcasting activities and racetrack sports wagering, as well as internet gaming and sports wagering.",
+   "enroll": "Online for either option; by phone to arrange a video or in-person conference; or in person at a New Jersey racetrack.",
+   "terms": "The page read gives a minimum of one year or five years. It does not mention a lifetime option.",
+   "removal": "Only on request, through the Division's removal page, once the chosen period has run."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Atlantic City casinos",
+   "standing": "Regulated by the Division of Gaming Enforcement",
+   "exclusion": "state",
+   "detail": "Voluntary Self-Exclusion, property option."
+  },
+  {
+   "product": "Online casino gaming",
+   "standing": "Regulated by the Division",
+   "exclusion": "state",
+   "detail": "Either option."
+  },
+  {
+   "product": "Sports betting, online and at racetracks",
+   "standing": "Regulated by the Division",
+   "exclusion": "state",
+   "detail": "Online under either option; racetrack sportsbooks under the property option."
+  },
+  {
+   "product": "New Jersey Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  },
+  {
+   "product": "Horse race wagering and fantasy contests",
+   "standing": "Legal in New Jersey",
+   "exclusion": "unread",
+   "detail": "Not named on the page read, apart from simulcasting at casinos."
+  }
+ ],
+ "unread": [
+  "Whether a lifetime exclusion is offered, and what happens to winnings, neither of which the page read states.",
+  "The New Jersey Lottery's responsible gaming pages.",
+  "Horse race wagering at the tracks and through account wagering, and fantasy contests."
+ ],
+ "sources": [
+  {
+   "label": "New Jersey Division of Gaming Enforcement: self-exclusion portal",
+   "url": "https://www.njportal.com/dge/selfexclusion"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "code": "MA",
+ "state": "Massachusetts",
+ "slug": "massachusetts",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one program with a choice of casinos, sports betting and online lottery",
+ "lede": "The Massachusetts Gaming Commission's Voluntary Self-Exclusion lets a person pick casinos, sports betting, online lottery, or any mix. It never expires by itself, and it does not stop lottery purchases in shops.",
+ "reach": "Casinos, sports betting, online lottery",
+ "programs": [
+  {
+   "name": "Voluntary Self-Exclusion",
+   "run_by": "Massachusetts Gaming Commission, with the State Lottery Commission and licensed operators as parties",
+   "reaches": "Casino gaming, sports wagering and online lottery, chosen singly or together. The program says it does not stop a person buying lottery products at a retailer or collecting those winnings. An operator may extend an exclusion to all of its gambling.",
+   "enroll": "By phone on a 24-hour line, by online chat, in person at the information centers inside the three casinos or at the Commission's Boston office, or remotely by video.",
+   "terms": "One year, three years, five years or lifetime. Lifetime is open only to someone who has completed a shorter term. A term can be extended but not shortened.",
+   "removal": "Not automatic. The term does not run out by itself; coming off requires a reinstatement session."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Three casinos licensed by the Massachusetts Gaming Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Self-Exclusion, if the person selects casino gaming."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Licensed by the Commission",
+   "exclusion": "state",
+   "detail": "Same program, if selected."
+  },
+  {
+   "product": "Online lottery",
+   "standing": "Massachusetts State Lottery",
+   "exclusion": "state",
+   "detail": "Same program, if selected."
+  },
+  {
+   "product": "Lottery tickets at retailers",
+   "standing": "Massachusetts State Lottery",
+   "exclusion": "none",
+   "detail": "The program states that it does not bar retail purchases or the collection of retail winnings."
+  },
+  {
+   "product": "Horse racing, simulcasting and fantasy contests",
+   "standing": "Legal in Massachusetts",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Horse racing, simulcasting and daily fantasy.",
+  "What happens to winnings when an excluded person gambles, which the page read does not state.",
+  "The regulations behind the program."
+ ],
+ "sources": [
+  {
+   "label": "Massachusetts Gaming Commission: Voluntary Self-Exclusion",
+   "url": "https://massgaming.com/about/voluntary-self-exclusion/"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "code": "PA",
+ "state": "Pennsylvania",
+ "slug": "pennsylvania",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "four state lists, joined one at a time",
+ "lede": "The Pennsylvania Gaming Control Board keeps four self-exclusion lists: casinos, online gaming, truck-stop gaming terminals and fantasy contests. Only the casino list stays in force until the person asks to leave.",
+ "reach": "Casinos and retail sportsbooks; online casino and sports betting; gaming terminals; fantasy contests",
+ "programs": [
+  {
+   "name": "Casino Self-Exclusion",
+   "run_by": "Pennsylvania Gaming Control Board",
+   "reaches": "Entering and gambling at a Pennsylvania casino or a retail sports wagering location.",
+   "enroll": "On the Board's self-exclusion site, or in person by appointment at a Board office, including the Board's offices inside licensed facilities.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "Not automatic. A one-year or five-year exclusion stays in force until the person asks to be removed after the term. Under the Board's regulation a person on the lifetime list may petition the Board after 10 years, and carries the burden of proof."
+  },
+  {
+   "name": "iGaming Self-Exclusion",
+   "run_by": "Pennsylvania Gaming Control Board",
+   "reaches": "Online casino games and online sports wagering sites.",
+   "enroll": "The same site and offices. Each list is selected separately.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "A one-year or five-year exclusion expires by itself unless the person extends it. Lifetime does not expire."
+  },
+  {
+   "name": "VGT Self-Exclusion",
+   "run_by": "Pennsylvania Gaming Control Board",
+   "reaches": "Video gaming terminals at licensed truck stop establishments.",
+   "enroll": "The same site and offices.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "A one-year or five-year exclusion expires by itself. Lifetime does not expire."
+  },
+  {
+   "name": "Fantasy Contest Self-Exclusion",
+   "run_by": "Pennsylvania Gaming Control Board",
+   "reaches": "Fantasy contests.",
+   "enroll": "The same site and offices.",
+   "terms": "Any number of years the person enters.",
+   "removal": "Expires by itself at the end of the period chosen."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos and retail sportsbooks",
+   "standing": "Licensed by the Pennsylvania Gaming Control Board",
+   "exclusion": "state",
+   "detail": "Casino Self-Exclusion."
+  },
+  {
+   "product": "Online casino and online sports betting",
+   "standing": "Licensed by the Board",
+   "exclusion": "separate",
+   "detail": "iGaming Self-Exclusion, selected separately. The Board notes a licensee may choose to apply one exclusion more widely."
+  },
+  {
+   "product": "Video gaming terminals at truck stops",
+   "standing": "Licensed by the Board",
+   "exclusion": "separate",
+   "detail": "VGT Self-Exclusion, selected separately."
+  },
+  {
+   "product": "Fantasy contests",
+   "standing": "Licensed by the Board",
+   "exclusion": "separate",
+   "detail": "Fantasy Contest Self-Exclusion, selected separately."
+  },
+  {
+   "product": "Pennsylvania Lottery online games",
+   "standing": "State lottery",
+   "exclusion": "separate",
+   "detail": "The Board says the Lottery runs its own self-exclusion for its online games. Its terms were not read."
+  },
+  {
+   "product": "Lottery tickets at retailers, horse race wagering and skill games",
+   "standing": "Legal or operating in Pennsylvania",
+   "exclusion": "unread",
+   "detail": "Not named on the pages read."
+  }
+ ],
+ "unread": [
+  "The Pennsylvania Lottery's own program for online games.",
+  "Horse race wagering, and the skill-game machines found outside casinos.",
+  "The removal rules for the three lists other than casinos, read from the regulations themselves."
+ ],
+ "sources": [
+  {
+   "label": "Pennsylvania Gaming Control Board: self-exclusion site",
+   "url": "https://pgcb.pa.gov/SelfExclusion"
+  },
+  {
+   "label": "Pennsylvania Gaming Control Board: self-exclusion, frequently asked questions",
+   "url": "https://pgcb.pa.gov/SelfExclusion/Home/FAQ"
+  },
+  {
+   "label": "Pennsylvania Gaming Control Board: enrollment instructions (PDF)",
+   "url": "https://pgcb.pa.gov/SelfExclusion/help/EnrollmentInstructions.pdf"
+  },
+  {
+   "label": "Pennsylvania responsible play: self-exclusion",
+   "url": "https://responsibleplay.pa.gov/self-exclusion/"
+  },
+  {
+   "label": "58 Pa. Code 503a.5, removal from the casino self-exclusion list (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-503a-5"
+  },
+  {
+   "label": "Pennsylvania Gaming Control Board press release on the Casino Self-Exclusion Program",
+   "url": "https://gamingcontrolboard.pa.gov/node/100403"
+  }
+ ]
+}

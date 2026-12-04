@@ -53,21 +53,39 @@
    "name": "Connecticut",
    "col": 10,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "connecticut",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One online list for internet gaming and sports betting; the two casinos keep their own",
+   "lists": 1,
+   "reach": "Online casino, sports betting, fantasy, keno, online lottery"
   },
   {
    "code": "DE",
    "name": "Delaware",
    "col": 10,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "delaware",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list, joined in person in Dover, for the three casinos and their online sites",
+   "lists": 1,
+   "reach": "Casinos, online casino, the Lottery's gaming and sports app"
   },
   {
    "code": "DC",
    "name": "District of Columbia",
    "col": 9,
    "row": 5,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "district-of-columbia",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for sports betting, the lottery and online lottery",
+   "lists": 1,
+   "reach": "Sports betting, lottery, online lottery"
   },
   {
    "code": "FL",
@@ -168,21 +186,39 @@
    "name": "Maine",
    "col": 11,
    "row": 0,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "maine",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list with a choice of what to block",
+   "lists": 1,
+   "reach": "Casinos, slot facilities, sports betting, advance deposit wagering, fantasy contests"
   },
   {
    "code": "MD",
    "name": "Maryland",
    "col": 9,
    "row": 4,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "maryland",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Separate casino and lottery exclusions, and treatment before leaving",
+   "lists": 2,
+   "reach": "Casinos; Maryland Lottery games"
   },
   {
    "code": "MA",
    "name": "Massachusetts",
    "col": 10,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "massachusetts",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One program with a choice of casinos, sports betting and online lottery",
+   "lists": 1,
+   "reach": "Casinos, sports betting, online lottery"
   },
   {
    "code": "MI",
@@ -254,14 +290,26 @@
    "name": "New Hampshire",
    "col": 11,
    "row": 1,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "new-hampshire",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "A statewide database is required by law but was not found in operation",
+   "lists": 0,
+   "reach": ""
   },
   {
    "code": "NJ",
    "name": "New Jersey",
    "col": 9,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "new-jersey",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list with two settings: online only, or casinos and online together",
+   "lists": 1,
+   "reach": "Casinos, online casino, sports betting"
   },
   {
    "code": "NM",
@@ -275,7 +323,13 @@
    "name": "New York",
    "col": 9,
    "row": 2,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "new-york",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One list for everything the Gaming Commission regulates",
+   "lists": 1,
+   "reach": "Casinos, video lottery, sports betting, racing, fantasy sports, lottery, charitable gaming"
   },
   {
    "code": "NC",
@@ -323,14 +377,26 @@
    "name": "Pennsylvania",
    "col": 8,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "pennsylvania",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "Four state lists, joined one at a time",
+   "lists": 4,
+   "reach": "Casinos and retail sportsbooks; online casino and sports betting; gaming terminals; fantasy contests"
   },
   {
    "code": "RI",
    "name": "Rhode Island",
    "col": 11,
    "row": 3,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "rhode-island",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "The Lottery excludes online lottery accounts; the casinos must offer a program of their own",
+   "lists": 1,
+   "reach": "Online lottery accounts"
   },
   {
    "code": "SC",
@@ -372,7 +438,13 @@
    "name": "Vermont",
    "col": 10,
    "row": 1,
-   "status": "queued"
+   "status": "first-read",
+   "slug": "vermont",
+   "year": 2026,
+   "last_verified": "2026-12-03",
+   "headline": "One online list, for mobile sports betting only",
+   "lists": 1,
+   "reach": "Mobile sports betting"
   },
   {
    "code": "VA",

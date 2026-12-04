@@ -1,0 +1,71 @@
+{
+ "code": "NY",
+ "state": "New York",
+ "slug": "new-york",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for everything the Gaming Commission regulates",
+ "lede": "One form filed with the New York State Gaming Commission covers casinos, video lottery, sports betting, racing, fantasy sports, charitable gaming and the Lottery. Fixed terms end by themselves.",
+ "reach": "Casinos, video lottery, sports betting, racing, fantasy sports, lottery, charitable gaming",
+ "programs": [
+  {
+   "name": "Voluntary Self-Exclusion",
+   "run_by": "New York State Gaming Commission",
+   "reaches": "Commercial casinos, video lottery games, sports wagering, internet and account wagering, on-track and off-track pari-mutuel wagering, interactive fantasy sports, charitable gaming, New York Lottery draw and instant games and Quick Draw, and any gaming that later comes under the Commission.",
+   "enroll": "A form and a recent photograph, handed in at a licensed gaming facility, mailed (notarised) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
+   "terms": "One year, three years, five years or lifetime.",
+   "removal": "A one-year, three-year or five-year exclusion ends and the person is removed, unless they file a new form within 30 days. The page read does not say how a lifetime exclusion can end.",
+   "also": "Winnings are forfeited, and a person found at a licensed facility can be arrested for trespass."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Commercial casinos and video lottery facilities",
+   "standing": "Regulated by the New York State Gaming Commission",
+   "exclusion": "state",
+   "detail": "Voluntary Self-Exclusion."
+  },
+  {
+   "product": "Sports betting",
+   "standing": "Regulated by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Horse racing, off-track and account wagering",
+   "standing": "Regulated by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Interactive fantasy sports and charitable gaming",
+   "standing": "Regulated by the Commission",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "New York Lottery",
+   "standing": "Run by the Commission",
+   "exclusion": "state",
+   "detail": "Named by the program. How it is applied to a cash purchase at a retailer is not addressed on the page read."
+  },
+  {
+   "product": "Tribal casinos",
+   "standing": "Run by tribal nations",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Each tribal nation's own policy.",
+  "How lottery retailers apply the list.",
+  "How a lifetime exclusion can end.",
+  "The Commission's regulations (the page cites sections 5402.3 and 5402.4)."
+ ],
+ "sources": [
+  {
+   "label": "New York State Gaming Commission: Voluntary Self-Exclusion",
+   "url": "https://gaming.ny.gov/voluntary-self-exclusion"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "DC",
+ "state": "District of Columbia",
+ "slug": "district-of-columbia",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list for sports betting, the lottery and online lottery",
+ "lede": "The District's Office of Lottery and Gaming keeps a single self-exclusion list covering sports betting shops and apps, lottery games and online lottery. It does not end by itself.",
+ "reach": "Sports betting, lottery, online lottery",
+ "programs": [
+  {
+   "name": "Self-Exclusion Program",
+   "run_by": "District of Columbia Office of Lottery and Gaming",
+   "reaches": "Sports wagering at Class A and Class B facilities and on mobile platforms, lottery games, and online lottery.",
+   "enroll": "At a Class A or Class B sports wagering facility, by appointment at the Office's headquarters, or through an online application. Nobody can enroll another person.",
+   "terms": "At least one year; also 18 months, three years or five years, and lifetime in certain circumstances.",
+   "removal": "Not automatic. After the term the person must ask the Office to be taken off the list. A term can be lengthened but not shortened.",
+   "also": "Winnings, including lottery prizes, are forfeited."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Sports betting, in person and mobile",
+   "standing": "Licensed by the Office of Lottery and Gaming",
+   "exclusion": "state",
+   "detail": "Self-Exclusion Program."
+  },
+  {
+   "product": "Lottery games",
+   "standing": "Run by the Office",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Online lottery",
+   "standing": "Run by the Office",
+   "exclusion": "state",
+   "detail": "Same list."
+  }
+ ],
+ "unread": [
+  "How a lottery retailer is expected to apply the list to a cash purchase.",
+  "Fantasy contests and charitable games.",
+  "The regulations behind the program."
+ ],
+ "sources": [
+  {
+   "label": "DC Lottery: Self-Exclusion Program",
+   "url": "https://dclottery.com/player-resources/play-responsibly/self-exclusion-program"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "VT",
+ "state": "Vermont",
+ "slug": "vermont",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one online list, for mobile sports betting only",
+ "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. It does not cover fantasy sports, and a lifetime entry cannot be undone.",
+ "reach": "Mobile sports betting",
+ "programs": [
+  {
+   "name": "Vermont Self-Exclusion List",
+   "run_by": "Published by the Vermont Department of Liquor and Lottery",
+   "reaches": "Legal mobile sports wagering in Vermont. Operators may also shut the person out of their services elsewhere. The page says fantasy sports are not covered.",
+   "enroll": "Online only, through an account on the Department's exclusion list system, with photo ID and a selfie.",
+   "terms": "One year, three years, five years or lifetime.",
+   "removal": "Only on request, and only after a one-year, three-year or five-year period has run. A lifetime entry cannot be removed."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Mobile sports betting",
+   "standing": "Licensed in Vermont",
+   "exclusion": "state",
+   "detail": "Vermont Self-Exclusion List."
+  },
+  {
+   "product": "Fantasy sports",
+   "standing": "Licensed in Vermont",
+   "exclusion": "operator",
+   "detail": "The Department says its list does not cover fantasy sports; a person must opt out with each fantasy operator."
+  },
+  {
+   "product": "Vermont Lottery",
+   "standing": "State lottery",
+   "exclusion": "unread",
+   "detail": "Not addressed on the page read."
+  }
+ ],
+ "unread": [
+  "The Vermont Lottery's responsible gaming pages.",
+  "What happens to winnings, which the page read does not state.",
+  "The statute and rules behind the list."
+ ],
+ "sources": [
+  {
+   "label": "Vermont Department of Liquor and Lottery: exclusion list",
+   "url": "https://liquorandlottery.vermont.gov/exclusion-list"
+  }
+ ]
+}

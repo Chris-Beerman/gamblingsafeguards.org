@@ -1,0 +1,74 @@
+{
+ "code": "CT",
+ "state": "Connecticut",
+ "slug": "connecticut",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one online list for internet gaming and sports betting; the two casinos keep their own",
+ "lede": "Connecticut's consumer protection department runs a self-exclusion list for online casino games, sports betting, fantasy contests, keno and online lottery sales. For the casino floors it points people to Foxwoods and Mohegan Sun.",
+ "reach": "Online casino, sports betting, fantasy, keno, online lottery",
+ "programs": [
+  {
+   "name": "Connecticut Gaming Self-Exclusion",
+   "run_by": "Connecticut Department of Consumer Protection, Gaming Division",
+   "reaches": "The page cites a regulation covering online casino gaming, retail and online sports wagering, fantasy contests, keno and online lottery ticket sales.",
+   "enroll": "Online only, through the Department's sign-up page.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "Not automatic. After a one-year or five-year term the person must start a removal request. A lifetime exclusion cannot be removed.",
+   "also": "The program's terms say licensees use the list to deny gaming services and stop gaming marketing, and that a licensee may apply stricter rules of its own."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Online casino gaming",
+   "standing": "Licensed by the state",
+   "exclusion": "state",
+   "detail": "Connecticut Gaming Self-Exclusion."
+  },
+  {
+   "product": "Sports betting, online and retail",
+   "standing": "Licensed by the state",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Fantasy contests",
+   "standing": "Licensed by the state",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Keno and online lottery sales",
+   "standing": "Run through the Connecticut Lottery",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Foxwoods and Mohegan Sun casino floors",
+   "standing": "Tribal casinos",
+   "exclusion": "venue",
+   "detail": "The state page sends people to each casino for on-site self-exclusion and links their forms. It does not say the state list reaches the casino floors."
+  },
+  {
+   "product": "Lottery tickets at retailers",
+   "standing": "Connecticut Lottery",
+   "exclusion": "unread",
+   "detail": "Not addressed on the page read."
+  }
+ ],
+ "unread": [
+  "The on-site self-exclusion terms at Foxwoods and at Mohegan Sun.",
+  "The regulation the Department cites, read in full.",
+  "Off-track betting and charitable games."
+ ],
+ "sources": [
+  {
+   "label": "Connecticut Department of Consumer Protection: gaming self-exclusion",
+   "url": "https://portal.ct.gov/gaming/self-exclusion"
+  },
+  {
+   "label": "Connecticut gaming self-exclusion: terms and conditions (PDF)",
+   "url": "https://portal.ct.gov/-/media/gaming/connecticut-gaming-self-exclusion-terms-and-conditions.pdf"
+  }
+ ]
+}

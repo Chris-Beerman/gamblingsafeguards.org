@@ -3,6 +3,190 @@
  "license": "CC BY 4.0",
  "records": [
   {
+   "code": "CT",
+   "state": "Connecticut",
+   "slug": "connecticut",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one online list for internet gaming and sports betting; the two casinos keep their own",
+   "lede": "Connecticut's consumer protection department runs a self-exclusion list for online casino games, sports betting, fantasy contests, keno and online lottery sales. For the casino floors it points people to Foxwoods and Mohegan Sun.",
+   "reach": "Online casino, sports betting, fantasy, keno, online lottery",
+   "programs": [
+    {
+     "name": "Connecticut Gaming Self-Exclusion",
+     "run_by": "Connecticut Department of Consumer Protection, Gaming Division",
+     "reaches": "The page cites a regulation covering online casino gaming, retail and online sports wagering, fantasy contests, keno and online lottery ticket sales.",
+     "enroll": "Online only, through the Department's sign-up page.",
+     "terms": "One year, five years or lifetime.",
+     "removal": "Not automatic. After a one-year or five-year term the person must start a removal request. A lifetime exclusion cannot be removed.",
+     "also": "The program's terms say licensees use the list to deny gaming services and stop gaming marketing, and that a licensee may apply stricter rules of its own."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Online casino gaming",
+     "standing": "Licensed by the state",
+     "exclusion": "state",
+     "detail": "Connecticut Gaming Self-Exclusion."
+    },
+    {
+     "product": "Sports betting, online and retail",
+     "standing": "Licensed by the state",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Fantasy contests",
+     "standing": "Licensed by the state",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Keno and online lottery sales",
+     "standing": "Run through the Connecticut Lottery",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Foxwoods and Mohegan Sun casino floors",
+     "standing": "Tribal casinos",
+     "exclusion": "venue",
+     "detail": "The state page sends people to each casino for on-site self-exclusion and links their forms. It does not say the state list reaches the casino floors."
+    },
+    {
+     "product": "Lottery tickets at retailers",
+     "standing": "Connecticut Lottery",
+     "exclusion": "unread",
+     "detail": "Not addressed on the page read."
+    }
+   ],
+   "unread": [
+    "The on-site self-exclusion terms at Foxwoods and at Mohegan Sun.",
+    "The regulation the Department cites, read in full.",
+    "Off-track betting and charitable games."
+   ],
+   "sources": [
+    {
+     "label": "Connecticut Department of Consumer Protection: gaming self-exclusion",
+     "url": "https://portal.ct.gov/gaming/self-exclusion"
+    },
+    {
+     "label": "Connecticut gaming self-exclusion: terms and conditions (PDF)",
+     "url": "https://portal.ct.gov/-/media/gaming/connecticut-gaming-self-exclusion-terms-and-conditions.pdf"
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "state": "Delaware",
+   "slug": "delaware",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list, joined in person in Dover, for the three casinos and their online sites",
+   "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and leaving, means going to the Lottery office in Dover.",
+   "reach": "Casinos, online casino, the Lottery's gaming and sports app",
+   "programs": [
+    {
+     "name": "Self-Exclusion Program",
+     "run_by": "Delaware Lottery",
+     "reaches": "Gaming at the three licensed video lottery agents (Delaware Park, Bally's Dover and Harrington Raceway), their online gaming sites, and the Lottery's gaming and sports mobile app.",
+     "enroll": "In person only, at the Delaware Lottery office in Dover. An appointment is recommended. Forms are not mailed out.",
+     "terms": "One year, five years or lifetime.",
+     "removal": "Not automatic. After a one-year or five-year term the person must come to the Lottery office in person to ask to be removed. A lifetime exclusion cannot be removed.",
+     "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are forfeited."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Three racetrack casinos, run as video lottery agents of the Delaware Lottery",
+     "exclusion": "state",
+     "detail": "Self-Exclusion Program."
+    },
+    {
+     "product": "Online casino gaming",
+     "standing": "Offered through the casinos and the Lottery",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Sports betting in the Lottery's app",
+     "standing": "Run by the Delaware Lottery",
+     "exclusion": "state",
+     "detail": "Same list. Sports betting sold outside the app is not addressed on the page read."
+    },
+    {
+     "product": "Lottery tickets and keno",
+     "standing": "Delaware Lottery",
+     "exclusion": "unread",
+     "detail": "Not addressed on the page read."
+    }
+   ],
+   "unread": [
+    "Sports lottery cards sold at retailers, traditional lottery tickets and keno.",
+    "Horse race wagering away from the casino floor.",
+    "The statute and regulations behind the program."
+   ],
+   "sources": [
+    {
+     "label": "Delaware Lottery: Self-Exclusion Program",
+     "url": "https://www.delottery.com/More/Table-Games/Self-Exclusion-Program"
+    }
+   ]
+  },
+  {
+   "code": "DC",
+   "state": "District of Columbia",
+   "slug": "district-of-columbia",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for sports betting, the lottery and online lottery",
+   "lede": "The District's Office of Lottery and Gaming keeps a single self-exclusion list covering sports betting shops and apps, lottery games and online lottery. It does not end by itself.",
+   "reach": "Sports betting, lottery, online lottery",
+   "programs": [
+    {
+     "name": "Self-Exclusion Program",
+     "run_by": "District of Columbia Office of Lottery and Gaming",
+     "reaches": "Sports wagering at Class A and Class B facilities and on mobile platforms, lottery games, and online lottery.",
+     "enroll": "At a Class A or Class B sports wagering facility, by appointment at the Office's headquarters, or through an online application. Nobody can enroll another person.",
+     "terms": "At least one year; also 18 months, three years or five years, and lifetime in certain circumstances.",
+     "removal": "Not automatic. After the term the person must ask the Office to be taken off the list. A term can be lengthened but not shortened.",
+     "also": "Winnings, including lottery prizes, are forfeited."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Sports betting, in person and mobile",
+     "standing": "Licensed by the Office of Lottery and Gaming",
+     "exclusion": "state",
+     "detail": "Self-Exclusion Program."
+    },
+    {
+     "product": "Lottery games",
+     "standing": "Run by the Office",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Online lottery",
+     "standing": "Run by the Office",
+     "exclusion": "state",
+     "detail": "Same list."
+    }
+   ],
+   "unread": [
+    "How a lottery retailer is expected to apply the list to a cash purchase.",
+    "Fantasy contests and charitable games.",
+    "The regulations behind the program."
+   ],
+   "sources": [
+    {
+     "label": "DC Lottery: Self-Exclusion Program",
+     "url": "https://dclottery.com/player-resources/play-responsibly/self-exclusion-program"
+    }
+   ]
+  },
+  {
    "code": "IN",
    "state": "Indiana",
    "slug": "indiana",
@@ -248,6 +432,207 @@
    ]
   },
   {
+   "code": "ME",
+   "state": "Maine",
+   "slug": "maine",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list with a choice of what to block",
+   "lede": "Maine's Gambling Control Board keeps one self-exclusion list. The person chooses which of casinos, slot facilities, sports betting, advance deposit wagering and fantasy contests it applies to. Fixed terms end by themselves.",
+   "reach": "Casinos, slot facilities, sports betting, advance deposit wagering, fantasy contests",
+   "programs": [
+    {
+     "name": "Self-exclusion list",
+     "run_by": "Maine Gambling Control Board, Department of Public Safety (rule Chapter 13, last amended effective October 4, 2025)",
+     "reaches": "Whichever of these the person selects: casinos, slot facilities, advance deposit wagering, fantasy contests and sports wagering.",
+     "enroll": "In person at a Board office, at a licensed casino or slot facility, or at an office of the state's problem gambling services provider; by a virtual meeting requested through the Gambling Control Unit; or through an internet wagering operator's platform. Photo ID is required.",
+     "terms": "One year, three years, five years or lifetime.",
+     "removal": "A fixed term ends automatically, on the last day of the month it began in. A lifetime exclusion can be lifted only by petition after five years, with an explanation, a record of any violations and proof of a reinstatement session.",
+     "also": "Operators must keep excluded people off the gaming floor and digital platforms, close their player cards or accounts and stop comps and promotions. Winnings are intercepted and forfeited."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos and slot facilities",
+     "standing": "Licensed by the Gambling Control Board",
+     "exclusion": "state",
+     "detail": "Self-exclusion list, if the person selects them."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Licensed in Maine",
+     "exclusion": "state",
+     "detail": "Same list, if selected."
+    },
+    {
+     "product": "Advance deposit wagering and fantasy contests",
+     "standing": "Licensed in Maine",
+     "exclusion": "state",
+     "detail": "Same list, if selected."
+    },
+    {
+     "product": "Maine Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named in the rule read."
+    }
+   ],
+   "unread": [
+    "The Maine Lottery's responsible gaming pages.",
+    "Any internet casino gaming, which the rule read does not name.",
+    "How the single rule squares with the page of the state's contractor, which describes separate casino and sports wagering lists."
+   ],
+   "sources": [
+    {
+     "label": "Maine Gambling Control Board rules, Chapter 13: Exclusion (PDF, effective October 4, 2025)",
+     "url": "https://www.maine.gov/dps/sites/maine.gov.dps/files/inline-files/Chapter%2013%20Universal%20Exclusion%2010.4.25.pdf"
+    },
+    {
+     "label": "State of Maine: self-exclusion",
+     "url": "https://maine.gov/selfexclusion"
+    },
+    {
+     "label": "ADEPT Maine: problem gambling services",
+     "url": "https://adeptme.org/problem-gambling/",
+     "type": "Nonprofit under contract to the Maine CDC"
+    }
+   ]
+  },
+  {
+   "code": "MD",
+   "state": "Maryland",
+   "slug": "maryland",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "separate casino and lottery exclusions, and treatment before leaving",
+   "lede": "Maryland's Voluntary Exclusion Program is joined in person and offers a casino exclusion and a lottery exclusion. Leaving the two-year option takes an assessment and a treatment program, and the agency decides.",
+   "reach": "Casinos; Maryland Lottery games",
+   "programs": [
+    {
+     "name": "Voluntary Exclusion Program: casinos",
+     "run_by": "Maryland Lottery and Gaming Control Agency",
+     "reaches": "Entering or gambling at any Maryland casino. Casinos must also drop the person from direct marketing and refuse check cashing and credit card advances.",
+     "enroll": "In person only: at the agency's Baltimore headquarters by appointment, or at any Maryland casino, with photo ID.",
+     "terms": "Two years or lifetime.",
+     "removal": "Not automatic. After two years the person applies for removal, is assessed by a state-certified problem gambling professional, completes any recommended treatment and a prevention program, and the agency decides. The page read does not say whether a lifetime exclusion can be lifted.",
+     "also": "Breaking the exclusion can mean arrest for criminal trespass."
+    },
+    {
+     "name": "Voluntary Exclusion Program: lottery",
+     "run_by": "Maryland Lottery and Gaming Control Agency",
+     "reaches": "The person agrees not to buy or play Maryland Lottery games.",
+     "enroll": "The same in-person enrollment. The page read does not say whether one application covers both exclusions.",
+     "terms": "Two years or lifetime.",
+     "removal": "The same removal process."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Licensed by the Maryland Lottery and Gaming Control Agency",
+     "exclusion": "state",
+     "detail": "Voluntary Exclusion Program, casino exclusion."
+    },
+    {
+     "product": "Maryland Lottery",
+     "standing": "State lottery",
+     "exclusion": "separate",
+     "detail": "The program's lottery exclusion, which the page lists as a separate type."
+    },
+    {
+     "product": "Sports betting, online and in person",
+     "standing": "Licensed in Maryland",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    },
+    {
+     "product": "Fantasy competitions, horse racing and bingo halls",
+     "standing": "Regulated in Maryland",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Whether the agency keeps further exclusions for sports wagering or fantasy competitions. A directory checked for cross-reference says it does; the agency's own page read here names only casinos and the lottery.",
+    "How the lottery exclusion is applied to a cash purchase at a retailer.",
+    "The regulations behind the program."
+   ],
+   "sources": [
+    {
+     "label": "Maryland Lottery and Gaming Control Agency: Voluntary Exclusion Program",
+     "url": "https://www.mdgaming.com/welcome/responsible-gambling/voluntary-exclusion-program/"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ]
+  },
+  {
+   "code": "MA",
+   "state": "Massachusetts",
+   "slug": "massachusetts",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one program with a choice of casinos, sports betting and online lottery",
+   "lede": "The Massachusetts Gaming Commission's Voluntary Self-Exclusion lets a person pick casinos, sports betting, online lottery, or any mix. It never expires by itself, and it does not stop lottery purchases in shops.",
+   "reach": "Casinos, sports betting, online lottery",
+   "programs": [
+    {
+     "name": "Voluntary Self-Exclusion",
+     "run_by": "Massachusetts Gaming Commission, with the State Lottery Commission and licensed operators as parties",
+     "reaches": "Casino gaming, sports wagering and online lottery, chosen singly or together. The program says it does not stop a person buying lottery products at a retailer or collecting those winnings. An operator may extend an exclusion to all of its gambling.",
+     "enroll": "By phone on a 24-hour line, by online chat, in person at the information centers inside the three casinos or at the Commission's Boston office, or remotely by video.",
+     "terms": "One year, three years, five years or lifetime. Lifetime is open only to someone who has completed a shorter term. A term can be extended but not shortened.",
+     "removal": "Not automatic. The term does not run out by itself; coming off requires a reinstatement session."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos",
+     "standing": "Three casinos licensed by the Massachusetts Gaming Commission",
+     "exclusion": "state",
+     "detail": "Voluntary Self-Exclusion, if the person selects casino gaming."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Licensed by the Commission",
+     "exclusion": "state",
+     "detail": "Same program, if selected."
+    },
+    {
+     "product": "Online lottery",
+     "standing": "Massachusetts State Lottery",
+     "exclusion": "state",
+     "detail": "Same program, if selected."
+    },
+    {
+     "product": "Lottery tickets at retailers",
+     "standing": "Massachusetts State Lottery",
+     "exclusion": "none",
+     "detail": "The program states that it does not bar retail purchases or the collection of retail winnings."
+    },
+    {
+     "product": "Horse racing, simulcasting and fantasy contests",
+     "standing": "Legal in Massachusetts",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Horse racing, simulcasting and daily fantasy.",
+    "What happens to winnings when an excluded person gambles, which the page read does not state.",
+    "The regulations behind the program."
+   ],
+   "sources": [
+    {
+     "label": "Massachusetts Gaming Commission: Voluntary Self-Exclusion",
+     "url": "https://massgaming.com/about/voluntary-self-exclusion/"
+    }
+   ]
+  },
+  {
    "code": "MI",
    "state": "Michigan",
    "slug": "michigan",
@@ -404,6 +789,207 @@
    ]
   },
   {
+   "code": "NH",
+   "state": "New Hampshire",
+   "slug": "new-hampshire",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "a statewide database is required by law but was not found in operation",
+   "lede": "New Hampshire law tells its lottery and gaming commission to build one self-exclusion database for all legal gaming. No such list was found in operation. Sports betting agents keep their own lists and report the names.",
+   "reach": "",
+   "programs": [],
+   "coverage": [
+    {
+     "product": "Sports betting",
+     "standing": "Offered for the commission by its agent, on mobile and at retail locations",
+     "exclusion": "operator",
+     "detail": "A commission rule requires each sports betting agent to keep a self-exclusion list and report the names, so the commission can build a central database."
+    },
+    {
+     "product": "Online lottery",
+     "standing": "Run by the commission",
+     "exclusion": "unread",
+     "detail": "The Lottery's responsible play page describes no self-exclusion. Account settings were not read."
+    },
+    {
+     "product": "Charitable gaming rooms",
+     "standing": "Regulated by the commission",
+     "exclusion": "unread",
+     "detail": "Not read in this pass."
+    },
+    {
+     "product": "Lottery tickets and keno",
+     "standing": "Run by the commission",
+     "exclusion": "unread",
+     "detail": "The Lottery's responsible play page describes no self-exclusion."
+    }
+   ],
+   "unread": [
+    "Where the statewide database stands. A request for information for it (RFI LOTTERY 2026-01) appears on a procurement listing site; the commission's own notice was not read.",
+    "What the online lottery and the sports betting app offer inside the account.",
+    "Charitable gaming rooms, each of which may keep its own list."
+   ],
+   "sources": [
+    {
+     "label": "N.H. RSA 284:6-d, Voluntary Statewide Self-Exclusion",
+     "url": "https://www.gc.nh.gov/rsa/html/XXIV/284/284-6-d.htm"
+    },
+    {
+     "label": "N.H. Admin. Code Lot 3003.05, problem gambling and self-exclusion (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Lot-3003.05"
+    },
+    {
+     "label": "New Hampshire Lottery: play responsibly",
+     "url": "https://www.nhlottery.com/play-responsibly"
+    },
+    {
+     "label": "HigherGov listing: RFI LOTTERY 2026-01, centralized voluntary statewide self-exclusion database",
+     "url": "https://www.highergov.com/sl/contract-opportunity/nh-centralized-voluntary-statewide-self-exc-64279427/",
+     "type": "Third-party procurement listing"
+    },
+    {
+     "label": "Cope Compass: directory of state self-exclusion programs",
+     "url": "https://copecompass.com/self-exclusion/",
+     "type": "Secondary directory, used as a cross-check"
+    }
+   ],
+   "coverage_intro": "No state-run self-exclusion list was found in operation for New Hampshire. A statute (RSA 284:6-d) requires the commission to establish a centralized voluntary database for all forms of legal gaming, through an agent chosen competitively. The table records what was found in the meantime."
+  },
+  {
+   "code": "NJ",
+   "state": "New Jersey",
+   "slug": "new-jersey",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list with two settings: online only, or casinos and online together",
+   "lede": "New Jersey's Division of Gaming Enforcement offers two self-exclusions. One covers online gaming and sports betting. The other adds the casinos, simulcasting and racetrack sportsbooks. Neither ends without a request.",
+   "reach": "Casinos, online casino, sports betting",
+   "programs": [
+    {
+     "name": "Voluntary Self-Exclusion",
+     "run_by": "New Jersey Division of Gaming Enforcement",
+     "reaches": "Two options. Internet gaming and sports wagering covers online gaming and sports betting. Property covers casino and simulcasting activities and racetrack sports wagering, as well as internet gaming and sports wagering.",
+     "enroll": "Online for either option; by phone to arrange a video or in-person conference; or in person at a New Jersey racetrack.",
+     "terms": "The page read gives a minimum of one year or five years. It does not mention a lifetime option.",
+     "removal": "Only on request, through the Division's removal page, once the chosen period has run."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Atlantic City casinos",
+     "standing": "Regulated by the Division of Gaming Enforcement",
+     "exclusion": "state",
+     "detail": "Voluntary Self-Exclusion, property option."
+    },
+    {
+     "product": "Online casino gaming",
+     "standing": "Regulated by the Division",
+     "exclusion": "state",
+     "detail": "Either option."
+    },
+    {
+     "product": "Sports betting, online and at racetracks",
+     "standing": "Regulated by the Division",
+     "exclusion": "state",
+     "detail": "Online under either option; racetrack sportsbooks under the property option."
+    },
+    {
+     "product": "New Jersey Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    },
+    {
+     "product": "Horse race wagering and fantasy contests",
+     "standing": "Legal in New Jersey",
+     "exclusion": "unread",
+     "detail": "Not named on the page read, apart from simulcasting at casinos."
+    }
+   ],
+   "unread": [
+    "Whether a lifetime exclusion is offered, and what happens to winnings, neither of which the page read states.",
+    "The New Jersey Lottery's responsible gaming pages.",
+    "Horse race wagering at the tracks and through account wagering, and fantasy contests."
+   ],
+   "sources": [
+    {
+     "label": "New Jersey Division of Gaming Enforcement: self-exclusion portal",
+     "url": "https://www.njportal.com/dge/selfexclusion"
+    }
+   ]
+  },
+  {
+   "code": "NY",
+   "state": "New York",
+   "slug": "new-york",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one list for everything the Gaming Commission regulates",
+   "lede": "One form filed with the New York State Gaming Commission covers casinos, video lottery, sports betting, racing, fantasy sports, charitable gaming and the Lottery. Fixed terms end by themselves.",
+   "reach": "Casinos, video lottery, sports betting, racing, fantasy sports, lottery, charitable gaming",
+   "programs": [
+    {
+     "name": "Voluntary Self-Exclusion",
+     "run_by": "New York State Gaming Commission",
+     "reaches": "Commercial casinos, video lottery games, sports wagering, internet and account wagering, on-track and off-track pari-mutuel wagering, interactive fantasy sports, charitable gaming, New York Lottery draw and instant games and Quick Draw, and any gaming that later comes under the Commission.",
+     "enroll": "A form and a recent photograph, handed in at a licensed gaming facility, mailed (notarised) to the Commission's Schenectady headquarters, or brought there in person. The page notes that the New York Council on Problem Gambling offers free electronic notary services.",
+     "terms": "One year, three years, five years or lifetime.",
+     "removal": "A one-year, three-year or five-year exclusion ends and the person is removed, unless they file a new form within 30 days. The page read does not say how a lifetime exclusion can end.",
+     "also": "Winnings are forfeited, and a person found at a licensed facility can be arrested for trespass."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Commercial casinos and video lottery facilities",
+     "standing": "Regulated by the New York State Gaming Commission",
+     "exclusion": "state",
+     "detail": "Voluntary Self-Exclusion."
+    },
+    {
+     "product": "Sports betting",
+     "standing": "Regulated by the Commission",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Horse racing, off-track and account wagering",
+     "standing": "Regulated by the Commission",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "Interactive fantasy sports and charitable gaming",
+     "standing": "Regulated by the Commission",
+     "exclusion": "state",
+     "detail": "Same list."
+    },
+    {
+     "product": "New York Lottery",
+     "standing": "Run by the Commission",
+     "exclusion": "state",
+     "detail": "Named by the program. How it is applied to a cash purchase at a retailer is not addressed on the page read."
+    },
+    {
+     "product": "Tribal casinos",
+     "standing": "Run by tribal nations",
+     "exclusion": "unread",
+     "detail": "Not named on the page read."
+    }
+   ],
+   "unread": [
+    "Each tribal nation's own policy.",
+    "How lottery retailers apply the list.",
+    "How a lifetime exclusion can end.",
+    "The Commission's regulations (the page cites sections 5402.3 and 5402.4)."
+   ],
+   "sources": [
+    {
+     "label": "New York State Gaming Commission: Voluntary Self-Exclusion",
+     "url": "https://gaming.ny.gov/voluntary-self-exclusion"
+    }
+   ]
+  },
+  {
    "code": "OH",
    "state": "Ohio",
    "slug": "ohio",
@@ -473,6 +1059,235 @@
     {
      "label": "Ohio Administrative Code chapter 3770:2-8 (voluntary exclusion, Lottery Commission)",
      "url": "https://codes.ohio.gov/ohio-administrative-code/chapter-3770:2-8"
+    }
+   ]
+  },
+  {
+   "code": "PA",
+   "state": "Pennsylvania",
+   "slug": "pennsylvania",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "four state lists, joined one at a time",
+   "lede": "The Pennsylvania Gaming Control Board keeps four self-exclusion lists: casinos, online gaming, truck-stop gaming terminals and fantasy contests. Only the casino list stays in force until the person asks to leave.",
+   "reach": "Casinos and retail sportsbooks; online casino and sports betting; gaming terminals; fantasy contests",
+   "programs": [
+    {
+     "name": "Casino Self-Exclusion",
+     "run_by": "Pennsylvania Gaming Control Board",
+     "reaches": "Entering and gambling at a Pennsylvania casino or a retail sports wagering location.",
+     "enroll": "On the Board's self-exclusion site, or in person by appointment at a Board office, including the Board's offices inside licensed facilities.",
+     "terms": "One year, five years or lifetime.",
+     "removal": "Not automatic. A one-year or five-year exclusion stays in force until the person asks to be removed after the term. Under the Board's regulation a person on the lifetime list may petition the Board after 10 years, and carries the burden of proof."
+    },
+    {
+     "name": "iGaming Self-Exclusion",
+     "run_by": "Pennsylvania Gaming Control Board",
+     "reaches": "Online casino games and online sports wagering sites.",
+     "enroll": "The same site and offices. Each list is selected separately.",
+     "terms": "One year, five years or lifetime.",
+     "removal": "A one-year or five-year exclusion expires by itself unless the person extends it. Lifetime does not expire."
+    },
+    {
+     "name": "VGT Self-Exclusion",
+     "run_by": "Pennsylvania Gaming Control Board",
+     "reaches": "Video gaming terminals at licensed truck stop establishments.",
+     "enroll": "The same site and offices.",
+     "terms": "One year, five years or lifetime.",
+     "removal": "A one-year or five-year exclusion expires by itself. Lifetime does not expire."
+    },
+    {
+     "name": "Fantasy Contest Self-Exclusion",
+     "run_by": "Pennsylvania Gaming Control Board",
+     "reaches": "Fantasy contests.",
+     "enroll": "The same site and offices.",
+     "terms": "Any number of years the person enters.",
+     "removal": "Expires by itself at the end of the period chosen."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Casinos and retail sportsbooks",
+     "standing": "Licensed by the Pennsylvania Gaming Control Board",
+     "exclusion": "state",
+     "detail": "Casino Self-Exclusion."
+    },
+    {
+     "product": "Online casino and online sports betting",
+     "standing": "Licensed by the Board",
+     "exclusion": "separate",
+     "detail": "iGaming Self-Exclusion, selected separately. The Board notes a licensee may choose to apply one exclusion more widely."
+    },
+    {
+     "product": "Video gaming terminals at truck stops",
+     "standing": "Licensed by the Board",
+     "exclusion": "separate",
+     "detail": "VGT Self-Exclusion, selected separately."
+    },
+    {
+     "product": "Fantasy contests",
+     "standing": "Licensed by the Board",
+     "exclusion": "separate",
+     "detail": "Fantasy Contest Self-Exclusion, selected separately."
+    },
+    {
+     "product": "Pennsylvania Lottery online games",
+     "standing": "State lottery",
+     "exclusion": "separate",
+     "detail": "The Board says the Lottery runs its own self-exclusion for its online games. Its terms were not read."
+    },
+    {
+     "product": "Lottery tickets at retailers, horse race wagering and skill games",
+     "standing": "Legal or operating in Pennsylvania",
+     "exclusion": "unread",
+     "detail": "Not named on the pages read."
+    }
+   ],
+   "unread": [
+    "The Pennsylvania Lottery's own program for online games.",
+    "Horse race wagering, and the skill-game machines found outside casinos.",
+    "The removal rules for the three lists other than casinos, read from the regulations themselves."
+   ],
+   "sources": [
+    {
+     "label": "Pennsylvania Gaming Control Board: self-exclusion site",
+     "url": "https://pgcb.pa.gov/SelfExclusion"
+    },
+    {
+     "label": "Pennsylvania Gaming Control Board: self-exclusion, frequently asked questions",
+     "url": "https://pgcb.pa.gov/SelfExclusion/Home/FAQ"
+    },
+    {
+     "label": "Pennsylvania Gaming Control Board: enrollment instructions (PDF)",
+     "url": "https://pgcb.pa.gov/SelfExclusion/help/EnrollmentInstructions.pdf"
+    },
+    {
+     "label": "Pennsylvania responsible play: self-exclusion",
+     "url": "https://responsibleplay.pa.gov/self-exclusion/"
+    },
+    {
+     "label": "58 Pa. Code 503a.5, removal from the casino self-exclusion list (Cornell Legal Information Institute copy)",
+     "url": "https://www.law.cornell.edu/regulations/pennsylvania/58-Pa-Code-SS-503a-5"
+    },
+    {
+     "label": "Pennsylvania Gaming Control Board press release on the Casino Self-Exclusion Program",
+     "url": "https://gamingcontrolboard.pa.gov/node/100403"
+    }
+   ]
+  },
+  {
+   "code": "RI",
+   "state": "Rhode Island",
+   "slug": "rhode-island",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "the Lottery excludes online lottery accounts; the casinos must offer a program of their own",
+   "lede": "The Rhode Island Lottery offers a one-year or five-year block on online lottery accounts. State law separately requires the two casinos to offer a player self-exclusion program, whose terms were not read.",
+   "reach": "Online lottery accounts",
+   "programs": [
+    {
+     "name": "iLottery self-exclusion",
+     "run_by": "Rhode Island Lottery",
+     "reaches": "The person's online lottery account: they cannot log in.",
+     "enroll": "In the account, or by calling the Lottery's player support line.",
+     "terms": "One year or five years. Shorter timeouts run from one day to nine months.",
+     "removal": "Access returns automatically when the period ends. A self-exclusion cannot be reversed while it runs."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Online lottery",
+     "standing": "Run by the Rhode Island Lottery",
+     "exclusion": "state",
+     "detail": "iLottery self-exclusion."
+    },
+    {
+     "product": "The two casinos, including table games",
+     "standing": "Bally's Twin River Lincoln and Bally's Tiverton, operating under the state Lottery",
+     "exclusion": "operator",
+     "detail": "State law requires the two casinos, in cooperation with the State, to offer a player self-exclusion program. A self-excluded person cannot collect winnings or recover losses. Its terms were not read."
+    },
+    {
+     "product": "Sports betting and online casino gaming",
+     "standing": "Run under the Lottery",
+     "exclusion": "operator",
+     "detail": "The same law requires the casinos' program to take in sports wagering and iGaming."
+    },
+    {
+     "product": "Lottery tickets and keno at retailers",
+     "standing": "Rhode Island Lottery",
+     "exclusion": "unread",
+     "detail": "Not addressed on the pages read."
+    }
+   ],
+   "unread": [
+    "The terms of the casinos' self-exclusion program: who keeps the list, how to enroll, how long it lasts and how it ends.",
+    "Whether excluding from the casinos also closes the sports betting and online casino accounts.",
+    "Simulcast wagering, which the Department of Business Regulation oversees."
+   ],
+   "sources": [
+    {
+     "label": "Rhode Island Lottery: iLottery self-exclusion and timeout",
+     "url": "https://www.rilot.com/content/interactive/ilottery/en/responsible-gambling/self-exclusion-and-timeout.html"
+    },
+    {
+     "label": "R.I. Gen. Laws 42-61.2-14, compulsive and problem gambling program",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-61.2/42-61.2-14.htm"
+    },
+    {
+     "label": "Rhode Island Department of Business Regulation: gaming and athletics",
+     "url": "https://dbr.ri.gov/gaming-and-athletics"
+    }
+   ]
+  },
+  {
+   "code": "VT",
+   "state": "Vermont",
+   "slug": "vermont",
+   "status": "first-read",
+   "last_verified": "2026-12-03",
+   "headline": "one online list, for mobile sports betting only",
+   "lede": "Vermont's exclusion list covers mobile sports betting with every licensed operator and is joined online. It does not cover fantasy sports, and a lifetime entry cannot be undone.",
+   "reach": "Mobile sports betting",
+   "programs": [
+    {
+     "name": "Vermont Self-Exclusion List",
+     "run_by": "Published by the Vermont Department of Liquor and Lottery",
+     "reaches": "Legal mobile sports wagering in Vermont. Operators may also shut the person out of their services elsewhere. The page says fantasy sports are not covered.",
+     "enroll": "Online only, through an account on the Department's exclusion list system, with photo ID and a selfie.",
+     "terms": "One year, three years, five years or lifetime.",
+     "removal": "Only on request, and only after a one-year, three-year or five-year period has run. A lifetime entry cannot be removed."
+    }
+   ],
+   "coverage": [
+    {
+     "product": "Mobile sports betting",
+     "standing": "Licensed in Vermont",
+     "exclusion": "state",
+     "detail": "Vermont Self-Exclusion List."
+    },
+    {
+     "product": "Fantasy sports",
+     "standing": "Licensed in Vermont",
+     "exclusion": "operator",
+     "detail": "The Department says its list does not cover fantasy sports; a person must opt out with each fantasy operator."
+    },
+    {
+     "product": "Vermont Lottery",
+     "standing": "State lottery",
+     "exclusion": "unread",
+     "detail": "Not addressed on the page read."
+    }
+   ],
+   "unread": [
+    "The Vermont Lottery's responsible gaming pages.",
+    "What happens to winnings, which the page read does not state.",
+    "The statute and rules behind the list."
+   ],
+   "sources": [
+    {
+     "label": "Vermont Department of Liquor and Lottery: exclusion list",
+     "url": "https://liquorandlottery.vermont.gov/exclusion-list"
     }
    ]
   },

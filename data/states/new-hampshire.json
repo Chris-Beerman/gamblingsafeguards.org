@@ -1,0 +1,67 @@
+{
+ "code": "NH",
+ "state": "New Hampshire",
+ "slug": "new-hampshire",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "a statewide database is required by law but was not found in operation",
+ "lede": "New Hampshire law tells its lottery and gaming commission to build one self-exclusion database for all legal gaming. No such list was found in operation. Sports betting agents keep their own lists and report the names.",
+ "reach": "",
+ "programs": [],
+ "coverage": [
+  {
+   "product": "Sports betting",
+   "standing": "Offered for the commission by its agent, on mobile and at retail locations",
+   "exclusion": "operator",
+   "detail": "A commission rule requires each sports betting agent to keep a self-exclusion list and report the names, so the commission can build a central database."
+  },
+  {
+   "product": "Online lottery",
+   "standing": "Run by the commission",
+   "exclusion": "unread",
+   "detail": "The Lottery's responsible play page describes no self-exclusion. Account settings were not read."
+  },
+  {
+   "product": "Charitable gaming rooms",
+   "standing": "Regulated by the commission",
+   "exclusion": "unread",
+   "detail": "Not read in this pass."
+  },
+  {
+   "product": "Lottery tickets and keno",
+   "standing": "Run by the commission",
+   "exclusion": "unread",
+   "detail": "The Lottery's responsible play page describes no self-exclusion."
+  }
+ ],
+ "unread": [
+  "Where the statewide database stands. A request for information for it (RFI LOTTERY 2026-01) appears on a procurement listing site; the commission's own notice was not read.",
+  "What the online lottery and the sports betting app offer inside the account.",
+  "Charitable gaming rooms, each of which may keep its own list."
+ ],
+ "sources": [
+  {
+   "label": "N.H. RSA 284:6-d, Voluntary Statewide Self-Exclusion",
+   "url": "https://www.gc.nh.gov/rsa/html/XXIV/284/284-6-d.htm"
+  },
+  {
+   "label": "N.H. Admin. Code Lot 3003.05, problem gambling and self-exclusion (Cornell Legal Information Institute copy)",
+   "url": "https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Lot-3003.05"
+  },
+  {
+   "label": "New Hampshire Lottery: play responsibly",
+   "url": "https://www.nhlottery.com/play-responsibly"
+  },
+  {
+   "label": "HigherGov listing: RFI LOTTERY 2026-01, centralized voluntary statewide self-exclusion database",
+   "url": "https://www.highergov.com/sl/contract-opportunity/nh-centralized-voluntary-statewide-self-exc-64279427/",
+   "type": "Third-party procurement listing"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ],
+ "coverage_intro": "No state-run self-exclusion list was found in operation for New Hampshire. A statute (RSA 284:6-d) requires the commission to establish a centralized voluntary database for all forms of legal gaming, through an agent chosen competitively. The table records what was found in the meantime."
+}

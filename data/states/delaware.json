@@ -1,0 +1,58 @@
+{
+ "code": "DE",
+ "state": "Delaware",
+ "slug": "delaware",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "one list, joined in person in Dover, for the three casinos and their online sites",
+ "lede": "The Delaware Lottery keeps one self-exclusion list for the state's three casinos, their online gaming sites and its own gaming and sports app. Joining, and leaving, means going to the Lottery office in Dover.",
+ "reach": "Casinos, online casino, the Lottery's gaming and sports app",
+ "programs": [
+  {
+   "name": "Self-Exclusion Program",
+   "run_by": "Delaware Lottery",
+   "reaches": "Gaming at the three licensed video lottery agents (Delaware Park, Bally's Dover and Harrington Raceway), their online gaming sites, and the Lottery's gaming and sports mobile app.",
+   "enroll": "In person only, at the Delaware Lottery office in Dover. An appointment is recommended. Forms are not mailed out.",
+   "terms": "One year, five years or lifetime.",
+   "removal": "Not automatic. After a one-year or five-year term the person must come to the Lottery office in person to ask to be removed. A lifetime exclusion cannot be removed.",
+   "also": "Knowingly entering a gaming area while excluded is a Class A misdemeanor, and winnings are forfeited."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Three racetrack casinos, run as video lottery agents of the Delaware Lottery",
+   "exclusion": "state",
+   "detail": "Self-Exclusion Program."
+  },
+  {
+   "product": "Online casino gaming",
+   "standing": "Offered through the casinos and the Lottery",
+   "exclusion": "state",
+   "detail": "Same list."
+  },
+  {
+   "product": "Sports betting in the Lottery's app",
+   "standing": "Run by the Delaware Lottery",
+   "exclusion": "state",
+   "detail": "Same list. Sports betting sold outside the app is not addressed on the page read."
+  },
+  {
+   "product": "Lottery tickets and keno",
+   "standing": "Delaware Lottery",
+   "exclusion": "unread",
+   "detail": "Not addressed on the page read."
+  }
+ ],
+ "unread": [
+  "Sports lottery cards sold at retailers, traditional lottery tickets and keno.",
+  "Horse race wagering away from the casino floor.",
+  "The statute and regulations behind the program."
+ ],
+ "sources": [
+  {
+   "label": "Delaware Lottery: Self-Exclusion Program",
+   "url": "https://www.delottery.com/More/Table-Games/Self-Exclusion-Program"
+  }
+ ]
+}

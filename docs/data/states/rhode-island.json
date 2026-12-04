@@ -1,0 +1,65 @@
+{
+ "code": "RI",
+ "state": "Rhode Island",
+ "slug": "rhode-island",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "the Lottery excludes online lottery accounts; the casinos must offer a program of their own",
+ "lede": "The Rhode Island Lottery offers a one-year or five-year block on online lottery accounts. State law separately requires the two casinos to offer a player self-exclusion program, whose terms were not read.",
+ "reach": "Online lottery accounts",
+ "programs": [
+  {
+   "name": "iLottery self-exclusion",
+   "run_by": "Rhode Island Lottery",
+   "reaches": "The person's online lottery account: they cannot log in.",
+   "enroll": "In the account, or by calling the Lottery's player support line.",
+   "terms": "One year or five years. Shorter timeouts run from one day to nine months.",
+   "removal": "Access returns automatically when the period ends. A self-exclusion cannot be reversed while it runs."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Online lottery",
+   "standing": "Run by the Rhode Island Lottery",
+   "exclusion": "state",
+   "detail": "iLottery self-exclusion."
+  },
+  {
+   "product": "The two casinos, including table games",
+   "standing": "Bally's Twin River Lincoln and Bally's Tiverton, operating under the state Lottery",
+   "exclusion": "operator",
+   "detail": "State law requires the two casinos, in cooperation with the State, to offer a player self-exclusion program. A self-excluded person cannot collect winnings or recover losses. Its terms were not read."
+  },
+  {
+   "product": "Sports betting and online casino gaming",
+   "standing": "Run under the Lottery",
+   "exclusion": "operator",
+   "detail": "The same law requires the casinos' program to take in sports wagering and iGaming."
+  },
+  {
+   "product": "Lottery tickets and keno at retailers",
+   "standing": "Rhode Island Lottery",
+   "exclusion": "unread",
+   "detail": "Not addressed on the pages read."
+  }
+ ],
+ "unread": [
+  "The terms of the casinos' self-exclusion program: who keeps the list, how to enroll, how long it lasts and how it ends.",
+  "Whether excluding from the casinos also closes the sports betting and online casino accounts.",
+  "Simulcast wagering, which the Department of Business Regulation oversees."
+ ],
+ "sources": [
+  {
+   "label": "Rhode Island Lottery: iLottery self-exclusion and timeout",
+   "url": "https://www.rilot.com/content/interactive/ilottery/en/responsible-gambling/self-exclusion-and-timeout.html"
+  },
+  {
+   "label": "R.I. Gen. Laws 42-61.2-14, compulsive and problem gambling program",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE42/42-61.2/42-61.2-14.htm"
+  },
+  {
+   "label": "Rhode Island Department of Business Regulation: gaming and athletics",
+   "url": "https://dbr.ri.gov/gaming-and-athletics"
+  }
+ ]
+}

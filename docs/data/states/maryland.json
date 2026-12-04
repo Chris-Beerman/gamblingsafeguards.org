@@ -1,0 +1,71 @@
+{
+ "code": "MD",
+ "state": "Maryland",
+ "slug": "maryland",
+ "status": "first-read",
+ "last_verified": "2026-12-03",
+ "headline": "separate casino and lottery exclusions, and treatment before leaving",
+ "lede": "Maryland's Voluntary Exclusion Program is joined in person and offers a casino exclusion and a lottery exclusion. Leaving the two-year option takes an assessment and a treatment program, and the agency decides.",
+ "reach": "Casinos; Maryland Lottery games",
+ "programs": [
+  {
+   "name": "Voluntary Exclusion Program: casinos",
+   "run_by": "Maryland Lottery and Gaming Control Agency",
+   "reaches": "Entering or gambling at any Maryland casino. Casinos must also drop the person from direct marketing and refuse check cashing and credit card advances.",
+   "enroll": "In person only: at the agency's Baltimore headquarters by appointment, or at any Maryland casino, with photo ID.",
+   "terms": "Two years or lifetime.",
+   "removal": "Not automatic. After two years the person applies for removal, is assessed by a state-certified problem gambling professional, completes any recommended treatment and a prevention program, and the agency decides. The page read does not say whether a lifetime exclusion can be lifted.",
+   "also": "Breaking the exclusion can mean arrest for criminal trespass."
+  },
+  {
+   "name": "Voluntary Exclusion Program: lottery",
+   "run_by": "Maryland Lottery and Gaming Control Agency",
+   "reaches": "The person agrees not to buy or play Maryland Lottery games.",
+   "enroll": "The same in-person enrollment. The page read does not say whether one application covers both exclusions.",
+   "terms": "Two years or lifetime.",
+   "removal": "The same removal process."
+  }
+ ],
+ "coverage": [
+  {
+   "product": "Casinos",
+   "standing": "Licensed by the Maryland Lottery and Gaming Control Agency",
+   "exclusion": "state",
+   "detail": "Voluntary Exclusion Program, casino exclusion."
+  },
+  {
+   "product": "Maryland Lottery",
+   "standing": "State lottery",
+   "exclusion": "separate",
+   "detail": "The program's lottery exclusion, which the page lists as a separate type."
+  },
+  {
+   "product": "Sports betting, online and in person",
+   "standing": "Licensed in Maryland",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  },
+  {
+   "product": "Fantasy competitions, horse racing and bingo halls",
+   "standing": "Regulated in Maryland",
+   "exclusion": "unread",
+   "detail": "Not named on the page read."
+  }
+ ],
+ "unread": [
+  "Whether the agency keeps further exclusions for sports wagering or fantasy competitions. A directory checked for cross-reference says it does; the agency's own page read here names only casinos and the lottery.",
+  "How the lottery exclusion is applied to a cash purchase at a retailer.",
+  "The regulations behind the program."
+ ],
+ "sources": [
+  {
+   "label": "Maryland Lottery and Gaming Control Agency: Voluntary Exclusion Program",
+   "url": "https://www.mdgaming.com/welcome/responsible-gambling/voluntary-exclusion-program/"
+  },
+  {
+   "label": "Cope Compass: directory of state self-exclusion programs",
+   "url": "https://copecompass.com/self-exclusion/",
+   "type": "Secondary directory, used as a cross-check"
+  }
+ ]
+}
